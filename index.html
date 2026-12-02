@@ -1,43 +1,118 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fellowship MCQs</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f5c63"><link rel="icon" href="icon.svg">
 <style>
-:root{--bg:#eef1f3;--c:#fff;--t:#14191f;--m:#5f6b76;--p:#0f5c63;--g:#15803d;--r:#b91c1c;--pb:#fff4d6;--pt:#4a3500;--b:#d5dbe0}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1215;--c:#161d22;--t:#e6ebef;--m:#93a0ab;--g:#4ade80;--r:#f87171;--pb:#2b2410;--pt:#f3e3b0;--b:#28333b}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 Georgia,serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-main{max-width:640px;margin:auto;padding:14px}h1{font-size:22px;margin:8px 0}
-.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px;margin:10px 0}
-button{font:inherit;color:inherit;background:var(--c);border:1px solid var(--b);border-radius:10px;padding:12px;width:100%;text-align:left;margin:5px 0}
+:root{--bg:#eef1f3;--c:#fff;--t:#14191f;--m:#5f6b76;--p:#0f5c63;--g:#15803d;--r:#b91c1c;--gb:#e3f4e9;--rb:#fbe6e6;--pb:#fff4d6;--pt:#4a3500;--b:#d5dbe0;--fs:17px}
+@media(prefers-color-scheme:dark){:root:not([data-th=light]){--bg:#0d1215;--c:#161d22;--t:#e6ebef;--m:#93a0ab;--p:#2aa3ad;--g:#4ade80;--r:#f87171;--gb:#12301e;--rb:#331616;--pb:#2b2410;--pt:#f3e3b0;--b:#28333b}}
+:root[data-th=dark]{--bg:#0d1215;--c:#161d22;--t:#e6ebef;--m:#93a0ab;--p:#2aa3ad;--g:#4ade80;--r:#f87171;--gb:#12301e;--rb:#331616;--pb:#2b2410;--pt:#f3e3b0;--b:#28333b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--t);font:var(--fs)/1.55 Georgia,serif;padding:env(safe-area-inset-top) 0 0}
+main{max-width:640px;margin:auto;padding:14px 14px 110px}
+h1{font-size:24px;margin:8px 0 2px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px;margin:12px 0}
+button{font:inherit;font-size:.95em;color:inherit;background:var(--c);border:1px solid var(--b);border-radius:10px;padding:12px;width:100%;text-align:left;margin:5px 0;cursor:pointer}
+button:active{transform:scale(.99)}
 .pri{background:var(--p);color:#fff;border:0;text-align:center;font-weight:700}
-.row{display:flex;justify-content:space-between;gap:8px;align-items:center}.row button{width:auto}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.row button,.sm{width:auto}.sm{padding:8px 12px;margin:0}
+.two{display:flex;gap:8px}.two>button:first-child{flex:1}.two>button+button{width:auto;text-align:center;padding:12px 16px}
 small,.m{color:var(--m);font-size:13px;font-family:system-ui,sans-serif}
-.pearl{background:var(--pb);color:var(--pt);border-left:4px solid #d9a000;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:15px}
-.bar{height:5px;background:var(--b);border-radius:3px}.bar i{display:block;height:5px;background:var(--p);border-radius:3px}
-button:focus-visible{outline:3px solid var(--p)}
+.pearl{background:var(--pb);color:var(--pt);border-left:4px solid #d9a000;border-radius:8px;padding:10px 12px;margin:12px 0;font-size:.92em}
+.bar{height:5px;background:var(--b);border-radius:3px;margin-top:6px}.bar i{display:block;height:5px;background:var(--p);border-radius:3px}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--p)}
+.chips{display:flex;gap:6px;margin:6px 0}.chips button{width:auto;padding:6px 12px;margin:0;text-align:center}.chips .on{background:var(--p);color:#fff;border-color:var(--p)}
+.seg{display:flex;gap:2px;margin:10px 0}.seg i{flex:1;height:7px;border-radius:2px;background:var(--b);cursor:pointer}
+.seg .ok{background:var(--g)}.seg .no{background:var(--r)}.seg .cur{outline:2px solid var(--t);outline-offset:1px}
+.opt{display:flex;gap:10px;align-items:flex-start;border-width:2px}
+.opt b{font-family:system-ui,sans-serif;font-size:.8em;min-width:1.5em;height:1.5em;line-height:1.5em;text-align:center;border-radius:50%;background:var(--bg);flex:none;margin-top:.1em}
+.opt.good{border-color:var(--g);background:var(--gb)}.opt.bad{border-color:var(--r);background:var(--rb)}
+.q{font-size:1.06em;margin:.6em 0 .9em}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--c);border-top:1px solid var(--b);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.nav div{max-width:640px;margin:auto;display:flex;gap:10px}.nav button{margin:0;text-align:center;flex:1}.nav button:disabled{opacity:.35}
+textarea{width:100%;font:inherit;font-size:.9em;color:inherit;background:var(--bg);border:1px solid var(--b);border-radius:8px;padding:8px;margin-top:8px;min-height:60px}
+.big{font-size:44px;font-weight:700;margin:4px 0}
+.tag{display:inline-block;font:12px system-ui,sans-serif;border:1px solid var(--b);border-radius:20px;padding:1px 9px;color:var(--m);margin-right:4px}
+#card{touch-action:pan-y}
+@media(prefers-reduced-motion:no-preference){#card{animation:in .18s ease-out}@keyframes in{from{opacity:.4;transform:translateX(var(--sx,0))}}}
 </style></head><body><main id="app"></main>
 <script>
-const B=['questions.json'],DAY=864e5,IV=[0,1,3,7,14];let Q=[],L=[],i=0,done=0;
-const ld=()=>{try{return JSON.parse(localStorage.fm)||{}}catch(e){return{}}};let S=ld();S.s=S.s||{};S.f=S.f||[];
-const sv=()=>{try{localStorage.fm=JSON.stringify(S)}catch(e){}},app=document.getElementById('app'),sh=a=>a.sort(()=>Math.random()-.5);
-async function init(){Q=(await Promise.all(B.map(f=>fetch(f).then(r=>r.json()).catch(()=>[])))).flat();home()}
-function home(){const now=Date.now(),e=Q.map(q=>S.s[q.id]).filter(Boolean),n=e.reduce((x,s)=>x+s.c+s.w,0),c=e.reduce((x,s)=>x+s.c,0),due=Q.filter(q=>S.s[q.id]&&S.s[q.id].d<=now).length,T={};
-Q.forEach(q=>{const t=T[q.t]=T[q.t]||{n:0,s:0,c:0,w:0},s=S.s[q.id];t.n++;if(s){t.s++;t.c+=s.c;t.w+=s.w}});
-const wr=Q.filter(q=>S.s[q.id]&&S.s[q.id].k==0).length;
-app.innerHTML=`<h1>Fellowship MCQs</h1><div class=m>${Q.length} questions · ${n?Math.round(100*c/n)+'% correct':'not started'} · ${due} due</div>
-<button class=pri onclick="go('today')">Today's 20</button><button onclick="go('m')">Mixed bag: 30 random from all topics</button>
-<div class=card><b>By topic</b>${Object.keys(T).map(k=>{const t=T[k],a=t.c+t.w;return`<button onclick="go('t','${k}')"><div class=row><span>${k}</span><small>${t.s}/${t.n} seen${a?' · '+Math.round(100*t.c/a)+'%':''}</small></div><div class=bar><i style="width:${100*t.s/t.n}%"></i></div></button>`}).join('')}</div>
-<div class=card><b>Review</b><button onclick="go('w')">Missed questions (${wr})</button><button onclick="go('f')">Flagged (${S.f.length})</button></div>
-<div class=card><b>Backup</b><button onclick="dl('progress.json',S)">Export progress</button><button onclick="document.getElementById('imp').click()">Import progress</button><button onclick="dl('flagged.json',Q.filter(q=>S.f.includes(q.id)))">Export flagged questions</button><input id=imp type=file hidden onchange="imp(this)"></div>`}
-function go(m,t){const now=Date.now(),s=q=>S.s[q.id];let l;
-if(m=='today'){const d=Q.filter(q=>s(q)&&s(q).d<=now),nw=sh(Q.filter(q=>!s(q)));l=sh(d).concat(nw).slice(0,20)}
-else if(m=='m')l=sh(Q.slice()).slice(0,30);else if(m=='t')l=sh(Q.filter(q=>q.t==t));else if(m=='w')l=Q.filter(q=>s(q)&&s(q).k==0);else l=Q.filter(q=>S.f.includes(q.id));
-if(!l.length){alert('Nothing here yet.');return}L=l;i=0;show()}
-function show(){if(i>=L.length){home();return}done=0;const q=L[i];
-app.innerHTML=`<div class=row><button onclick=home()>Exit</button><span class=m>${i+1} of ${L.length}</span></div><div class=card><small>${q.t} · ${['Easy','Medium','Hard'][q.d-1]}</small><p><b>${q.q}</b></p><div id=o>${q.o.map((x,j)=>`<button onclick=ans(${j})>${'ABCD'[j]}. ${x}</button>`).join('')}</div><div id=x></div></div>`}
-function ans(j){if(done)return;done=1;const q=L[i],ok=j==q.a,s=S.s[q.id]=S.s[q.id]||{k:0,d:0,c:0,w:0};
-if(ok){s.c++;s.k=Math.min(s.k+1,4)}else{s.w++;s.k=0}s.d=Date.now()+IV[s.k]*DAY;sv();
-[...document.getElementById('o').children].forEach((b,k)=>{b.disabled=1;if(k==q.a)b.style.borderColor='var(--g)';else if(k==j)b.style.borderColor='var(--r)'});
-document.getElementById('x').innerHTML=`<p style="color:var(${ok?'--g':'--r'})"><b>${ok?'Correct':'Answer: '+'ABCD'[q.a]}</b></p><p>${q.e}</p><div class=pearl><b>Pearl</b><br>${q.p}</div><small>Ref: ${q.r}</small><button onclick=fl(this)>${S.f.includes(q.id)?'Unflag':'Flag as wrong or unclear'}</button><button class=pri onclick="i++;show()">Next</button>`}
-function fl(b){const id=L[i].id,k=S.f.indexOf(id);k<0?S.f.push(id):S.f.splice(k,1);sv();b.textContent=k<0?'Unflag':'Flag as wrong or unclear'}
+const DAY=864e5,IV=[0,1,3,7,14],$=id=>document.getElementById(id),app=$('app');
+let RT=[],Q=[],BY={},TL=[],cur=null,L=[],S;
+const ld=()=>{try{return JSON.parse(localStorage.fm)||{}}catch(e){return{}}};
+const norm=o=>({s:o.s||{},f:o.f||[],ss:o.ss||{},n:o.n||{},dy:o.dy||{},last:o.last||null,mc:o.mc||30,fs:o.fs||17,th:o.th||'auto'});
+S=norm(ld());
+const sv=()=>{try{localStorage.fm=JSON.stringify(S)}catch(e){}};
+const today=()=>new Date().toLocaleDateString('en-CA');
+const sh=a=>{for(let n=a.length;n>1;){const j=Math.random()*n--|0;[a[n],a[j]]=[a[j],a[n]]}return a};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function theme(){document.documentElement.dataset.th=S.th;document.documentElement.style.setProperty('--fs',S.fs+'px')}
+async function init(){
+ let a=await fetch('questions.json').then(r=>r.json()).catch(()=>[]);
+ const seen=new Set();Q=a.filter(q=>{const k=q.q.trim().toLowerCase();if(seen.has(q.id)||seen.has(k))return false;seen.add(q.id);seen.add(k);return true});
+ Q.forEach(q=>BY[q.id]=q);TL=[...new Set(Q.map(q=>q.t))];
+ Object.keys(S.ss).forEach(k=>{if(k[0]=='d'&&k!='d:'+today())delete S.ss[k]});
+ theme();home()}
+const doneN=s=>s.ids.filter(id=>id in s.a).length;
+const live=k=>{const s=S.ss[k];return s&&s.ids.length&&doneN(s)<s.ids.length?s:null};
+const nm=s=>s.m=='t'?TL[s.t]:{today:"Today's set",m:'Mixed bag',w:'Missed questions',f:'Flagged',r:'Retry missed'}[s.m];
+function streak(){let n=0,d=new Date();if(!S.dy[d.toLocaleDateString('en-CA')])d=new Date(d-DAY);
+ while(S.dy[d.toLocaleDateString('en-CA')]){n++;d=new Date(d-DAY)}return n}
+function home(){
+ cur=null;const now=Date.now(),T={};
+ const e=Q.map(q=>S.s[q.id]).filter(Boolean),n=e.reduce((x,s)=>x+s.c+s.w,0),c=e.reduce((x,s)=>x+s.c,0),
+ due=Q.filter(q=>S.s[q.id]&&S.s[q.id].d<=now).length,wr=Q.filter(q=>S.s[q.id]&&S.s[q.id].k==0).length,td=S.dy[today()]||0,st=streak();
+ Q.forEach(q=>{const t=T[q.t]=T[q.t]||{n:0,s:0,c:0,w:0},s=S.s[q.id];t.n++;if(s){t.s++;t.c+=s.c;t.w+=s.w}});
+ const ls=S.last&&live(S.last);
+ const rb=(lbl,key,go,rs)=>{const s=live(key);return s?`<div class=two><button onclick="${go}"><b>Continue</b> ${lbl}<br><small>${doneN(s)} of ${s.ids.length} done</small></button><button onclick="${rs}" aria-label="Start over" title="Start new set">↺</button></div>`:`<button onclick="${go}">${lbl}</button>`};
+ app.innerHTML=`<h1>Fellowship MCQs</h1><div class=m>${Q.length} questions · ${n?Math.round(100*c/n)+'% correct':'not started'} · ${due} due for review</div>
+ <div class=card><div class=row><span><b>${td}</b> <small>of 20 answered today</small></span><small>${st?st+'-day streak':'no streak yet'}</small></div><div class=bar><i style="width:${Math.min(100,td*5)}%"></i></div></div>
+ ${ls?`<button class=pri onclick="resume('${S.last}')">Continue ${esc(nm(ls))} · ${doneN(ls)}/${ls.ids.length}</button>`:''}
+ ${rb("Today's 20",'d:'+today(),"go('today')","go('today',null,1)")}
+ ${rb('Mixed bag','m',"go('m')","go('m',null,1)")}
+ <div class=chips><small style="align-self:center">Mixed size</small>${[10,20,30,50].map(x=>`<button class="${S.mc==x?'on':''}" onclick="S.mc=${x};sv();home()">${x}</button>`).join('')}</div>
+ <div class=card><b>By topic</b>${TL.map((k,j)=>{const t=T[k],a=t.c+t.w,s=live('t:'+k);return`<div class=two><button onclick="go('t',${j})"><div class=row><span>${esc(k)}</span><small>${s?'Resume '+doneN(s)+'/'+s.ids.length:t.s+'/'+t.n+' seen'}${a?' · '+Math.round(100*t.c/a)+'%':''}</small></div><div class=bar><i style="width:${100*t.s/t.n}%"></i></div></button>${s?`<button onclick="go('t',${j},1)" aria-label="Start over" title="Start new round">↺</button>`:''}</div>`}).join('')}</div>
+ <div class=card><b>Review</b><button onclick="go('w')">Missed questions (${wr})</button><button onclick="go('f')">Flagged (${S.f.length})</button></div>
+ <div class=card><b>Settings</b><div class=chips><button onclick="S.fs=Math.max(14,S.fs-1);sv();theme();home()">A−</button><button onclick="S.fs=Math.min(24,S.fs+1);sv();theme();home()">A+</button><button onclick="S.th={auto:'light',light:'dark',dark:'auto'}[S.th];sv();theme();home()">Theme: ${S.th}</button></div></div>
+ <div class=card><b>Backup</b><button onclick="dl('progress.json',S)">Export progress</button><button onclick="$('imp').click()">Import progress</button><button onclick="dl('flagged.json',Q.filter(q=>S.f.includes(q.id)))">Export flagged questions</button><input id=imp type=file hidden onchange="imp(this)"></div>`}
+function pick(pool,n){const u=sh(pool.filter(q=>!S.s[q.id])),r=sh(pool.filter(q=>S.s[q.id])).sort((a,b)=>(S.s[a.id].t||0)-(S.s[b.id].t||0));return u.concat(r).slice(0,n).map(q=>q.id)}
+function resume(key){cur=S.ss[key];S.last=key;sv();doneN(cur)>=cur.ids.length?results():show()}
+function newSet(){const m=cur.m,t=cur.t;m=='r'?home():go(m,t,1)}
+function go(m,t,force){
+ t=t??null;const key=m=='t'?'t:'+TL[t]:m=='today'?'d:'+today():m;let s=S.ss[key];
+ if(s&&!force&&!['w','f','r'].includes(m)){cur=s;S.last=key;sv();return doneN(s)>=s.ids.length?results():(s.i=Math.min(s.i,s.ids.length-1),show())}
+ let ids;const k=q=>S.s[q.id];
+ if(m=='today'){const d=Q.filter(q=>k(q)&&k(q).d<=Date.now()).sort((a,b)=>k(a).d-k(b).d);ids=d.concat(sh(Q.filter(q=>!k(q)))).map(q=>q.id).slice(0,20)}
+ else if(m=='m')ids=pick(Q,S.mc);else if(m=='t')ids=pick(Q.filter(q=>q.t==TL[t]),1e4);
+ else if(m=='w')ids=sh(Q.filter(q=>k(q)&&k(q).k==0)).map(q=>q.id);
+ else if(m=='f')ids=Q.filter(q=>S.f.includes(q.id)).map(q=>q.id);
+ else ids=t;
+ if(!ids.length){alert('Nothing here yet.');return}
+ cur=S.ss[key]={m,t,ids,i:0,a:{}};S.last=key;sv();show()}
+function show(){
+ if(!cur)return;L=cur.ids.map(id=>BY[id]);const n=L.length,q=L[cur.i],a=cur.a[q.id],ans=a!==undefined;
+ const seg=L.map((x,j)=>{const v=cur.a[x.id];return`<i class="${v===undefined?'':v==x.a?'ok':'no'} ${j==cur.i?'cur':''}" onclick="jump(${j})"></i>`}).join('');
+ app.innerHTML=`<div class=row><button class=sm onclick="home()">← Exit</button><span class=m>${esc(nm(cur))} · ${cur.i+1} of ${n}</span></div><div class=seg>${seg}</div>
+ <div class=card id=card><span class=tag>${esc(q.t)}</span><span class=tag>${['Easy','Medium','Hard'][q.d-1]||''}</span><div class=q><b>${q.q}</b></div><div id=o>${q.o.map((x,j)=>`<button class="opt ${ans?(j==q.a?'good':j==a?'bad':''):''}" ${ans?'disabled':''} onclick=pk(${j})><b>${'ABCD'[j]}</b><span>${x}</span></button>`).join('')}</div>
+ ${ans?`<p style="color:var(${a==q.a?'--g':'--r'})"><b>${a==q.a?'Correct':'Answer: '+'ABCD'[q.a]}</b></p><p>${q.e}</p><div class=pearl><b>Pearl</b><br>${q.p}</div><small>Ref: ${q.r}</small><button onclick=fl(this)>${S.f.includes(q.id)?'Unflag':'Flag as wrong or unclear'}</button><textarea id=nt placeholder="Your note on this question" oninput="S.n[L[cur.i].id]=this.value;sv()">${esc(S.n[q.id]||'')}</textarea>`:'<small>Swipe left or right to move between questions</small>'}</div>
+ <div class=nav><div><button onclick=mv(-1) ${cur.i?'':'disabled'}>‹ Previous</button><button class="${ans?'pri':''}" onclick=mv(1)>${cur.i==n-1?'Finish':'Next ›'}</button></div></div>`;
+ const c=$('card');let x0,y0;c.ontouchstart=e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY};
+ c.ontouchend=e=>{const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy)){c.style.setProperty('--sx',dx<0?'30px':'-30px');mv(dx<0?1:-1)}}}
+function mv(d){const n=cur.ids.length;if(cur.i+d<0)return;if(cur.i+d>=n){cur.i=n-1;sv();return results()}cur.i+=d;sv();scrollTo(0,0);show()}
+function jump(j){cur.i=j;sv();scrollTo(0,0);show()}
+function pk(j){const q=L[cur.i];if(q.id in cur.a)return;cur.a[q.id]=j;
+ const s=S.s[q.id]=S.s[q.id]||{k:0,d:0,c:0,w:0},ok=j==q.a;
+ if(ok){s.c++;s.k=Math.min(s.k+1,4)}else{s.w++;s.k=0}s.d=Date.now()+IV[s.k]*DAY;s.t=Date.now();S.dy[today()]=(S.dy[today()]||0)+1;
+ if(navigator.vibrate)navigator.vibrate(ok?15:[30,40,30]);sv();const y=scrollY;show();scrollTo(0,y)}
+function fl(b){const id=L[cur.i].id,k=S.f.indexOf(id);k<0?S.f.push(id):S.f.splice(k,1);sv();b.textContent=k<0?'Unflag':'Flag as wrong or unclear'}
+function results(){
+ const n=cur.ids.length,r=cur.ids.filter(id=>cur.a[id]==BY[id].a).length,an=doneN(cur),miss=cur.ids.filter(id=>id in cur.a&&cur.a[id]!=BY[id].a),skip=n-an;
+ app.innerHTML=`<div class=card><small>${esc(nm(cur))}</small><div class=big>${r} / ${n}</div><div class=m>${an?Math.round(100*r/an)+'% of answered correct':''}${skip?' · '+skip+' unanswered':''}</div><div class=bar><i style="width:${100*r/n}%"></i></div></div>
+ ${skip?`<button class=pri onclick="cur.i=cur.ids.findIndex(id=>!(id in cur.a));show()">Go to unanswered (${skip})</button>`:''}
+ ${miss.length?`<button class="${skip?'':'pri'}" onclick="go('r',RT,1)">Retry ${miss.length} missed</button>`:''}
+ <button onclick="jump(0)">Review all questions</button><button onclick="newSet()">Start a new set</button><button onclick="home()">Home</button>`;
+ RT=miss}
+document.addEventListener('keydown',e=>{if(!cur||e.target.tagName=='TEXTAREA'||!$('card'))return;
+ const k=e.key.toLowerCase(),j='abcd'.indexOf(k)>=0?'abcd'.indexOf(k):'1234'.indexOf(k);
+ if(k=='arrowright'||k=='enter')mv(1);else if(k=='arrowleft')mv(-1);else if(j>=0&&j<L[cur.i].o.length)pk(j)});
 function dl(n,o){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}));a.download=n;a.click()}
-function imp(el){const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);S={s:o.s||{},f:o.f||[]};sv();home()}catch(e){alert('Not a valid progress file.')}};r.readAsText(el.files[0])}
+function imp(el){const r=new FileReader();r.onload=()=>{try{S=norm(JSON.parse(r.result));sv();theme();home()}catch(e){alert('Not a valid progress file.')}};r.readAsText(el.files[0])}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');init();
 </script></body></html>
