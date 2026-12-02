@@ -51,7 +51,7 @@ async function init(){
  Object.keys(S.ss).forEach(k=>{if(k[0]=='d'&&k!='d:'+today())delete S.ss[k]});
  theme();home()}
 const doneN=s=>s.ids.filter(id=>id in s.a).length;
-const live=k=>{const s=S.ss[k];return s&&s.ids.length&&doneN(s)<s.ids.length?s:null};
+const live=k=>{const s=S.ss[k];return s&&doneN(s)>0&&doneN(s)<s.ids.length?s:null};
 const nm=s=>s.m=='t'?TL[s.t]:{today:"Today's set",m:'Mixed bag',w:'Missed questions',f:'Flagged',r:'Retry missed'}[s.m];
 function streak(){let n=0,d=new Date();if(!S.dy[d.toLocaleDateString('en-CA')])d=new Date(d-DAY);
  while(S.dy[d.toLocaleDateString('en-CA')]){n++;d=new Date(d-DAY)}return n}
@@ -68,7 +68,7 @@ function home(){
  ${rb("Today's 20",'d:'+today(),"go('today')","go('today',null,1)")}
  ${rb('Mixed bag','m',"go('m')","go('m',null,1)")}
  <div class=chips><small style="align-self:center">Mixed size</small>${[10,20,30,50].map(x=>`<button class="${S.mc==x?'on':''}" onclick="S.mc=${x};sv();home()">${x}</button>`).join('')}</div>
- <div class=card><b>By topic</b>${TL.map((k,j)=>{const t=T[k],a=t.c+t.w,s=live('t:'+k);return`<div class=two><button onclick="go('t',${j})"><div class=row><span>${esc(k)}</span><small>${s?'Resume '+doneN(s)+'/'+s.ids.length:t.s+'/'+t.n+' seen'}${a?' · '+Math.round(100*t.c/a)+'%':''}</small></div><div class=bar><i style="width:${100*t.s/t.n}%"></i></div></button>${s?`<button onclick="go('t',${j},1)" aria-label="Start over" title="Start new round">↺</button>`:''}</div>`}).join('')}</div>
+ <div class=card><b>By topic</b>${TL.map((k,j)=>{const t=T[k],a=t.c+t.w,s=live('t:'+k);return`<div class=two><button onclick="go('t',${j})"><div class=row><span>${esc(k)}</span><small>${t.s}/${t.n} seen${a?' · '+Math.round(100*t.c/a)+'% correct':''}</small></div>${s?`<small style="color:var(--p)">Resume at question ${s.i+1} of ${s.ids.length}</small>`:''}<div class=bar><i style="width:${100*t.s/t.n}%"></i></div></button>${s?`<button onclick="go('t',${j},1)" aria-label="Start over" title="Start new round">↺</button>`:''}</div>`}).join('')}</div>
  <div class=card><b>Review</b><button onclick="go('w')">Missed questions (${wr})</button><button onclick="go('f')">Flagged (${S.f.length})</button></div>
  <div class=card><b>Settings</b><div class=chips><button onclick="S.fs=Math.max(14,S.fs-1);sv();theme();home()">A−</button><button onclick="S.fs=Math.min(24,S.fs+1);sv();theme();home()">A+</button><button onclick="S.th={auto:'light',light:'dark',dark:'auto'}[S.th];sv();theme();home()">Theme: ${S.th}</button></div></div>
  <div class=card><b>Backup</b><button onclick="dl('progress.json',S)">Export progress</button><button onclick="$('imp').click()">Import progress</button><button onclick="dl('flagged.json',Q.filter(q=>S.f.includes(q.id)))">Export flagged questions</button><input id=imp type=file hidden onchange="imp(this)"></div>`}
