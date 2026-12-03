@@ -9054,5 +9054,1285 @@
   "e": "Slice imaging reduces overlapping tissue, so fewer false-positive recalls.",
   "p": "Combined 2D plus DBT roughly doubles the dose, whereas synthesised 2D reduces it. Calcification detection is similar. Supplemental screening is still considered in dense breasts.",
   "r": "ACR; RSNA tomosynthesis data"
+ },
+ {
+  "id": "BIO-001",
+  "t": "Biostats",
+  "d": 1,
+  "q": "In 80 patients with surgically proven appendicitis, CT identified 72. What is the sensitivity of CT?",
+  "o": [
+   "10%",
+   "72%",
+   "80%",
+   "90%"
+  ],
+  "a": 3,
+  "e": "Sensitivity = TP / (TP + FN). Here TP = 72 and FN = 80 - 72 = 8, so 72/80 = 90%.",
+  "p": "72% is just the raw count, and 10% is the false negative rate (1 - sensitivity). Sensitivity uses only the diseased patients as its denominator.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-002",
+  "t": "Biostats",
+  "d": 1,
+  "q": "In 120 patients without appendicitis, CT was negative in 108. What is the specificity?",
+  "o": [
+   "12%",
+   "10%",
+   "95%",
+   "90%"
+  ],
+  "a": 3,
+  "e": "Specificity = TN / (TN + FP). TN = 108 and FP = 120 - 108 = 12, so 108/120 = 90%.",
+  "p": "The false positive rate is 12/120 = 10%, which equals 1 - specificity. Specificity uses only the non-diseased patients as its denominator.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-003",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Ultrasound for testicular torsion gave 45 true positives and 15 false positives. What is the positive predictive value?",
+  "o": [
+   "25%",
+   "75%",
+   "45%",
+   "60%"
+  ],
+  "a": 1,
+  "e": "PPV = TP / (TP + FP) = 45 / (45 + 15) = 45/60 = 75%.",
+  "p": "PPV looks along the test-positive row. 25% is the proportion of positives that are false (15/60). PPV depends on prevalence, unlike sensitivity and specificity.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-004",
+  "t": "Biostats",
+  "d": 2,
+  "q": "MRI shows 170 true negatives and 10 false negatives. What is the negative predictive value?",
+  "o": [
+   "5.6%",
+   "90%",
+   "85%",
+   "94.4%"
+  ],
+  "a": 3,
+  "e": "NPV = TN / (TN + FN) = 170 / (170 + 10) = 170/180 = 94.4%.",
+  "p": "NPV looks along the test-negative row. 5.6% is 1 - NPV (the chance a negative test is wrong). NPV falls as prevalence rises.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-005",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A CT test gives TP 90, FP 30, FN 10, TN 170. What is the specificity?",
+  "o": [
+   "90%",
+   "94.4%",
+   "85%",
+   "75%"
+  ],
+  "a": 2,
+  "e": "Specificity = TN / (TN + FP) = 170 / 200 = 85%.",
+  "p": "For the same table: sensitivity = 90/100 = 90%, PPV = 90/120 = 75%, NPV = 170/180 = 94.4%. Each metric has a different denominator, so always identify the row or column first.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-006",
+  "t": "Biostats",
+  "d": 2,
+  "q": "The same CT protocol is applied in a population with a higher disease prevalence. Which change is expected?",
+  "o": [
+   "PPV increases and NPV decreases",
+   "Specificity decreases",
+   "Sensitivity increases",
+   "PPV decreases and NPV increases"
+  ],
+  "a": 0,
+  "e": "Sensitivity and specificity are properties of the test and stay (in principle) constant. With more diseased patients, a positive result is more likely to be a true positive, so PPV rises and NPV falls.",
+  "p": "Spectrum effects can still shift sensitivity and specificity in practice. Likelihood ratios are the prevalence-independent way to combine test results with pre-test probability.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-007",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A radiologist's test has sensitivity 80% and specificity 90%. What is LR+?",
+  "o": [
+   "4",
+   "8",
+   "0.22",
+   "0.89"
+  ],
+  "a": 1,
+  "e": "LR+ = sensitivity / (1 - specificity) = 0.80 / 0.10 = 8.",
+  "p": "LR+ above 10 strongly rules in disease. 0.22 is LR- for this same test. 'LR+ of 8' means a positive result is eight times as likely in a diseased patient as in a healthy one.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-008",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A radiologist's test has sensitivity 80% and specificity 90%. What is LR-?",
+  "o": [
+   "8",
+   "0.89",
+   "0.22",
+   "0.11"
+  ],
+  "a": 2,
+  "e": "LR- = (1 - sensitivity) / specificity = 0.20 / 0.90 = 0.22.",
+  "p": "LR- below 0.1 strongly rules out disease; 0.22 is a modest reduction. Do not confuse with specificity (0.90) or its complement (0.10).",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-009",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A patient has a 10% pre-test probability of pulmonary embolism. A test has LR+ of 9 and is positive. What is the post-test probability?",
+  "o": [
+   "50%",
+   "19%",
+   "65%",
+   "90%"
+  ],
+  "a": 0,
+  "e": "Pre-test odds = 0.10/0.90 = 0.111. Post-test odds = 0.111 x 9 = 1.0. Probability = 1.0 / (1 + 1.0) = 50%.",
+  "p": "Never multiply the probability by the LR (that would give 90%). Always convert to odds first: odds = p/(1-p), then probability = odds/(1+odds).",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-010",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A patient has a 50% pre-test probability of disease. A negative test has LR- of 0.1. What is the post-test probability?",
+  "o": [
+   "9.1%",
+   "1%",
+   "5%",
+   "10%"
+  ],
+  "a": 0,
+  "e": "Pre-test odds = 0.5/0.5 = 1. Post-test odds = 1 x 0.1 = 0.1. Probability = 0.1 / (1 + 0.1) = 9.1%.",
+  "p": "The common trap is reporting 10% (the odds). Odds and probability are only about equal when the probability is small.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-011",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A test yields TP 40, FP 20, FN 10, TN 130. What is the accuracy?",
+  "o": [
+   "66.7%",
+   "86.7%",
+   "80%",
+   "85%"
+  ],
+  "a": 3,
+  "e": "Accuracy = (TP + TN) / total = (40 + 130) / 200 = 85%.",
+  "p": "80% is the sensitivity (40/50), 86.7% the specificity (130/150), and 66.7% the PPV (40/60). Accuracy depends on prevalence and can hide poor performance when disease is rare.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-012",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A test has sensitivity 85% and specificity 80% at a given threshold. What is the Youden index?",
+  "o": [
+   "1.65",
+   "0.85",
+   "0.15",
+   "0.65"
+  ],
+  "a": 3,
+  "e": "Youden index = sensitivity + specificity - 1 = 0.85 + 0.80 - 1 = 0.65.",
+  "p": "The threshold with the highest Youden index is the one furthest from the diagonal line on the ROC curve and is a common 'optimal cut-off'. It weights false positives and false negatives equally.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-013",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A test has sensitivity 92%. What is its false negative rate?",
+  "o": [
+   "8%",
+   "92%",
+   "2%",
+   "28%"
+  ],
+  "a": 0,
+  "e": "False negative rate = 1 - sensitivity = 1 - 0.92 = 8%.",
+  "p": "Likewise, the false positive rate = 1 - specificity. These rates use the diseased and non-diseased groups as denominators respectively.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-014",
+  "t": "Biostats",
+  "d": 1,
+  "q": "An ROC curve with an area under the curve (AUC) of 0.5 indicates:",
+  "o": [
+   "Specificity of 100%",
+   "Sensitivity of only 50%",
+   "Discrimination no better than chance",
+   "Perfect discrimination"
+  ],
+  "a": 2,
+  "e": "An AUC of 0.5 corresponds to the diagonal line, which is the same as flipping a coin.",
+  "p": "AUC 1.0 is perfect. A common rule of thumb: 0.7-0.8 acceptable, 0.8-0.9 excellent, above 0.9 outstanding. An AUC below 0.5 means the test labels are inverted.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-015",
+  "t": "Biostats",
+  "d": 1,
+  "q": "An ROC curve plots:",
+  "o": [
+   "Sensitivity against 1 - specificity",
+   "Specificity against 1 - sensitivity",
+   "PPV against NPV",
+   "Sensitivity against prevalence"
+  ],
+  "a": 0,
+  "e": "ROC is the true positive rate (sensitivity) on the y-axis versus the false positive rate (1 - specificity) on the x-axis across all thresholds.",
+  "p": "The top-left corner represents sensitivity 1.0 and specificity 1.0. ROC curves are independent of prevalence, which makes them useful for comparing tests.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-016",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A radiologist lowers the threshold for calling a lung nodule malignant, so more nodules are called positive. What is expected?",
+  "o": [
+   "Both sensitivity and specificity increase",
+   "Sensitivity decreases and specificity increases",
+   "Neither changes",
+   "Sensitivity increases and specificity decreases"
+  ],
+  "a": 3,
+  "e": "A more liberal threshold catches more true disease but also more false positives, moving up and to the right along the ROC curve.",
+  "p": "Sensitivity and specificity trade off along a single ROC curve. A better test shifts the whole curve towards the top-left corner.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-017",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A test with very high sensitivity returns a negative result. This most helps to:",
+  "o": [
+   "Rule in disease (SpPin)",
+   "Show the test lacks specificity",
+   "Confirm that the PPV is high",
+   "Rule out disease (SnNout)"
+  ],
+  "a": 3,
+  "e": "SnNout: a highly Sensitive test, when Negative, rules OUT the disease because it rarely misses cases.",
+  "p": "Use highly sensitive tests when missing disease is costly, for example D-dimer or screening tests.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-018",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A test with very high specificity returns a positive result. This most helps to:",
+  "o": [
+   "Rule out disease (SnNout)",
+   "Show sensitivity is also high",
+   "Rule in disease (SpPin)",
+   "Show the disease is rare"
+  ],
+  "a": 2,
+  "e": "SpPin: a highly Specific test, when Positive, rules IN the disease because false positives are rare.",
+  "p": "Confirmatory tests, such as biopsy after a positive screening mammogram, should be highly specific.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-019",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Which property is most desirable for a population screening test?",
+  "o": [
+   "High sensitivity",
+   "High specificity only",
+   "Low cost regardless of accuracy",
+   "A very high disease prevalence"
+  ],
+  "a": 0,
+  "e": "A screening test should miss as few cases as possible, so high sensitivity is prioritised. Positives are then confirmed with a more specific test.",
+  "p": "Screening principles also include an acceptable test, a treatable disease with a detectable pre-clinical phase, and a benefit that outweighs harm.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-020",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Which pair of measures does NOT depend on disease prevalence (in principle)?",
+  "o": [
+   "PPV and NPV",
+   "PPV and accuracy",
+   "Sensitivity and specificity",
+   "NPV and accuracy"
+  ],
+  "a": 2,
+  "e": "Sensitivity is calculated within diseased patients and specificity within non-diseased patients, so prevalence does not enter the formulas.",
+  "p": "PPV, NPV and accuracy all change with prevalence. Likelihood ratios are also prevalence independent.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-021",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A positive CT result has LR+ of 12. This means:",
+  "o": [
+   "It decreases the odds of disease",
+   "It slightly increases the odds of disease",
+   "The result strongly increases the odds of disease",
+   "The post-test probability is 12%"
+  ],
+  "a": 2,
+  "e": "LR+ of 12 means a positive result is 12 times more likely in diseased than non-diseased patients. An LR+ above 10 is considered strong evidence for ruling in.",
+  "p": "The post-test probability still depends on the pre-test probability. LR of 1 changes nothing; LR+ of 2-5 gives small to moderate increases.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-022",
+  "t": "Biostats",
+  "d": 1,
+  "q": "In a trial, 30% of control patients have the event versus 20% of treated patients. What is the NNT?",
+  "o": [
+   "30",
+   "20",
+   "10",
+   "5"
+  ],
+  "a": 2,
+  "e": "ARR = 30% - 20% = 10% (0.10). NNT = 1 / ARR = 1 / 0.10 = 10.",
+  "p": "NNT = number of patients to treat to prevent one event. Remember to use the absolute, not relative, risk reduction.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-023",
+  "t": "Biostats",
+  "d": 1,
+  "q": "In a cohort, 12% of exposed and 6% of unexposed patients develop the outcome. What is the relative risk?",
+  "o": [
+   "2.0",
+   "6.0",
+   "12.0",
+   "0.5"
+  ],
+  "a": 0,
+  "e": "RR = risk in exposed / risk in unexposed = 12% / 6% = 2.0.",
+  "p": "An RR of 1 means no association, above 1 means increased risk, below 1 means reduced risk. Cohort studies give RR directly.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-024",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Event rate is 40% in the control group and 30% in the treated group. What is the relative risk reduction?",
+  "o": [
+   "75%",
+   "25%",
+   "30%",
+   "10%"
+  ],
+  "a": 1,
+  "e": "RR = 30/40 = 0.75. RRR = 1 - RR = 25%, or ARR/control risk = 10/40 = 25%.",
+  "p": "10% is the absolute risk reduction. Relative figures sound larger than absolute ones, so always look at both.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-025",
+  "t": "Biostats",
+  "d": 3,
+  "q": "In a case-control study, 30 of 100 cases and 10 of 100 controls were exposed. What is the odds ratio?",
+  "o": [
+   "7.0",
+   "3.0",
+   "0.26",
+   "3.86"
+  ],
+  "a": 3,
+  "e": "Cases: 30 exposed, 70 unexposed. Controls: 10 exposed, 90 unexposed. OR = (30 x 90) / (70 x 10) = 2700/700 = 3.86.",
+  "p": "3.0 would be the ratio of exposure proportions (30/10). OR approximates RR only when the outcome is rare. Case-control studies can only give an OR, not RR.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-026",
+  "t": "Biostats",
+  "d": 2,
+  "q": "An intervention reduces the absolute risk of an event by 4%. What is the NNT?",
+  "o": [
+   "25",
+   "100",
+   "4",
+   "40"
+  ],
+  "a": 0,
+  "e": "NNT = 1 / ARR = 1 / 0.04 = 25.",
+  "p": "NNH (number needed to harm) is calculated the same way from the absolute risk increase. A smaller NNT means a more effective intervention.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-027",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A trial reports a hazard ratio of 0.6 for a new treatment versus control. This means:",
+  "o": [
+   "60% of patients survive",
+   "The treatment works in 60% of patients",
+   "40% of patients die",
+   "A 40% lower instantaneous event rate at any given time"
+  ],
+  "a": 3,
+  "e": "A hazard ratio compares event rates over time in survival analysis. HR 0.6 = a 40% lower hazard than the control group.",
+  "p": "HR below 1 favours the treatment; HR of 1 means no difference. Hazard ratios come from Cox regression, not from simple percentages.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-028",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A study reports RR 1.4 (95% CI 0.9 to 2.1). The correct interpretation is:",
+  "o": [
+   "Proof that there is no effect",
+   "The result is not statistically significant at the 5% level",
+   "A significant reduction in risk",
+   "A significant increase in risk"
+  ],
+  "a": 1,
+  "e": "A 95% CI that includes 1 (for ratios) corresponds to p above 0.05, so the result is not statistically significant.",
+  "p": "'Not significant' does not prove no effect; the interval is wide and compatible with both mild benefit and substantial harm, suggesting low power.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-029",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A study reports p = 0.03. The correct interpretation is:",
+  "o": [
+   "If the null hypothesis were true, results this extreme would occur about 3% of the time",
+   "There is a 97% chance the finding is real",
+   "The effect size is 3%",
+   "There is a 3% chance that the null hypothesis is true"
+  ],
+  "a": 0,
+  "e": "The p-value is the probability of data at least as extreme as observed, assuming the null hypothesis is true.",
+  "p": "It is not the probability that the null is true. It also says nothing about effect size or clinical importance.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-030",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A study has 80% power. What is the probability of a type II error?",
+  "o": [
+   "80%",
+   "20%",
+   "2%",
+   "5%"
+  ],
+  "a": 1,
+  "e": "Power = 1 - beta. With power 80%, beta = 20%.",
+  "p": "Alpha (type I error, false positive) is usually set at 5%. Power rises with larger sample size, larger effect size and lower variability.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-031",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Two radiologists score BI-RADS categories with kappa = 0.55. This represents:",
+  "o": [
+   "Moderate agreement",
+   "Substantial agreement",
+   "Almost perfect agreement",
+   "Slight agreement"
+  ],
+  "a": 0,
+  "e": "Landis and Koch: 0.41-0.60 is moderate agreement.",
+  "p": "Other bands: below 0 poor, 0-0.20 slight, 0.21-0.40 fair, 0.61-0.80 substantial, 0.81-1.0 almost perfect. Weighted kappa is preferred for ordinal categories such as BI-RADS.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-032",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Cohen's kappa measures:",
+  "o": [
+   "The correlation between two continuous variables",
+   "The crude percentage of observed agreement",
+   "Diagnostic accuracy against a reference standard",
+   "Agreement beyond that expected by chance"
+  ],
+  "a": 3,
+  "e": "Kappa corrects observed agreement for the agreement expected by chance alone.",
+  "p": "It is used for categorical ratings. For continuous measurements use the ICC or a Bland-Altman analysis.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-033",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A Bland-Altman analysis of two tumour size measurements shows a mean difference of 2 mm with SD of 3 mm. What is the upper 95% limit of agreement?",
+  "o": [
+   "11.0 mm",
+   "2.0 mm",
+   "7.9 mm",
+   "5.0 mm"
+  ],
+  "a": 2,
+  "e": "Limits of agreement = mean difference +/- 1.96 x SD = 2 +/- 5.88, so the upper limit is 7.9 mm and the lower limit is -3.9 mm.",
+  "p": "5.0 mm would be the mean plus 1 SD. Whether the limits are acceptable is a clinical decision, not a statistical one.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-034",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Comparing mean tumour ADC between two independent groups of patients with normally distributed data, the appropriate test is:",
+  "o": [
+   "Paired t-test",
+   "Unpaired (independent) t-test",
+   "Log-rank test",
+   "Chi-square test"
+  ],
+  "a": 1,
+  "e": "Two independent groups with a continuous, normally distributed outcome call for an unpaired t-test.",
+  "p": "Use ANOVA for three or more groups. If data are not normal, use the Mann-Whitney U test.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-035",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Comparing non-normally distributed ADC values before and after treatment in the same patients, the appropriate test is:",
+  "o": [
+   "Chi-square test",
+   "Mann-Whitney U test",
+   "Wilcoxon signed-rank test",
+   "Unpaired t-test"
+  ],
+  "a": 2,
+  "e": "The data are paired (same patients) and non-normal, so the non-parametric paired test is the Wilcoxon signed-rank test.",
+  "p": "Mann-Whitney U is the non-parametric test for two independent groups. If the paired data were normal, use the paired t-test.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-036",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Comparing complication proportions between two groups when some expected cell counts are below 5, the appropriate test is:",
+  "o": [
+   "Fisher exact test",
+   "Paired t-test",
+   "Chi-square test",
+   "ANOVA"
+  ],
+  "a": 0,
+  "e": "Chi-square assumes adequate expected counts (generally at least 5 per cell). With small counts, use the Fisher exact test.",
+  "p": "Both tests compare proportions between independent groups. For paired proportions use McNemar.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-037",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Comparing Kaplan-Meier survival curves between two treatments, the usual test is:",
+  "o": [
+   "Unpaired t-test",
+   "Pearson correlation",
+   "McNemar test",
+   "Log-rank test"
+  ],
+  "a": 3,
+  "e": "The log-rank test compares survival curves, accounting for censoring.",
+  "p": "Cox regression provides hazard ratios and allows adjustment for other factors.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-038",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A sample of 25 patients has SD of 10 for lesion size. What is the standard error of the mean?",
+  "o": [
+   "2",
+   "0.4",
+   "5",
+   "10"
+  ],
+  "a": 0,
+  "e": "SE = SD / square root of n = 10 / 5 = 2.",
+  "p": "0.4 would result from dividing by n (25) instead of its square root. The 95% CI of the mean is mean +/- 1.96 x SE, here about +/- 3.9.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-039",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Lesion size is normally distributed with mean 50 and SD 10. Approximately 95% of values lie between:",
+  "o": [
+   "45 and 55",
+   "20 and 80",
+   "30 and 70",
+   "40 and 60"
+  ],
+  "a": 2,
+  "e": "About 95% of values lie within 2 SD (precisely 1.96 SD) of the mean: 50 +/- 20 = 30 to 70.",
+  "p": "Within 1 SD (40-60) is about 68%, and within 3 SD (20-80) about 99.7%.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-040",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Comparing the proportion of lesions detected by two readers on the same set of patients, the appropriate test is:",
+  "o": [
+   "Pearson correlation",
+   "Mann-Whitney U test",
+   "McNemar test",
+   "Unpaired chi-square test"
+  ],
+  "a": 2,
+  "e": "The readers assess the same patients, so the proportions are paired. McNemar test compares paired proportions using the discordant pairs.",
+  "p": "A chi-square test would wrongly treat the readings as independent samples.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-041",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Which design is best for showing that a new embolic agent causes better outcomes than standard therapy?",
+  "o": [
+   "Case series",
+   "Cross-sectional survey",
+   "Case-control study",
+   "Randomised controlled trial"
+  ],
+  "a": 3,
+  "e": "Randomisation balances known and unknown confounders between groups, so differences in outcome can be attributed to the intervention.",
+  "p": "Cohort and case-control studies show association, not proof of causation. Blinding and a pre-specified outcome further reduce bias.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-042",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A researcher wants to study risk factors for a rare hepatic tumour. Which design is most efficient?",
+  "o": [
+   "Cross-sectional survey",
+   "Case-control study",
+   "Prospective cohort study",
+   "Randomised controlled trial"
+  ],
+  "a": 1,
+  "e": "Case-control studies start with cases and matched controls and look back for exposures, so a rare disease does not need thousands of participants.",
+  "p": "The measure of association is the odds ratio. Weaknesses are recall bias and difficulty choosing appropriate controls.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-043",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Which design directly measures incidence and relative risk?",
+  "o": [
+   "Case report",
+   "Cross-sectional study",
+   "Case-control study",
+   "Cohort study"
+  ],
+  "a": 3,
+  "e": "A cohort follows exposed and unexposed groups over time, so new cases (incidence) and risk in each group can be counted directly.",
+  "p": "Cohort studies are good for common outcomes and multiple outcomes per exposure, but are slow and costly for rare diseases.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-044",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A survey of 500 patients measures both disease status and exposure at a single time point. This design is:",
+  "o": [
+   "Randomised trial",
+   "Case-control",
+   "Cohort",
+   "Cross-sectional"
+  ],
+  "a": 3,
+  "e": "Exposure and outcome are measured simultaneously, giving prevalence. Temporal sequence cannot be established.",
+  "p": "Cross-sectional studies cannot show that exposure came before disease. They are quick and cheap and suit prevalence estimation.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-045",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A valid diagnostic accuracy study should compare the index test with:",
+  "o": [
+   "The clinical impression of the referring doctor only",
+   "A reference standard applied to all patients regardless of the index test result",
+   "A reference standard applied only to test-positive patients",
+   "Another imaging test with unknown accuracy"
+  ],
+  "a": 1,
+  "e": "Applying one reference standard to everyone, independent of the index result and ideally blinded, avoids verification bias.",
+  "p": "STARD sets out how to report these studies and QUADAS-2 how to appraise them. Consecutive recruitment avoids selection bias.",
+  "r": "STARD 2015; QUADAS-2"
+ },
+ {
+  "id": "BIO-046",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Which reporting guideline applies to studies of diagnostic accuracy?",
+  "o": [
+   "STARD",
+   "CONSORT",
+   "STROBE",
+   "PRISMA"
+  ],
+  "a": 0,
+  "e": "STARD (Standards for Reporting of Diagnostic Accuracy) is the checklist for diagnostic accuracy studies.",
+  "p": "CONSORT is for randomised trials, STROBE for observational studies, PRISMA for systematic reviews and meta-analyses. CLAIM is the checklist for AI imaging studies.",
+  "r": "STARD 2015"
+ },
+ {
+  "id": "BIO-047",
+  "t": "Biostats",
+  "d": 2,
+  "q": "QUADAS-2 is used to:",
+  "o": [
+   "Report randomised trials",
+   "Calculate sample size",
+   "Assess risk of bias and applicability in diagnostic accuracy studies",
+   "Report AI imaging studies"
+  ],
+  "a": 2,
+  "e": "QUADAS-2 is a quality assessment tool, often used in diagnostic systematic reviews, covering patient selection, index test, reference standard and flow and timing.",
+  "p": "It is an appraisal tool, not a reporting guideline. The reporting counterpart is STARD.",
+  "r": "QUADAS-2, Whiting et al. 2011"
+ },
+ {
+  "id": "BIO-048",
+  "t": "Biostats",
+  "d": 1,
+  "q": "PRISMA is the reporting guideline for:",
+  "o": [
+   "Diagnostic accuracy studies",
+   "Observational studies",
+   "Systematic reviews and meta-analyses",
+   "Randomised trials"
+  ],
+  "a": 2,
+  "e": "PRISMA specifies how to report the search, selection and synthesis of studies in a systematic review.",
+  "p": "It includes a flow diagram showing records identified, screened and included. Registration of the protocol (e.g., PROSPERO) is encouraged.",
+  "r": "PRISMA 2020"
+ },
+ {
+  "id": "BIO-049",
+  "t": "Biostats",
+  "d": 2,
+  "q": "An I-squared of 80% in a meta-analysis indicates:",
+  "o": [
+   "Substantial heterogeneity between studies",
+   "That 80% of studies were positive",
+   "Proven publication bias",
+   "No heterogeneity"
+  ],
+  "a": 0,
+  "e": "I-squared estimates the percentage of variability across studies due to real differences rather than chance. Values above about 75% are considered high.",
+  "p": "With high heterogeneity, use a random-effects model and explore causes (population, technique, reference standard). Pooling may be inappropriate.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-050",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Asymmetry of a funnel plot in a meta-analysis suggests:",
+  "o": [
+   "Low risk of bias in all studies",
+   "Adequate sample size across studies",
+   "Perfect agreement between studies",
+   "Publication bias or small-study effects"
+  ],
+  "a": 3,
+  "e": "Small studies with negative results tend to be missing, leaving an asymmetric gap in the plot.",
+  "p": "Heterogeneity and chance can also cause asymmetry. Egger test provides a statistical assessment.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-051",
+  "t": "Biostats",
+  "d": 3,
+  "q": "Only patients with a positive CT undergo biopsy, which is the reference standard. The resulting accuracy estimate is:",
+  "o": [
+   "Both overestimated",
+   "Unbiased",
+   "Sensitivity overestimated and specificity underestimated",
+   "Sensitivity underestimated and specificity overestimated"
+  ],
+  "a": 2,
+  "e": "With partial verification, many false negatives and true negatives are never confirmed, so they are missed. Sensitivity (TP over TP+FN) rises and specificity (TN over TN+FP) falls.",
+  "p": "This is partial verification (work-up) bias. Differential verification uses different reference standards depending on the index result.",
+  "r": "STARD 2015; QUADAS-2"
+ },
+ {
+  "id": "BIO-052",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A study of an MRI sign includes only large obvious tumours and healthy volunteers. This design causes:",
+  "o": [
+   "Recall bias",
+   "Spectrum bias, overestimating accuracy",
+   "Length-time bias",
+   "Lead-time bias"
+  ],
+  "a": 1,
+  "e": "Real-world patients include small, equivocal and mimicking lesions. An extreme-case sample makes the test look better than it is.",
+  "p": "Case-control sampling in diagnostic studies often creates spectrum bias. Use consecutive patients with the clinical question of interest.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-053",
+  "t": "Biostats",
+  "d": 2,
+  "q": "The reference standard includes the result of the index test. This is:",
+  "o": [
+   "Recall bias",
+   "Incorporation bias",
+   "Length-time bias",
+   "Verification bias"
+  ],
+  "a": 1,
+  "e": "When the index test forms part of the reference standard, agreement is inflated and accuracy is overestimated.",
+  "p": "Example: a final diagnosis made by a panel that sees the CT result. The reference standard should be independent.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-054",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Radiologists reading a CT already know the biopsy result. Which bias is this?",
+  "o": [
+   "Lead-time bias",
+   "Recall bias",
+   "Spectrum bias",
+   "Review (interpretation) bias"
+  ],
+  "a": 3,
+  "e": "Knowledge of the reference standard (or clinical details) influences interpretation of the index test, inflating accuracy.",
+  "p": "Blind readers to the reference result and ideally to other tests. Test-review bias is its counterpart for the reference standard.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-055",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A screening test detects cancer 2 years earlier but death occurs at the same age. Survival from diagnosis appears 2 years longer. This is:",
+  "o": [
+   "Spectrum bias",
+   "Length-time bias",
+   "Lead-time bias",
+   "Recall bias"
+  ],
+  "a": 2,
+  "e": "Earlier diagnosis starts the survival clock sooner without changing the time of death.",
+  "p": "Mortality (death from the disease in the whole population) is the unbiased outcome for screening trials, not survival from diagnosis.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-056",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Screening preferentially detects slow-growing indolent tumours that have a better prognosis. This is:",
+  "o": [
+   "Length-time bias",
+   "Verification bias",
+   "Lead-time bias",
+   "Incorporation bias"
+  ],
+  "a": 0,
+  "e": "Slow-growing disease has a longer pre-clinical phase, so it is more likely to be caught by screening and survival looks better.",
+  "p": "Length-time bias and lead-time bias both make screening appear better. Overdiagnosis is its extreme form.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-057",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Overdiagnosis refers to:",
+  "o": [
+   "Missing disease on screening",
+   "Detection of disease that would never have caused symptoms or death",
+   "Reporting a false-positive result",
+   "Over-reading by two radiologists"
+  ],
+  "a": 1,
+  "e": "Overdiagnosis occurs when a true but indolent lesion is found and treated unnecessarily.",
+  "p": "It cannot be seen in an individual patient. It is a recognised harm of screening, together with false positives and radiation.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-058",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Randomisation primarily protects against:",
+  "o": [
+   "Measurement error",
+   "Type II error",
+   "Publication bias",
+   "Confounding, including unknown confounders"
+  ],
+  "a": 3,
+  "e": "With adequate numbers, random allocation distributes both measured and unmeasured confounders evenly between groups.",
+  "p": "Concealment of allocation avoids selection bias and blinding reduces performance and detection bias. Observational studies must adjust statistically for confounders.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-059",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Which study design is most prone to recall bias?",
+  "o": [
+   "Prospective cohort study",
+   "Randomised trial",
+   "Systematic review",
+   "Case-control study"
+  ],
+  "a": 3,
+  "e": "Cases may remember past exposures differently from controls, because they are looking for a cause.",
+  "p": "Prospective data collection and objective records reduce recall bias.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-060",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Intention-to-treat analysis analyses patients according to:",
+  "o": [
+   "Only those completing the protocol",
+   "Only those with complete imaging",
+   "The group they were randomised to, regardless of treatment received",
+   "The treatment they actually received"
+  ],
+  "a": 2,
+  "e": "ITT preserves the balance achieved by randomisation and reflects real-world effectiveness.",
+  "p": "Per-protocol analysis includes only compliant patients and can be biased. Per-protocol analyses are also typically reported for non-inferiority trials.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-061",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A non-inferiority trial concludes non-inferiority when:",
+  "o": [
+   "The sample size is large",
+   "The 95% CI for the treatment difference lies within the pre-specified non-inferiority margin",
+   "The p-value for the difference is below 0.05",
+   "The confidence interval includes zero, whatever its width"
+  ],
+  "a": 1,
+  "e": "Non-inferiority is judged against a margin set in advance, not against zero. The whole CI must exclude differences worse than that margin.",
+  "p": "A non-significant difference is not evidence of equivalence. Margins should be clinically justified. Both ITT and per-protocol analyses are usually reported.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-062",
+  "t": "Biostats",
+  "d": 1,
+  "q": "Double-blinding in a trial mainly reduces:",
+  "o": [
+   "Confounding",
+   "Type II error",
+   "Performance and detection bias",
+   "Publication bias"
+  ],
+  "a": 2,
+  "e": "When neither participants nor investigators know the allocation, behaviour and outcome assessment are not influenced.",
+  "p": "Blinding is often not possible in interventional radiology trials, so blinded outcome assessment (e.g., by a core lab) is used.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-063",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Which change would increase the required sample size of a trial?",
+  "o": [
+   "Reducing the variability of the outcome",
+   "Expecting a smaller treatment effect",
+   "Reducing the required power from 90% to 80%",
+   "Accepting a higher alpha (0.10 instead of 0.05)"
+  ],
+  "a": 1,
+  "e": "Detecting small effects needs more patients. Sample size rises with higher power, lower alpha, a smaller effect and greater variability.",
+  "p": "Add 10-20% for expected dropouts. Underpowered trials risk type II error.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-064",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A researcher makes 5 independent comparisons with an overall alpha of 0.05. What is the Bonferroni-adjusted threshold per comparison?",
+  "o": [
+   "0.25",
+   "0.001",
+   "0.05",
+   "0.01"
+  ],
+  "a": 3,
+  "e": "Bonferroni divides alpha by the number of tests: 0.05 / 5 = 0.01.",
+  "p": "Without correction, the chance of at least one false-positive result in 5 independent tests is about 23% (1 - 0.95 to the 5th power).",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-065",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Comparing BI-RADS categories (ordinal data) between two independent groups, the appropriate test is:",
+  "o": [
+   "McNemar test",
+   "Paired t-test",
+   "Unpaired t-test",
+   "Mann-Whitney U test"
+  ],
+  "a": 3,
+  "e": "Ordinal data and two independent groups call for the Mann-Whitney U (rank-sum) test.",
+  "p": "Use Kruskal-Wallis for three or more groups. Wilcoxon signed-rank is the paired equivalent.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-066",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Comparing mean ADC values across three independent groups with normally distributed data, the appropriate test is:",
+  "o": [
+   "Chi-square test",
+   "McNemar test",
+   "ANOVA",
+   "Unpaired t-test"
+  ],
+  "a": 2,
+  "e": "One-way ANOVA compares means across three or more independent groups. Running multiple t-tests would inflate type I error.",
+  "p": "A significant ANOVA needs post-hoc tests (e.g., Tukey) to see which groups differ. Use Kruskal-Wallis if the data are not normal.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-067",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Correlating BI-RADS category with tumour size (non-normal data), the appropriate method is:",
+  "o": [
+   "Spearman rank correlation",
+   "Paired t-test",
+   "Bland-Altman analysis",
+   "Pearson correlation"
+  ],
+  "a": 0,
+  "e": "Spearman correlation uses ranks and suits ordinal or non-normal data. Pearson assumes continuous normal data and a linear relationship.",
+  "p": "Correlation measures association, not agreement, and does not show causation.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-068",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Predicting malignancy (yes or no) from age, lesion size and margin features, the appropriate method is:",
+  "o": [
+   "Linear regression",
+   "Pearson correlation",
+   "Logistic regression",
+   "Paired t-test"
+  ],
+  "a": 2,
+  "e": "A binary outcome with several predictors is modelled with logistic regression, which gives adjusted odds ratios.",
+  "p": "Linear regression is for continuous outcomes. Cox regression is for time-to-event outcomes.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-069",
+  "t": "Biostats",
+  "d": 2,
+  "q": "In a Kaplan-Meier analysis, a patient alive and event-free at the end of follow-up is:",
+  "o": [
+   "Counted as an event",
+   "Excluded from the analysis",
+   "Censored",
+   "Counted as lost data without information"
+  ],
+  "a": 2,
+  "e": "Censoring means the event had not occurred by the last time the patient was observed, so they contribute information up to that point.",
+  "p": "Informative censoring (e.g., sicker patients dropping out) biases the curve. The median survival is the time at which the curve crosses 50%.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-070",
+  "t": "Biostats",
+  "d": 1,
+  "q": "A right-skewed distribution (e.g., length of hospital stay) has:",
+  "o": [
+   "Mode greater than mean",
+   "Mean equal to median",
+   "Mean greater than median, so the median is the better summary",
+   "Mean less than median"
+  ],
+  "a": 2,
+  "e": "The long right tail pulls the mean upward. The median and interquartile range are more robust.",
+  "p": "In a normal distribution, mean, median and mode coincide.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-071",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Two readers grade stenosis in four ordered categories. The best agreement statistic is:",
+  "o": [
+   "Weighted kappa",
+   "Pearson correlation",
+   "Unweighted kappa only",
+   "Chi-square test"
+  ],
+  "a": 0,
+  "e": "Weighted kappa gives partial credit for near-agreement on ordered categories, so a one-grade difference counts less than a three-grade difference.",
+  "p": "Pearson correlation measures association rather than agreement. For continuous measurements use the ICC or Bland-Altman.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-072",
+  "t": "Biostats",
+  "d": 2,
+  "q": "The best evidence that an AI tool will generalise is:",
+  "o": [
+   "High AUC on the training data",
+   "High AUC on a random split of the same hospital dataset",
+   "External validation on independent data from other sites",
+   "A large training set"
+  ],
+  "a": 2,
+  "e": "Performance often falls on data from different scanners, populations and protocols. An independent external test set shows real-world robustness.",
+  "p": "CLAIM is the reporting checklist for AI imaging studies. Prospective, multicentre validation is stronger still.",
+  "r": "CLAIM 2020"
+ },
+ {
+  "id": "BIO-073",
+  "t": "Biostats",
+  "d": 3,
+  "q": "Images from the same patient appear in both the training and test sets of an AI study. The effect is:",
+  "o": [
+   "Underestimated performance",
+   "No effect on performance",
+   "Greater generalisability",
+   "Overestimated performance due to data leakage"
+  ],
+  "a": 3,
+  "e": "The model can recognise the same patient rather than learn the disease, so test performance looks better than it will be on new patients.",
+  "p": "Split data at the patient level (and ideally by site). Leakage is one of the commonest flaws in imaging AI papers.",
+  "r": "CLAIM 2020"
+ },
+ {
+  "id": "BIO-074",
+  "t": "Biostats",
+  "d": 3,
+  "q": "A screening test has sensitivity 85% and specificity 90% in a population where disease prevalence is 0.5%. What is the approximate PPV?",
+  "o": [
+   "About 85%",
+   "About 4%",
+   "About 90%",
+   "About 50%"
+  ],
+  "a": 1,
+  "e": "In 1000 people, 5 have disease (TP = 4.25) and 995 do not (FP = 99.5). PPV = 4.25 / (4.25 + 99.5) = 4.1%.",
+  "p": "Even a good test has a low PPV when disease is rare, which is why most positive screening results are false positives.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-075",
+  "t": "Biostats",
+  "d": 2,
+  "q": "Using this table, what is the PPV of the CT?<br><table><tr><th></th><th>Disease +</th><th>Disease -</th></tr><tr><th>CT +</th><td>45</td><td>5</td></tr><tr><th>CT -</th><td>15</td><td>135</td></tr></table>",
+  "o": [
+   "25%",
+   "75%",
+   "96.4%",
+   "90%"
+  ],
+  "a": 3,
+  "e": "PPV = TP / (TP + FP) = 45 / (45 + 5) = 90%.",
+  "p": "Sensitivity is 45/60 = 75% and specificity is 135/140 = 96.4%. Always read the table row for PPV and column for sensitivity.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-076",
+  "t": "Biostats",
+  "d": 3,
+  "q": "Using this table, what is LR+ of the CT?<br><table><tr><th></th><th>Disease +</th><th>Disease -</th></tr><tr><th>CT +</th><td>45</td><td>5</td></tr><tr><th>CT -</th><td>15</td><td>135</td></tr></table>",
+  "o": [
+   "0.26",
+   "0.75",
+   "7",
+   "21"
+  ],
+  "a": 3,
+  "e": "Sensitivity = 45/60 = 0.75 and specificity = 135/140 = 0.964. LR+ = 0.75 / (1 - 0.964) = 0.75 / 0.0357 = 21.",
+  "p": "0.26 is LR- for this table (0.25 / 0.964). An LR+ above 10 is strong evidence for ruling in disease.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-077",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A very wide 95% confidence interval most likely reflects:",
+  "o": [
+   "Imprecision, typically from a small sample",
+   "A highly accurate test",
+   "A large sample size",
+   "Perfect agreement"
+  ],
+  "a": 0,
+  "e": "Wide intervals show that the estimate is uncertain. Larger samples and lower variability give narrower intervals.",
+  "p": "Even a significant result with a very wide CI should be interpreted cautiously.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-078",
+  "t": "Biostats",
+  "d": 2,
+  "q": "A trial finds a statistically significant (p = 0.001) 0.5 mm difference in lesion size between two techniques. The best interpretation is:",
+  "o": [
+   "Proves the superior technique should replace the other",
+   "Clinically important because p is small",
+   "Not statistically significant",
+   "Statistically significant but possibly clinically irrelevant"
+  ],
+  "a": 3,
+  "e": "A large sample can make trivial differences significant. Importance depends on whether the effect is large enough to change management.",
+  "p": "Look at effect size and CI, not just p-values. Clinical significance is a judgement made against a pre-specified minimal important difference.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-079",
+  "t": "Biostats",
+  "d": 3,
+  "q": "Event rate is 2% in the control group and the treatment gives a 20% relative risk reduction. What is the NNT?",
+  "o": [
+   "250",
+   "500",
+   "5",
+   "50"
+  ],
+  "a": 0,
+  "e": "Treated rate = 2% x 0.8 = 1.6%. ARR = 0.4% (0.004). NNT = 1 / 0.004 = 250.",
+  "p": "A 20% relative reduction sounds impressive but means treating 250 patients to prevent one event. Always ask for absolute risks.",
+  "r": "Biostatistics primer; standard biostatistics texts"
+ },
+ {
+  "id": "BIO-080",
+  "t": "Biostats",
+  "d": 2,
+  "q": "When an outcome is common, compared with the relative risk, the odds ratio:",
+  "o": [
+   "Overestimates the association (further from 1)",
+   "Underestimates the association",
+   "Is always smaller than the hazard ratio",
+   "Equals the relative risk"
+  ],
+  "a": 0,
+  "e": "OR approximates RR only when the outcome is rare. When it is common, the OR moves further from 1 than the RR.",
+  "p": "Example: risk 40% vs 20% gives RR 2.0 but OR 2.67. Case-control studies can only give ORs; cohorts and RCTs can give RRs.",
+  "r": "Biostatistics primer; standard biostatistics texts"
  }
 ]
