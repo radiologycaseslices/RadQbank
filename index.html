@@ -46,7 +46,7 @@ const sh=a=>{for(let n=a.length;n>1;){const j=Math.random()*n--|0;[a[n],a[j]]=[a
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function theme(){document.documentElement.dataset.th=S.th;document.documentElement.style.setProperty('--fs',S.fs+'px')}
 async function init(){
- let a=await fetch('questions.json').then(r=>r.json()).catch(()=>[]);
+ let a=await fetch('questions.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{try{localStorage.fmq=JSON.stringify(j)}catch(e){}return j}).catch(()=>{try{return JSON.parse(localStorage.fmq)||[]}catch(e){return[]}});
  const seen=new Set();Q=a.filter(q=>{const k=q.q.trim().toLowerCase();if(seen.has(q.id)||seen.has(k))return false;seen.add(q.id);seen.add(k);return true});
  Q.forEach(q=>BY[q.id]=q);TL=[...new Set(Q.map(q=>q.t))];
  Object.keys(S.ss).forEach(k=>{if(k[0]=='d'&&k!='d:'+today())delete S.ss[k]});
@@ -71,7 +71,7 @@ function home(){
  <div class=chips><small style="align-self:center">Mixed size</small>${[10,20,30,50].map(x=>`<button class="${S.mc==x?'on':''}" onclick="S.mc=${x};sv();home()">${x}</button>`).join('')}</div>
  <div class=card><b>By topic</b>${TL.map((k,j)=>{const t=T[k],a=t.c+t.w,s=live('t:'+k);return`<div class=two><button onclick="go('t',${j})"><div class=row><span>${esc(k)}</span><small>${t.s}/${t.n} seen${a?' · '+Math.round(100*t.c/a)+'% correct':''}</small></div>${s?`<small style="color:var(--p)">Resume at question ${s.i+1} of ${s.ids.length}</small>`:''}<div class=bar><i style="width:${100*t.s/t.n}%"></i></div></button>${s?`<button onclick="go('t',${j},1)" aria-label="Start over" title="Start new round">↺</button>`:''}</div>`}).join('')}</div>
  <div class=card><b>Review</b><button onclick="go('w')">Missed questions (${wr})</button><button onclick="go('f')">Flagged (${S.f.length})</button></div>
- <div class=card><b>Settings</b><div class=chips><button onclick="S.fs=Math.max(14,S.fs-1);sv();theme();home()">A−</button><button onclick="S.fs=Math.min(24,S.fs+1);sv();theme();home()">A+</button><button onclick="S.th={auto:'light',light:'dark',dark:'auto'}[S.th];sv();theme();home()">Theme: ${S.th}</button></div></div>
+ <div class=card><b>Settings</b><div class=chips><button onclick="hard()">⟳ Refresh app</button><button onclick="S.fs=Math.max(14,S.fs-1);sv();theme();home()">A−</button><button onclick="S.fs=Math.min(24,S.fs+1);sv();theme();home()">A+</button><button onclick="S.th={auto:'light',light:'dark',dark:'auto'}[S.th];sv();theme();home()">Theme: ${S.th}</button></div></div>
  <div class=card><b>Backup</b><button onclick="dl('progress.json',S)">Export progress</button><button onclick="$('imp').click()">Import progress</button><button onclick="dl('flagged.json',Q.filter(q=>S.f.includes(q.id)))">Export flagged questions</button><input id=imp type=file hidden onchange="imp(this)"></div>`}
 function pick(pool,n){const u=sh(pool.filter(q=>!S.s[q.id])),r=sh(pool.filter(q=>S.s[q.id])).sort((a,b)=>(S.s[a.id].t||0)-(S.s[b.id].t||0));return u.concat(r).slice(0,n).map(q=>q.id)}
 function resume(key){cur=S.ss[key];S.last=key;sv();doneN(cur)>=cur.ids.length?results():show()}
@@ -115,5 +115,8 @@ document.addEventListener('keydown',e=>{if(!cur||e.target.tagName=='TEXTAREA'||!
  if(k=='arrowright'||k=='enter')mv(1);else if(k=='arrowleft')mv(-1);else if(j>=0&&j<L[cur.i].o.length)pk(j)});
 function dl(n,o){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}));a.download=n;a.click()}
 function imp(el){const r=new FileReader();r.onload=()=>{try{S=norm(JSON.parse(r.result));sv();theme();home()}catch(e){alert('Not a valid progress file.')}};r.readAsText(el.files[0])}
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');init();
+async function hard(){try{const r=await navigator.serviceWorker.getRegistrations();await Promise.all(r.map(x=>x.unregister()));for(const k of await caches.keys())await caches.delete(k)}catch(e){}location.replace(location.pathname+'?r='+Date.now())}
+if('serviceWorker' in navigator){let rl=0;navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update();document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update()})}).catch(()=>{});
+navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl||!navigator.serviceWorker.controller)return;rl=1;if(!cur)location.reload()})}
+init();
 </script></body></html>
