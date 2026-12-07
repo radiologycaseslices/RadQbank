@@ -15150,5 +15150,3045 @@
   "e": "ViTs treat patch embeddings as tokens and use self-attention to model global relationships.",
   "p": "<b>Must-know</b><br>• Transformers need large pretraining datasets<br>• Hybrid CNN-transformer models are used in medical segmentation (for example TransUNet, Swin-UNETR)<br>• Foundation models: self-supervised pre-training on large unlabelled datasets<br>• Attention maps are not a guaranteed explanation",
   "r": "Dosovitskiy 2020"
+ },
+ {
+  "id": "SPI-007",
+  "t": "Spine",
+  "d": 3,
+  "q": "On the Pfirrmann classification of lumbar disc degeneration, grade III shows:",
+  "o": [
+   "Inhomogeneous grey signal, unclear nucleus-annulus distinction and normal to slightly reduced disc height",
+   "Bright signal with horizontal dark bands and a clear nucleus-annulus boundary",
+   "Hypointense black signal with a collapsed disc space",
+   "Homogeneous bright signal with normal height"
+  ],
+  "a": 0,
+  "e": "Grade III has intermediate inhomogeneous T2 signal and loses the clear distinction between nucleus and annulus.",
+  "p": "<b>Must-know</b><br>• I: homogeneous bright, normal height<br>• II: inhomogeneous bright with horizontal bands, clear nucleus-annulus distinction<br>• IV: dark grey/black, moderately reduced height<br>• V: black, collapsed disc space<br>• Grading is on sagittal T2 images",
+  "r": "Pfirrmann 2001"
+ },
+ {
+  "id": "SPI-008",
+  "t": "Spine",
+  "d": 3,
+  "q": "Scheuermann disease is diagnosed radiographically by:",
+  "o": [
+   "Wedging of 2 degrees in two vertebrae",
+   "Anterior wedging of 5 degrees or more in at least three consecutive thoracic vertebrae with endplate irregularity and Schmorl nodes",
+   "Isolated wedging of one vertebra",
+   "Posterior wedging in the cervical spine"
+  ],
+  "a": 1,
+  "e": "Sorensen criteria require wedging of 5 degrees or more in three or more adjacent vertebrae. Thoracic kyphosis is usually over 45 degrees.",
+  "p": "<b>Must-know</b><br>• Typical age: adolescents, thoracic spine (thoracolumbar variant also exists)<br>• Schmorl nodes, endplate irregularity and disc space narrowing<br>• Cobb angle defines scoliosis at over 10 degrees (upper endplate of the upper end vertebra to the lower endplate of the lower end vertebra)<br>• Risser sign grades iliac apophysis ossification for skeletal maturity<br>• Postural kyphosis is flexible, whereas Scheuermann kyphosis is rigid",
+  "r": "Sorensen 1964; spinal deformity reviews"
+ },
+ {
+  "id": "SPI-009",
+  "t": "Spine",
+  "d": 3,
+  "q": "According to the lumbar disc nomenclature 2.0, a disc extrusion is defined by:",
+  "o": [
+   "A base wider than any diameter of the displaced material",
+   "Complete separation from the parent disc only",
+   "In at least one plane, the distance between the edges of displaced disc material is greater than the distance between the edges of its base",
+   "A circumferential bulge over 25% of the disc circumference"
+  ],
+  "a": 2,
+  "e": "Extrusion has a displaced portion wider than its base, or a narrow base continuing as a stalk with a larger dome. Protrusion has a broad base.",
+  "p": "<b>Must-know</b><br>• Sequestration is a free fragment without continuity with the parent disc<br>• Migration is displacement away from the extrusion site<br>• Bulge: over 25% (90 degrees) circumference, symmetrical<br>• Zones: central, subarticular, foraminal, extraforaminal<br>• Contained vs uncontained disc depends on the outer annulus",
+  "r": "Fardon 2014"
+ },
+ {
+  "id": "SPI-010",
+  "t": "Spine",
+  "d": 2,
+  "q": "Absolute lumbar spinal canal stenosis is generally defined by an AP canal diameter of:",
+  "o": [
+   "Less than 25 mm",
+   "Less than 20 mm",
+   "Less than 15 mm",
+   "Less than 10 mm"
+  ],
+  "a": 3,
+  "e": "AP canal diameter under 10 mm is absolute stenosis, and 10-12 mm is relative stenosis.",
+  "p": "<b>Must-know</b><br>• Lateral recess stenosis: depth under 3 mm<br>• Ligamentum flavum thickness over 4 mm is hypertrophy<br>• Cervical canal: under 13 mm relative and under 10 mm absolute stenosis<br>• Torg-Pavlov ratio (canal/vertebral body) under 0.8 suggests cervical stenosis<br>• Cross-sectional dural sac area under 100 mm² suggests severe lumbar stenosis",
+  "r": "Lumbar stenosis imaging reviews"
+ },
+ {
+  "id": "SPI-011",
+  "t": "Spine",
+  "d": 2,
+  "q": "In the Meyerding classification, a grade III spondylolisthesis is a slip of:",
+  "o": [
+   "50-75% of the vertebral body",
+   "0-25%",
+   "25-50%",
+   "75-100%"
+  ],
+  "a": 0,
+  "e": "Grade I: under 25%; II: 25-50%; III: 50-75%; IV: 75-100%; V (spondyloptosis): over 100%.",
+  "p": "<b>Must-know</b><br>• Wiltse type II is isthmic (pars defect), type I dysplastic, type III degenerative<br>• Isthmic slip commonly at L5-S1; degenerative slip commonly at L4-L5<br>• Pars defect: Scotty dog collar on oblique radiographs<br>• Pseudo-disc bulge occurs in spondylolisthesis<br>• Spondylolysis can show marrow oedema in the pedicle on MRI",
+  "r": "Meyerding; Wiltse"
+ },
+ {
+  "id": "SPI-012",
+  "t": "Spine",
+  "d": 3,
+  "q": "Total combined lateral mass overhang of more than about 7 mm on an open-mouth view of a C1 burst fracture suggests:",
+  "o": [
+   "Hangman fracture",
+   "Transverse ligament disruption (rule of Spence)",
+   "Odontoid fracture",
+   "An intact transverse ligament"
+  ],
+  "a": 1,
+  "e": "More than 6.9 mm of combined lateral mass displacement indicates a ruptured transverse ligament and instability.",
+  "p": "<b>Must-know</b><br>• Jefferson fracture: a C1 ring burst with at least two breaks<br>• Atlanto-dental interval over 3 mm in adults (5 mm in children) is abnormal<br>• MRI shows transverse ligament injury directly<br>• Axial loading is the mechanism",
+  "r": "Spence 1970; cervical spine trauma reviews"
+ },
+ {
+  "id": "SPI-013",
+  "t": "Spine",
+  "d": 3,
+  "q": "Which odontoid fracture type has the highest rate of non-union (Anderson-D'Alonzo)?",
+  "o": [
+   "Type III (into the C2 body)",
+   "Type I (tip avulsion)",
+   "Type II (through the base of the dens)",
+   "Type IV"
+  ],
+  "a": 2,
+  "e": "Type II fractures at the dens base have poor blood supply and the highest non-union rate.",
+  "p": "<b>Must-know</b><br>• Type I: avulsion of the tip by the alar ligament (rare and stable)<br>• Type III: extends into the vertebral body and heals well<br>• Hangman fracture: bilateral C2 pars interarticularis (Levine-Effendi grading)<br>• Associated with high cervical cord injury",
+  "r": "Anderson and D'Alonzo 1974"
+ },
+ {
+  "id": "SPI-014",
+  "t": "Spine",
+  "d": 3,
+  "q": "In the SLIC score, a total of how many points favours surgical management of a subaxial cervical injury?",
+  "o": [
+   "2",
+   "3 or fewer",
+   "Exactly 4 only",
+   "5 or more"
+  ],
+  "a": 3,
+  "e": "SLIC scores morphology, discoligamentous complex and neurological status. 5 or more favours surgery, 4 is indeterminate and 3 or fewer favours conservative care.",
+  "p": "<b>Must-know</b><br>• Morphology: none 0, compression 1, burst 2, distraction 3, translation/rotation 4<br>• Discoligamentous complex: intact 0, indeterminate 1, disrupted 2<br>• Neurology: intact 0, root 1, complete cord 2, incomplete cord 3<br>• MRI shows ligamentous and disc injury",
+  "r": "Vaccaro 2007"
+ },
+ {
+  "id": "SPI-015",
+  "t": "Spine",
+  "d": 2,
+  "q": "A Chance fracture is:",
+  "o": [
+   "A flexion-distraction injury with horizontal splitting of the vertebra, associated with seat-belt injury and bowel or mesenteric injury",
+   "A hyperextension injury of C2",
+   "A compression of the anterior column only",
+   "A fracture of the transverse process"
+  ],
+  "a": 0,
+  "e": "Chance fractures (seat-belt type) split the vertebra horizontally through the posterior elements, usually at T12-L2.",
+  "p": "<b>Must-know</b><br>• The anterior column fails in compression, and the middle and posterior columns in distraction<br>• Look for associated abdominal injuries (mesentery, bowel, pancreas)<br>• CT sagittal reconstructions show a horizontal fracture line<br>• Unstable injury",
+  "r": "Denis; spine trauma reviews"
+ },
+ {
+  "id": "SPI-016",
+  "t": "Spine",
+  "d": 2,
+  "q": "Tonsillar descent that defines a Chiari I malformation is:",
+  "o": [
+   "20 mm",
+   "5 mm or more below the foramen magnum",
+   "1 mm",
+   "Any descent of the vermis"
+  ],
+  "a": 1,
+  "e": "Tonsillar ectopia of 5 mm or more is accepted, with 3-5 mm borderline.",
+  "p": "<b>Must-know</b><br>• Associated: syringomyelia (about 30-70%), basilar invagination, hydrocephalus<br>• Chiari II: myelomeningocele, beaked tectum, small posterior fossa<br>• Chiari 1.5: Chiari I plus brainstem descent<br>• CSF flow studies assess crowding at the foramen magnum<br>• Tonsillar position can be normal in 3 mm in asymptomatic people",
+  "r": "Chiari classification reviews"
+ },
+ {
+  "id": "SPI-017",
+  "t": "Spine",
+  "d": 2,
+  "q": "Tethered cord syndrome is characterised by:",
+  "o": [
+   "A conus at T10",
+   "Normal imaging",
+   "A conus below L2 and a thickened filum terminale over 2 mm",
+   "A filum under 1 mm"
+  ],
+  "a": 2,
+  "e": "In adults the conus normally ends at L1-L2. A low conus plus a thick or fatty filum suggests tethering.",
+  "p": "<b>Must-know</b><br>• Associated: lipomyelomeningocele, diastematomyelia, dermal sinus, anorectal malformations<br>• Presentation: back pain, neurological deficit, bladder dysfunction<br>• MRI also shows a syrinx<br>• The conus level is normally L3 in neonates",
+  "r": "Spinal dysraphism reviews"
+ },
+ {
+  "id": "SPI-018",
+  "t": "Spine",
+  "d": 3,
+  "q": "In diastematomyelia (split cord malformation) type I, there are:",
+  "o": [
+   "A single cord with a central syrinx",
+   "One dural sac with a fibrous band",
+   "A cord duplication with no spur",
+   "Two hemicords, each in its own dural sac, separated by a bony or cartilaginous spur"
+  ],
+  "a": 3,
+  "e": "Type I has two dural tubes separated by a rigid septum, and type II has one dural tube with a non-rigid band.",
+  "p": "<b>Must-know</b><br>• Frequently associated with tethering and scoliosis<br>• CT delineates the bony spur<br>• Most are in the lower thoracic or upper lumbar spine<br>• Cutaneous marker: hairy patch",
+  "r": "Pang classification"
+ },
+ {
+  "id": "SPI-019",
+  "t": "Spine",
+  "d": 3,
+  "q": "The 'cap sign' on spinal MRI (a rim of T2 hypointensity from haemosiderin) is seen in:",
+  "o": [
+   "Intramedullary ependymoma",
+   "Metastasis",
+   "Astrocytoma",
+   "Haemangioblastoma"
+  ],
+  "a": 0,
+  "e": "Ependymoma is the commonest adult intramedullary tumour, is central, enhances avidly and bleeds, forming a haemosiderin cap.",
+  "p": "<b>Must-know</b><br>• Astrocytoma: commonest in children, eccentric and infiltrating<br>• Myxopapillary ependymoma: conus and filum, T2 bright<br>• Haemangioblastoma: enhancing nodule with a syrinx and flow voids, associated with VHL<br>• Spinal metastasis: usually edema with an enhancing focus",
+  "r": "Spinal tumour imaging reviews"
+ },
+ {
+  "id": "SPI-020",
+  "t": "Spine",
+  "d": 3,
+  "q": "A pial-based enhancing intramedullary nodule with a large syrinx and serpiginous flow voids, in a patient with VHL, is most likely:",
+  "o": [
+   "Lymphoma",
+   "Haemangioblastoma",
+   "Ependymoma",
+   "Astrocytoma"
+  ],
+  "a": 1,
+  "e": "Haemangioblastomas are vascular nodules, often with a cyst or syrinx.",
+  "p": "<b>Must-know</b><br>• Multiple lesions in VHL<br>• Spinal angiography shows an intense blush<br>• Posterior location in the cord<br>• Treatment: surgery or belzutifan in VHL",
+  "r": "VHL imaging reviews"
+ },
+ {
+  "id": "SPI-021",
+  "t": "Spine",
+  "d": 3,
+  "q": "Which feature favours neuromyelitis optica spectrum disorder over multiple sclerosis on spinal cord MRI?",
+  "o": [
+   "Lesions only in the cervical cord",
+   "Short lesion under 2 segments",
+   "Longitudinally extensive T2 lesion of 3 or more vertebral segments, central in location",
+   "Peripheral dorsolateral lesions occupying under half the cross-section"
+  ],
+  "a": 2,
+  "e": "LETM (3 or more segments), central lesions and bright spotty lesions on axial T2 suggest NMOSD (AQP4 positive).",
+  "p": "<b>Must-know</b><br>• MS: short, peripheral lesions, often lateral and posterior columns<br>• MOGAD: LETM with conus involvement and H-sign<br>• Brain: area postrema, hypothalamus and periependymal lesions in NMOSD<br>• Optic nerve: longer and posterior with chiasm involvement in NMOSD",
+  "r": "NMOSD criteria 2015"
+ },
+ {
+  "id": "SPI-022",
+  "t": "Spine",
+  "d": 3,
+  "q": "Spinal dural arteriovenous fistula (Type I) typically shows on MRI:",
+  "o": [
+   "An enhancing intramedullary nodule",
+   "Cord haemorrhage with a cavernoma",
+   "Cord atrophy only",
+   "Central T2 hyperintense cord oedema with perimedullary flow voids"
+  ],
+  "a": 3,
+  "e": "Venous hypertension causes congestive myelopathy with T2 cord oedema and dilated perimedullary veins.",
+  "p": "<b>Must-know</b><br>• Typical patient: middle-aged to older man with progressive myelopathy (Foix-Alajouanine syndrome when subacute)<br>• Spinal angiography is the gold standard<br>• Treatment: surgical or endovascular obliteration of the fistula<br>• Most are in the thoracolumbar spine",
+  "r": "Spinal vascular malformation reviews"
+ },
+ {
+  "id": "SPI-023",
+  "t": "Spine",
+  "d": 3,
+  "q": "According to the Spinal Instability Neoplastic Score (SINS), a total of how many points indicates an unstable spine?",
+  "o": [
+   "13 to 18",
+   "0 to 6",
+   "7 to 12",
+   "Above 20"
+  ],
+  "a": 0,
+  "e": "SINS 0-6 is stable, 7-12 is indeterminate and 13-18 is unstable.",
+  "p": "<b>Must-know</b><br>• Components: location, pain, bone lesion type, spinal alignment, vertebral body collapse and posterolateral element involvement<br>• Bilsky ESCC grading: epidural cord compression<br>• NOMS framework: neurologic, oncologic, mechanical, systemic<br>• Lytic lesions score higher than blastic lesions",
+  "r": "Fisher 2010"
+ },
+ {
+  "id": "SPI-024",
+  "t": "Spine",
+  "d": 3,
+  "q": "Which feature favours tuberculous spondylitis over pyogenic spondylodiscitis?",
+  "o": [
+   "Rapid onset with high fever only",
+   "Subligamentous spread across multiple levels with relative early disc sparing and a large paraspinal abscess",
+   "Early disc destruction at a single level",
+   "A gas-containing disc"
+  ],
+  "a": 1,
+  "e": "TB spares the disc early, spreads beneath the anterior longitudinal ligament, and forms calcified paravertebral abscesses with a gibbus.",
+  "p": "<b>Must-know</b><br>• TB commonly involves the thoracolumbar region<br>• Pyogenic infection: early disc involvement, endplate destruction and a single level<br>• Skip lesions occur in TB<br>• MRI: rim-enhancing abscesses and epidural extension<br>• Brucellosis: disc involvement with Pedro Pons sign (anterior superior endplate)",
+  "r": "Spinal infection imaging reviews"
+ },
+ {
+  "id": "HN-010",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "In the AJCC 8th edition for HPV-associated oropharyngeal carcinoma, clinical N2 disease is:",
+  "o": [
+   "Ipsilateral nodes up to 6 cm",
+   "Nodes larger than 6 cm",
+   "Contralateral or bilateral lymph nodes, none larger than 6 cm",
+   "Single ipsilateral node over 3 cm"
+  ],
+  "a": 2,
+  "e": "For p16-positive oropharyngeal cancer: N1 is ipsilateral nodes up to 6 cm, N2 is contralateral or bilateral up to 6 cm, and N3 is over 6 cm.",
+  "p": "<b>Must-know</b><br>• HPV-negative: N2a single ipsilateral over 3-6 cm; N2b multiple ipsilateral up to 6 cm; N2c bilateral/contralateral up to 6 cm<br>• N3a over 6 cm; N3b clinical extranodal extension<br>• Extranodal extension is a poor prognostic factor in HPV-negative disease<br>• Imaging for ENE: indistinct nodal margin and infiltration of fat",
+  "r": "AJCC 8th edition"
+ },
+ {
+  "id": "HN-011",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "The most specific imaging sign of extranodal extension in a metastatic neck node is:",
+  "o": [
+   "Central necrosis",
+   "Rounded shape",
+   "Size over 1 cm",
+   "Irregular, indistinct nodal margin with infiltration of adjacent fat"
+  ],
+  "a": 3,
+  "e": "Loss of the sharp nodal capsule with stranding of surrounding fat suggests ENE.",
+  "p": "<b>Must-know</b><br>• Central necrosis is specific for metastasis (not ENE)<br>• Short axis over 10 mm (level II over 11-15 mm) suggests nodal disease<br>• Cystic nodes: HPV oropharyngeal or papillary thyroid cancer<br>• Clustering of 3 or more nodes in the primary drainage site is suspicious<br>• Adjacent invasion, for example of the SCM or carotid, suggests ENE",
+  "r": "Neck nodal imaging reviews"
+ },
+ {
+  "id": "HN-012",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "A glottic cancer with a fixed vocal cord and invasion of the paraglottic space is stage:",
+  "o": [
+   "T3",
+   "T4a",
+   "T1",
+   "T2"
+  ],
+  "a": 0,
+  "e": "T3 glottic cancer is limited to the larynx with cord fixation and/or paraglottic space or inner thyroid cartilage cortex invasion.",
+  "p": "<b>Must-know</b><br>• T4a: invasion through the outer cortex of the thyroid cartilage or into the trachea or neck soft tissues<br>• T2 extends to the supraglottis or subglottis and/or impairs mobility<br>• T1: limited to the cord(s) with normal mobility<br>• Anterior commissure thickness over 1-2 mm is abnormal<br>• Pre-epiglottic fat invasion is T3 for supraglottic tumours",
+  "r": "AJCC 8th edition"
+ },
+ {
+  "id": "HN-013",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "The first-echelon nodal group in nasopharyngeal carcinoma is the:",
+  "o": [
+   "Axillary nodes",
+   "Retropharyngeal nodes (including the node of Rouviere)",
+   "Level IB nodes",
+   "Level VI nodes"
+  ],
+  "a": 1,
+  "e": "The lateral retropharyngeal (Rouviere) nodes are the primary drainage of the nasopharynx.",
+  "p": "<b>Must-know</b><br>• AJCC 8: N1 unilateral cervical (above cricoid) and/or retropharyngeal up to 6 cm; N2 bilateral cervical; N3 over 6 cm or extension below the caudal cricoid border<br>• Origin: fossa of Rosenmuller<br>• EBV DNA is a tumour marker<br>• MRI is the best modality for skull base and perineural spread",
+  "r": "AJCC 8th edition"
+ },
+ {
+  "id": "HN-014",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "In AJCC 8th edition oral cavity cancer, any tumour with depth of invasion greater than 10 mm is at least:",
+  "o": [
+   "T4a",
+   "T2",
+   "T3",
+   "T1"
+  ],
+  "a": 2,
+  "e": "Depth of invasion (DOI) is incorporated into T-stage: DOI over 10 mm is T3 and over 5-10 mm is T2 (if 2 cm or less).",
+  "p": "<b>Must-know</b><br>• T1: 2 cm or less and DOI 5 mm or less<br>• T2: 2 cm or less with DOI over 5-10 mm, or over 2-4 cm with DOI 10 mm or less<br>• T3: over 4 cm or any tumour with DOI over 10 mm<br>• Imaging should assess DOI (MRI or ultrasound for tongue)<br>• ENE upstages nodal disease to N3b",
+  "r": "AJCC 8th edition"
+ },
+ {
+  "id": "HN-015",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Which parotid tumour is typically bilateral, found in older male smokers, and shows increased uptake on Tc-99m pertechnetate scintigraphy?",
+  "o": [
+   "Pleomorphic adenoma",
+   "Mucoepidermoid carcinoma",
+   "Adenoid cystic carcinoma",
+   "Warthin tumour"
+  ],
+  "a": 3,
+  "e": "Warthin tumours (papillary cystadenoma lymphomatosum) are at the parotid tail, may be multifocal or bilateral, and take up pertechnetate.",
+  "p": "<b>Must-know</b><br>• Oncocytoma also takes up pertechnetate<br>• Mucoepidermoid carcinoma is the commonest malignant parotid tumour<br>• Adenoid cystic carcinoma: perineural spread<br>• Pleomorphic adenoma: T2-bright with recurrence risk<br>• Facial nerve lies lateral to the retromandibular vein",
+  "r": "Salivary gland imaging reviews"
+ },
+ {
+  "id": "HN-016",
+  "t": "Head & Neck",
+  "d": 2,
+  "q": "Which imaging landmark approximates the plane of the facial nerve within the parotid gland?",
+  "o": [
+   "The retromandibular vein",
+   "The styloid process only",
+   "The masseter muscle",
+   "The external carotid artery alone"
+  ],
+  "a": 0,
+  "e": "The facial nerve runs just lateral to the retromandibular vein, separating superficial and deep lobes on imaging.",
+  "p": "<b>Must-know</b><br>• The nerve itself is not seen reliably on standard CT or MRI<br>• Deep lobe tumours extend to the parapharyngeal space and displace fat medially<br>• Stylomandibular tunnel in the deep lobe may allow extension<br>• Pleomorphic adenomas show a lobulated margin",
+  "r": "Parotid imaging reviews"
+ },
+ {
+  "id": "HN-017",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "A 'honeycomb' or 'lace-like' parotid appearance with multiple small cysts suggests:",
+  "o": [
+   "Acute bacterial parotitis",
+   "Sjogren syndrome",
+   "Mumps",
+   "Parotid duct stone"
+  ],
+  "a": 1,
+  "e": "Sjogren syndrome shows heterogeneous parotid texture with multiple hypoechoic or T2-bright foci and later glandular atrophy.",
+  "p": "<b>Must-know</b><br>• Lymphoepithelial cysts also occur in HIV<br>• Increased risk of MALT lymphoma<br>• Sialography: punctate or globular sialectasis<br>• Bilateral parotid involvement is typical",
+  "r": "Sjogren imaging reviews"
+ },
+ {
+  "id": "HN-018",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "A thyroid nodule that is solid (2 points), hypoechoic (2), has irregular margins (2), and no echogenic foci scores how many points and which ACR TI-RADS category?",
+  "o": [
+   "4 points, TR4",
+   "3 points, TR3",
+   "6 points, TR4",
+   "7 points, TR5"
+  ],
+  "a": 2,
+  "e": "Points are summed: 6 points falls in TR4 (4-6 points). TR5 needs 7 or more points.",
+  "p": "<b>Must-know</b><br>• Scoring: composition (cystic/spongiform 0, solid 2), echogenicity (hypoechoic 2, very hypoechoic 3), shape (taller-than-wide 3), margin (lobulated/irregular 2, extrathyroidal extension 3), echogenic foci (punctate 3, peripheral 2, macro 1)<br>• TR1: 0; TR2: 2; TR3: 3; TR4: 4-6; TR5: 7 or more<br>• FNA: TR3 at 2.5 cm, TR4 at 1.5 cm, TR5 at 1 cm<br>• Follow-up: TR3 at 1, 3 and 5 years; TR4 at 1, 2, 3 and 5 years; TR5 yearly",
+  "r": "ACR TI-RADS 2017"
+ },
+ {
+  "id": "HN-019",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "On 4D CT for primary hyperparathyroidism, a parathyroid adenoma typically shows:",
+  "o": [
+   "Enhancement increasing on delayed phase",
+   "Calcification only",
+   "Low attenuation on all phases",
+   "Avid arterial enhancement with rapid washout on delayed phase"
+  ],
+  "a": 3,
+  "e": "Adenomas enhance more than thyroid on the arterial phase and wash out faster than thyroid on delayed images.",
+  "p": "<b>Must-know</b><br>• Phases: unenhanced, arterial (25-30 s) and venous (60-90 s)<br>• Polar vessel sign: feeding vessel from the inferior thyroid artery<br>• Ectopic sites: tracheo-oesophageal groove, thymus, carotid sheath and intrathyroidal<br>• Inferior glands are commonly ectopic in the thymus or anterior mediastinum<br>• Compared with sestamibi, 4D CT has high sensitivity but higher radiation dose",
+  "r": "4D CT parathyroid reviews"
+ },
+ {
+  "id": "HN-020",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Fenestral otosclerosis on CT is typically located:",
+  "o": [
+   "Anterior to the oval window at the fissula ante fenestram",
+   "At the round window niche only",
+   "In the mastoid air cells",
+   "In the otic capsule near the cochlea only"
+  ],
+  "a": 0,
+  "e": "A lucent focus at the fissula ante fenestram is the commonest lesion, causing stapes fixation and conductive hearing loss.",
+  "p": "<b>Must-know</b><br>• Retrofenestral (cochlear) otosclerosis: a double ring sign around the cochlea<br>• Thin-section HRCT (0.5 mm) is the standard<br>• Active disease: hypodense (otospongiotic); late disease: sclerotic<br>• Differential: osteogenesis imperfecta, Paget disease",
+  "r": "Temporal bone imaging reviews"
+ },
+ {
+  "id": "HN-021",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "The narrowest segment of the facial nerve canal is the:",
+  "o": [
+   "Tympanic segment",
+   "Labyrinthine segment",
+   "Mastoid segment",
+   "Geniculate ganglion"
+  ],
+  "a": 1,
+  "e": "The labyrinthine segment is only about 0.7 mm wide, so swelling in Bell palsy compresses the nerve here.",
+  "p": "<b>Must-know</b><br>• Facial nerve: IAC, labyrinthine, geniculate ganglion, tympanic, mastoid, then parotid<br>• Tympanic segment is commonly dehiscent<br>• Bell palsy shows enhancement of the canalicular and labyrinthine segments<br>• Temporal bone fractures commonly injure the geniculate region<br>• Schwannoma: smooth, expansile enhancing mass along the nerve",
+  "r": "Temporal bone imaging reviews"
+ },
+ {
+  "id": "HN-022",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Thyroid eye disease characteristically produces enlargement of:",
+  "o": [
+   "The optic nerve sheath only",
+   "Only the lacrimal gland",
+   "Extraocular muscle bellies with sparing of the tendons, most commonly the inferior rectus",
+   "Muscle bellies and tendons equally"
+  ],
+  "a": 2,
+  "e": "Graves ophthalmopathy enlarges muscle bellies and spares the tendinous insertions. The order is inferior, medial, superior, lateral.",
+  "p": "<b>Must-know</b><br>• Idiopathic orbital inflammation (pseudotumour): tendon involvement, pain and lacrimal gland involvement<br>• IgG4-related disease: lacrimal gland and infraorbital nerve enlargement<br>• Optic nerve compression at the orbital apex is a complication<br>• Lymphoma is an important differential for orbital masses",
+  "r": "Orbital imaging reviews"
+ },
+ {
+  "id": "HN-023",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Leukocoria in a child with a calcified intraocular mass on CT is most likely:",
+  "o": [
+   "Persistent fetal vasculature",
+   "Coats disease",
+   "Toxocariasis",
+   "Retinoblastoma"
+  ],
+  "a": 3,
+  "e": "Calcification occurs in over 90% of retinoblastomas. RB1 gene mutation is typical.",
+  "p": "<b>Must-know</b><br>• Trilateral retinoblastoma: bilateral tumours plus a midline pineoblastoma or suprasellar tumour<br>• Coats disease: no calcification and subretinal exudate<br>• PHPV: small eye (microphthalmia) with a stalk<br>• MRI assesses optic nerve and extraocular extension<br>• Avoid CT where possible because of radiation dose",
+  "r": "Retinoblastoma imaging guidelines"
+ },
+ {
+  "id": "HN-024",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Tram-track enhancement of the optic nerve sheath on contrast MRI or CT suggests:",
+  "o": [
+   "Optic nerve sheath meningioma",
+   "Optic glioma",
+   "Optic neuritis",
+   "Papilloedema"
+  ],
+  "a": 0,
+  "e": "A meningioma enhances the sheath while the central nerve is spared, giving the tram-track sign.",
+  "p": "<b>Must-know</b><br>• Optic nerve glioma: fusiform nerve enlargement with kinking, associated with NF1<br>• Optic neuritis: nerve enhancement, usually with pain and MS<br>• Perioptic neuritis (sheath inflammation): sheath enhancement<br>• Calcification supports meningioma",
+  "r": "Orbital imaging reviews"
+ },
+ {
+  "id": "HN-025",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Which Keros type of the olfactory fossa carries the highest risk of CSF leak or intracranial injury during endoscopic sinus surgery?",
+  "o": [
+   "Type I (depth 1-3 mm)",
+   "Type III (depth 8-16 mm)",
+   "They are all equal",
+   "Type II (depth 4-7 mm)"
+  ],
+  "a": 1,
+  "e": "The depth of the olfactory fossa below the ethmoid roof is graded on coronal CT. A deeper fossa has a thin lateral lamella and a higher risk.",
+  "p": "<b>Must-know</b><br>• Type I: 1-3 mm; II: 4-7 mm; III: 8-16 mm<br>• Asymmetry of the ethmoid roof is a risk factor<br>• Onodi cell: a posterior ethmoid cell extending lateral or superior to the sphenoid sinus, which places the optic nerve at risk<br>• Haller cell: infraorbital ethmoid cell that may narrow the maxillary ostium<br>• The ostiomeatal complex drains the frontal, maxillary and anterior ethmoid sinuses",
+  "r": "Keros 1962; sinus CT reviews"
+ },
+ {
+  "id": "HN-026",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "A convoluted cerebriform pattern on MRI in a unilateral sinonasal mass arising from the lateral nasal wall suggests:",
+  "o": [
+   "Juvenile angiofibroma",
+   "Antrochoanal polyp",
+   "Inverted papilloma",
+   "Esthesioneuroblastoma"
+  ],
+  "a": 2,
+  "e": "The cerebriform striped enhancement pattern is typical, with focal hyperostosis at the site of origin.",
+  "p": "<b>Must-know</b><br>• About 10% harbour or transform to squamous cell carcinoma<br>• JNA: adolescent boys, sphenopalatine foramen origin, avidly enhancing, with anterior bowing of the posterior maxillary wall (Holman-Miller sign)<br>• Esthesioneuroblastoma: cribriform plate with a dumbbell shape and peripheral cysts<br>• Surgery needs complete removal of the attachment site",
+  "r": "Sinonasal tumour imaging reviews"
+ },
+ {
+  "id": "HN-027",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Absent enhancement of the middle turbinate (black turbinate sign) in a diabetic patient suggests:",
+  "o": [
+   "Chronic rhinosinusitis",
+   "Allergic fungal rhinosinusitis",
+   "Acute bacterial sinusitis",
+   "Invasive fungal sinusitis (mucormycosis)"
+  ],
+  "a": 3,
+  "e": "Non-enhancing, necrotic mucosa reflects angioinvasion.",
+  "p": "<b>Must-know</b><br>• Look for orbital and intracranial extension, cavernous sinus thrombosis and carotid involvement<br>• Allergic fungal sinusitis: hyperattenuating mucin with sinus expansion in atopic patients<br>• Aspergilloma: central hyperdensity in a sinus<br>• Treat urgently: surgery, amphotericin B and control of underlying disease",
+  "r": "Fungal sinusitis imaging reviews"
+ },
+ {
+  "id": "HN-028",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "Which space allows retropharyngeal infection to spread directly to the posterior mediastinum down to the diaphragm?",
+  "o": [
+   "The danger space",
+   "The masticator space",
+   "The parotid space",
+   "The carotid space"
+  ],
+  "a": 0,
+  "e": "The danger space, between the alar and prevertebral fascia layers, extends to the diaphragm.",
+  "p": "<b>Must-know</b><br>• The retropharyngeal space ends at about T1-T6<br>• Prevertebral space extends from the skull base to the coccyx<br>• Carotid space contains the carotid artery, IJV, CN X and sympathetic plexus<br>• Masticator space: muscles of mastication, ramus of the mandible and V3<br>• Parapharyngeal space is mostly fat and is displaced by adjacent masses",
+  "r": "Neck spaces imaging reviews"
+ },
+ {
+  "id": "HN-029",
+  "t": "Head & Neck",
+  "d": 3,
+  "q": "A second branchial cleft cyst is typically located:",
+  "o": [
+   "In the midline at the hyoid",
+   "Anterior to the sternocleidomastoid, posterior to the submandibular gland and lateral to the carotid space",
+   "In the floor of the mouth",
+   "Within the posterior triangle"
+  ],
+  "a": 1,
+  "e": "Type II branchial cleft cysts (about 95% of cases) lie at the angle of the mandible, with a possible beak extending between the ICA and ECA.",
+  "p": "<b>Must-know</b><br>• First cleft cysts: near the parotid or the external auditory canal<br>• Thyroglossal duct cyst: midline at or below the hyoid and moves with swallowing<br>• Lymphatic malformation: posterior triangle and transspatial<br>• Ranula: floor of the mouth; plunging ranula extends into the submandibular space<br>• Infected cysts need drainage",
+  "r": "Neck cyst imaging reviews"
+ },
+ {
+  "id": "CON-010",
+  "t": "Contrast",
+  "d": 2,
+  "q": "A patient develops bradycardia and hypotension after iodinated contrast injection with no urticaria or bronchospasm. The most likely diagnosis and first-line drug is:",
+  "o": [
+   "Cardiac arrest, treated with amiodarone",
+   "Bronchospasm, treated with salbutamol",
+   "Vasovagal reaction, treated with leg elevation, IV fluids and atropine",
+   "Anaphylaxis, treated with diphenhydramine"
+  ],
+  "a": 2,
+  "e": "A vagal reaction has hypotension with bradycardia (not tachycardia). Treat with elevation of the legs, IV fluids and atropine 0.6-1.0 mg IV.",
+  "p": "<b>Must-know</b><br>• Anaphylaxis: hypotension with tachycardia, urticaria, angioedema, bronchospasm<br>• Give oxygen and monitor<br>• Physiological reactions: nausea, vomiting, flushing, vasovagal<br>• Always check heart rate to differentiate",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-011",
+  "t": "Contrast",
+  "d": 2,
+  "q": "The ACR-recommended initial adult dose of intramuscular epinephrine for anaphylaxis is:",
+  "o": [
+   "0.1 mg of 1:10,000 intramuscularly",
+   "3 mg of 1:1000 IM",
+   "1 mg of 1:1000 IM",
+   "0.3 mg (0.3 mL of 1:1000) in the anterolateral thigh, repeated every 5-15 minutes if needed"
+  ],
+  "a": 3,
+  "e": "Give 0.3 mg (0.3 mL of 1:1000), up to 0.5 mg, in the anterolateral thigh.",
+  "p": "<b>Must-know</b><br>• For hypotension unresponsive to IM epinephrine: 1:10,000 IV slowly (1 mL aliquots) with monitoring<br>• Add oxygen and large-volume IV saline<br>• H1 blockers are adjuncts, not first line<br>• Call for help early and activate resuscitation teams",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-012",
+  "t": "Contrast",
+  "d": 2,
+  "q": "The first-line treatment for contrast-induced bronchospasm with normal blood pressure is:",
+  "o": [
+   "Oxygen and an inhaled beta-2 agonist, with epinephrine if unresponsive",
+   "Atropine",
+   "Diphenhydramine alone",
+   "Oral steroids"
+  ],
+  "a": 0,
+  "e": "Give oxygen 6-10 L/min and a beta agonist inhaler. Use epinephrine if bronchospasm persists or hypotension develops.",
+  "p": "<b>Must-know</b><br>• Facial and laryngeal oedema: epinephrine and airway management<br>• Urticaria alone: observe, and diphenhydramine for symptomatic relief<br>• Hypertensive crisis: labetalol, nitroglycerin<br>• Seizures: oxygen, midazolam or diazepam",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-013",
+  "t": "Contrast",
+  "d": 3,
+  "q": "Delayed skin reactions to iodinated contrast (1 hour to 1 week) are more common with:",
+  "o": [
+   "Barium",
+   "Iodixanol (non-ionic dimer) and in patients receiving interleukin-2",
+   "Gadolinium agents only",
+   "Oral contrast only"
+  ],
+  "a": 1,
+  "e": "Delayed reactions are usually mild skin eruptions that resolve with symptomatic treatment.",
+  "p": "<b>Must-know</b><br>• Risk factors: prior delayed reaction, IL-2 therapy<br>• Premedication does not reliably prevent delayed reactions<br>• Switch to a different agent when repeat contrast is needed<br>• Rarely severe cutaneous reactions (SJS/TEN) occur",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-014",
+  "t": "Contrast",
+  "d": 3,
+  "q": "An ACR alternative premedication regimen for prior contrast reaction is:",
+  "o": [
+   "Hydrocortisone orally 1 hour before",
+   "Prednisone 50 mg at 1 hour only",
+   "Methylprednisolone 32 mg orally 12 hours and 2 hours before contrast (with diphenhydramine 50 mg 1 hour before, optional)",
+   "Diphenhydramine alone 5 minutes before"
+  ],
+  "a": 2,
+  "e": "Both the prednisone (13, 7 and 1 hours) and methylprednisolone (12 and 2 hours) regimens are accepted.",
+  "p": "<b>Must-know</b><br>• Emergency regimen: hydrocortisone 200 mg IV immediately and every 4 hours until contrast, with diphenhydramine 50 mg IV 1 hour before<br>• Premedication reduces but does not eliminate risk<br>• A previous reaction increases the risk about 5-fold<br>• A different agent may reduce recurrence",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-015",
+  "t": "Contrast",
+  "d": 3,
+  "q": "Which finding after contrast extravasation requires urgent surgical consultation?",
+  "o": [
+   "Mild local swelling and redness",
+   "Stable swelling under 2 cm",
+   "Itching alone",
+   "Skin blistering, altered tissue perfusion or worsening pain and swelling after 2-4 hours"
+  ],
+  "a": 3,
+  "e": "Compartment syndrome, skin ulceration and altered perfusion need surgical review.",
+  "p": "<b>Must-know</b><br>• Elevate the limb and apply cold or warm compresses (no clear evidence)<br>• Risk: power injection, peripheral small veins, fragile veins, high flow rates<br>• Large volume over 100 mL, high osmolar agents and the hand or foot increase risk<br>• Document volume and follow up",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-016",
+  "t": "Contrast",
+  "d": 3,
+  "q": "Transient severe respiratory motion artefact on arterial-phase liver MRI is most associated with:",
+  "o": [
+   "Gadoxetate (hepatobiliary agent)",
+   "Ferumoxytol",
+   "Gadobutrol",
+   "Gadoterate"
+  ],
+  "a": 0,
+  "e": "Gadoxetate can cause transient dyspnoea and motion degradation of arterial-phase images in about 5-20% of patients.",
+  "p": "<b>Must-know</b><br>• About 50% of gadoxetate is taken up by hepatocytes (vs 3-5% for gadobenate)<br>• Hepatobiliary phase at about 20 minutes<br>• FNH is iso- or hyperintense and adenomas hypointense (except beta-catenin subtype) in the hepatobiliary phase<br>• Use a slower injection rate and a saline flush to reduce artefact",
+  "r": "Gadoxetate MRI reviews"
+ },
+ {
+  "id": "CON-017",
+  "t": "Contrast",
+  "d": 2,
+  "q": "Iodixanol is classified as:",
+  "o": [
+   "Ionic, low-osmolar dimer",
+   "Non-ionic, iso-osmolar dimer",
+   "Ionic, high-osmolar monomer",
+   "Non-ionic, low-osmolar monomer"
+  ],
+  "a": 1,
+  "e": "Iodixanol is the only commonly used iso-osmolar agent (about 290 mOsm/kg).",
+  "p": "<b>Must-know</b><br>• Non-ionic monomers (iohexol, iopamidol, ioversol, iopromide): low osmolar<br>• Ionic monomers (diatrizoate): high osmolar, now rarely used intravascularly<br>• Ioxaglate: ionic dimer, low osmolar<br>• Higher osmolality is linked to more physiological side effects, but not necessarily to nephrotoxicity",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-018",
+  "t": "Contrast",
+  "d": 3,
+  "q": "According to the ACR-NKF consensus, contrast-associated acute kidney injury (CA-AKI) is defined (KDIGO) as a rise in serum creatinine of:",
+  "o": [
+   "0.5 mg/dL within 1 hour",
+   "0.1 mg/dL within 24 hours",
+   "0.3 mg/dL or more within 48 hours, or 1.5 times baseline or more within 7 days",
+   "Any rise within 2 weeks"
+  ],
+  "a": 2,
+  "e": "CA-AKI describes a temporal association. Contrast-induced AKI implies causation.",
+  "p": "<b>Must-know</b><br>• Many cases of post-contrast AKI are not caused by the contrast agent<br>• Risk: eGFR under 30, AKI, dehydration, diabetes with CKD<br>• IV contrast risk is lower than intra-arterial first-pass renal exposure<br>• Consider alternatives to contrast imaging in patients at highest risk",
+  "r": "ACR-NKF 2020"
+ },
+ {
+  "id": "CON-019",
+  "t": "Contrast",
+  "d": 2,
+  "q": "For an anuric patient on regular dialysis who needs IV iodinated contrast:",
+  "o": [
+   "Dialysis must be performed with a different membrane",
+   "Contrast is contraindicated",
+   "Dialysis must be done within 1 hour",
+   "No urgent post-contrast dialysis is required and the dialysis schedule need not change"
+  ],
+  "a": 3,
+  "e": "Contrast does not require urgent dialysis. Preserve residual renal function in patients who still produce urine.",
+  "p": "<b>Must-know</b><br>• Volume and osmotic load matter in heart failure patients<br>• Coordinate with the nephrologist for patients with residual function<br>• Gadolinium (group II) can be used in dialysis patients<br>• Avoid group I gadolinium agents in eGFR under 30",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CON-020",
+  "t": "Contrast",
+  "d": 3,
+  "q": "What is the iodine delivery rate for contrast with 370 mg I/mL injected at 4 mL/s?",
+  "o": [
+   "1.48 g I/s",
+   "14.8 g I/s",
+   "0.15 g I/s",
+   "0.37 g I/s"
+  ],
+  "a": 0,
+  "e": "Iodine delivery rate equals concentration times flow: 370 mg/mL × 4 mL/s = 1480 mg/s.",
+  "p": "<b>Must-know</b><br>• Higher IDR improves arterial enhancement in CTA<br>• Higher IDR is needed with larger patients and shorter scan times<br>• Bolus tracking triggers the scan from an aortic ROI threshold<br>• Saline chaser reduces streak artefact from dense contrast and improves bolus compaction<br>• Low kVp increases iodine conspicuity, so lower contrast doses are possible",
+  "r": "CT contrast protocol references"
+ },
+ {
+  "id": "CON-021",
+  "t": "Contrast",
+  "d": 3,
+  "q": "In suspected GI perforation, the preferred oral contrast agent is:",
+  "o": [
+   "No contrast",
+   "Water-soluble iodinated contrast",
+   "Air",
+   "Barium sulphate"
+  ],
+  "a": 1,
+  "e": "Barium in the peritoneum causes severe peritonitis. If the water-soluble study is negative and suspicion persists, barium may be used.",
+  "p": "<b>Must-know</b><br>• With aspiration risk, avoid high-osmolar water-soluble agents (pulmonary oedema); use barium or a low-osmolar agent<br>• Barium is preferred for mucosal detail<br>• Neutral oral agents (water) are common for CT of the bowel<br>• Barium may impair subsequent CT and endoscopy",
+  "r": "ACR Manual on Contrast Media"
+ },
+ {
+  "id": "CAR-012",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "The Agatston calcium score identifies a calcified coronary lesion as:",
+  "o": [
+   "A lesion with 100 HU in the lumen",
+   "Any lesion over 0 HU",
+   "An area of at least 1 mm² with attenuation of 130 HU or more, weighted by peak density",
+   "An area of at least 5 mm² of any density"
+  ],
+  "a": 2,
+  "e": "The threshold is 130 HU. The area is multiplied by a density factor of 1 (130-199 HU), 2 (200-299), 3 (300-399) or 4 (400 or more).",
+  "p": "<b>Must-know</b><br>• Scan is non-contrast, prospectively ECG-triggered, 120 kVp, 3 mm slices<br>• Score 0: very low risk (power of zero)<br>• Score 1-99 mild, 100-299 moderate, 300 or more severe plaque burden<br>• Do not use CAC to rule out non-calcified plaque in symptomatic patients",
+  "r": "SCCT guideline"
+ },
+ {
+  "id": "CAR-013",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Sublingual nitroglycerin before coronary CT angiography is contraindicated in:",
+  "o": [
+   "Hypertension",
+   "Sinus rhythm",
+   "Obesity",
+   "Recent phosphodiesterase-5 inhibitor use (sildenafil within 24 hours, tadalafil within 48 hours) and severe aortic stenosis"
+  ],
+  "a": 3,
+  "e": "Nitroglycerin dilates coronary arteries but can cause severe hypotension with PDE5 inhibitors, severe AS or hypertrophic obstructive cardiomyopathy.",
+  "p": "<b>Must-know</b><br>• Target heart rate under about 60-65 bpm with beta-blockers (oral or IV)<br>• Prospective ECG triggering gives the lowest radiation dose<br>• Retrospective gating gives functional data but higher dose<br>• Stents under 3 mm are poorly assessed by CT<br>• Blooming from calcium and stents is reduced with high-resolution kernels",
+  "r": "SCCT guideline"
+ },
+ {
+  "id": "CAR-014",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "CT assessment of coronary stents is generally reliable for stents of at least:",
+  "o": [
+   "3.0 mm diameter",
+   "2.0 mm",
+   "5 mm",
+   "1.5 mm"
+  ],
+  "a": 0,
+  "e": "Smaller stents have more blooming and lumen assessment is unreliable.",
+  "p": "<b>Must-know</b><br>• Left main stents of 3 mm or larger are best assessed<br>• Use a sharp kernel, thin slices and iterative reconstruction<br>• Photon-counting CT improves stent imaging<br>• Invasive angiography is needed for in-stent restenosis in doubtful cases",
+  "r": "SCCT guideline"
+ },
+ {
+  "id": "CAR-015",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Which of the following is a high-risk plaque feature on coronary CT angiography?",
+  "o": [
+   "Dense calcification only",
+   "Positive remodelling, low attenuation (under 30 HU) core, napkin-ring sign and spotty calcification",
+   "Smooth purely calcified plaque",
+   "Negative remodelling"
+  ],
+  "a": 1,
+  "e": "These features predict acute coronary syndromes. CAD-RADS 2.0 uses the modifier HRP.",
+  "p": "<b>Must-know</b><br>• Positive remodelling index over 1.1<br>• Spotty calcification under 3 mm<br>• Napkin-ring sign: low-attenuation core with a bright rim<br>• Plaque analysis can also measure total plaque volume<br>• Obstructive stenosis is 70% or more (50% or more for left main)",
+  "r": "CAD-RADS 2.0; SCCT"
+ },
+ {
+  "id": "CAR-016",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "A fractional flow reserve (invasive or CT-derived) below which value is considered haemodynamically significant?",
+  "o": [
+   "0.50",
+   "0.95",
+   "0.80 or lower",
+   "1.0"
+  ],
+  "a": 2,
+  "e": "FFR of 0.80 or lower indicates a lesion likely to cause ischaemia and responds to revascularisation.",
+  "p": "<b>Must-know</b><br>• iFR 0.89 or lower is significant<br>• FFR is measured under hyperaemia (adenosine)<br>• FFR-CT is computed from the CT dataset using computational fluid dynamics<br>• CT-FFR grey zone: 0.76-0.80<br>• Stress perfusion CT and MRI are non-invasive alternatives",
+  "r": "FAME; SCCT"
+ },
+ {
+  "id": "CAR-017",
+  "t": "Cardiac",
+  "d": 2,
+  "q": "Myocardial bridging most commonly involves which vessel, and what is the typical angiographic finding?",
+  "o": [
+   "The left circumflex artery, with a fixed stenosis",
+   "The left main coronary artery, with aneurysm",
+   "The right coronary artery, with diastolic compression",
+   "The mid left anterior descending artery, with systolic compression (milking effect)"
+  ],
+  "a": 3,
+  "e": "Myocardial bridging shows a tunnelled segment compressed during systole.",
+  "p": "<b>Must-know</b><br>• On CT: intramyocardial course of the vessel<br>• Usually benign, but can cause ischaemia in some<br>• Proximal atherosclerosis is common before the bridge<br>• Diastolic coronary flow is the main perfusion phase and explains why symptoms occur in tachycardia",
+  "r": "Coronary anomaly reviews"
+ },
+ {
+  "id": "CAR-018",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "A sinus venosus atrial septal defect is typically associated with:",
+  "o": [
+   "Partial anomalous pulmonary venous return of the right upper lobe vein to the SVC",
+   "Mitral cleft only",
+   "Down syndrome",
+   "Absent coronary sinus"
+  ],
+  "a": 0,
+  "e": "SVC-type sinus venosus ASD sits high in the atrial septum with anomalous drainage of right upper pulmonary veins.",
+  "p": "<b>Must-know</b><br>• Ostium secundum: most common (about 75%), fossa ovalis<br>• Ostium primum: AVSD spectrum, Down syndrome, cleft mitral valve<br>• Coronary sinus ASD: unroofed coronary sinus<br>• MRI or CT is often needed because echocardiography can miss it<br>• Left-to-right shunt causes right heart enlargement",
+  "r": "Congenital heart disease imaging reviews"
+ },
+ {
+  "id": "CAR-019",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "A 'figure-of-8' or 'snowman' heart on chest radiograph in an older infant suggests:",
+  "o": [
+   "Ebstein anomaly",
+   "Supracardiac total anomalous pulmonary venous return",
+   "Transposition of the great arteries",
+   "Tetralogy of Fallot"
+  ],
+  "a": 1,
+  "e": "A vertical vein, dilated left brachiocephalic vein and SVC create the snowman silhouette.",
+  "p": "<b>Must-know</b><br>• Egg-on-a-string: TGA<br>• Boot-shaped heart: tetralogy of Fallot<br>• Box-shaped heart: Ebstein anomaly with massive right atrium<br>• Infracardiac TAPVR: obstructed veins, small heart and pulmonary oedema<br>• Scimitar syndrome: hypoplastic right lung with partial anomalous venous return to the IVC",
+  "r": "Congenital heart disease radiology"
+ },
+ {
+  "id": "CAR-020",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "The 'scimitar' sign on chest radiograph represents:",
+  "o": [
+   "An azygos vein",
+   "A left SVC",
+   "Anomalous right pulmonary vein draining to the IVC with a hypoplastic right lung",
+   "Aortic coarctation"
+  ],
+  "a": 2,
+  "e": "The curved vertical vein along the right heart border drains to the IVC. The right lung and pulmonary artery are small.",
+  "p": "<b>Must-know</b><br>• Associated: dextroposition of the heart, systemic arterial supply to the right lower lobe, horseshoe lung<br>• Often associated with right-sided cardiac defects<br>• CT or MR angiography delineates the anatomy<br>• Treatment: repair when a significant shunt exists",
+  "r": "Scimitar syndrome reviews"
+ },
+ {
+  "id": "CAR-021",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Which CT finding suggests the false lumen in an aortic dissection?",
+  "o": [
+   "Calcification of the intimal flap displaced inward",
+   "Spiral orientation and smaller area",
+   "Early dense opacification",
+   "Cobwebs, the beak sign and a larger cross-sectional area"
+  ],
+  "a": 3,
+  "e": "False lumen features include a beak at the edge of the flap, cobweb strands, slower flow and a larger lumen.",
+  "p": "<b>Must-know</b><br>• True lumen: smaller, often compressed, with a more rapid opacification<br>• Stanford type A involves the ascending aorta (surgical emergency); type B does not<br>• Intramural haematoma: crescentic high attenuation on non-contrast with no flap<br>• Penetrating ulcer: contrast-filled outpouching<br>• ECG-gated CT removes motion artefact in the root",
+  "r": "Aortic syndrome imaging guidelines"
+ },
+ {
+  "id": "CAR-022",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "A cardiac T2* of less than what value on MRI indicates myocardial iron overload?",
+  "o": [
+   "20 ms",
+   "40 ms",
+   "5 ms",
+   "60 ms"
+  ],
+  "a": 0,
+  "e": "T2* over 20 ms is normal, 10-20 ms is mild to moderate overload and under 10 ms is severe.",
+  "p": "<b>Must-know</b><br>• Thalassaemia major: monitor with cardiac and liver T2*<br>• Fabry disease: low native T1 and basal inferolateral mid-wall LGE<br>• Amyloid: high native T1 and ECV<br>• Iron overload: low T1 and low T2*<br>• Chelation therapy is guided by T2*",
+  "r": "CMR iron overload guidelines"
+ },
+ {
+  "id": "CAR-023",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Takotsubo cardiomyopathy on cardiac MRI shows:",
+  "o": [
+   "Mid-wall septal LGE",
+   "Apical ballooning with basal hyperkinesis, myocardial oedema and usually no late gadolinium enhancement",
+   "Subendocardial LGE in a coronary territory",
+   "Diffuse subendocardial LGE with abnormal nulling"
+  ],
+  "a": 1,
+  "e": "Takotsubo causes transient LV dysfunction with oedema in the affected segments and absent scar.",
+  "p": "<b>Must-know</b><br>• Triggered by emotional or physical stress, usually in post-menopausal women<br>• Coronary angiography shows no culprit obstruction<br>• Recovery within weeks<br>• Mid-ventricular and basal variants exist<br>• Differential: myocarditis (subepicardial LGE) and MI (subendocardial LGE)",
+  "r": "CMR cardiomyopathy reviews"
+ },
+ {
+  "id": "CAR-024",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Which finding indicates a higher risk of sudden cardiac death in hypertrophic cardiomyopathy on MRI?",
+  "o": [
+   "Maximum wall thickness under 10 mm",
+   "Preserved EF with normal wall thickness",
+   "Late gadolinium enhancement of 15% or more of LV mass",
+   "No LGE"
+  ],
+  "a": 2,
+  "e": "Extensive LGE (15% or more of LV mass) is a risk marker for sudden death and is used in risk models.",
+  "p": "<b>Must-know</b><br>• HCM: wall thickness 15 mm or more (13 mm or more with family history)<br>• Systolic anterior motion of the mitral valve causes LVOT obstruction<br>• LGE is patchy mid-wall and at RV insertion points<br>• Apical aneurysm and EF below 50% are other high-risk features<br>• Differential: athlete heart, hypertensive heart, amyloid, Fabry",
+  "r": "ESC/ACC HCM guideline"
+ },
+ {
+  "id": "CAR-025",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "Congenital absence of the left pericardium typically shows on chest imaging:",
+  "o": [
+   "Pericardial calcification",
+   "A globular heart (water-bottle)",
+   "Dextrocardia",
+   "Levoposition of the heart with lung tissue interposed between the aorta and pulmonary artery ('Snoopy' sign)"
+  ],
+  "a": 3,
+  "e": "Without the left pericardium, the heart shifts to the left and the left atrial appendage may herniate.",
+  "p": "<b>Must-know</b><br>• Partial defects can cause strangulation of the left atrial appendage<br>• Pericardial cyst: right cardiophrenic angle, water attenuation<br>• Constrictive pericarditis: thickening over 4 mm, calcification, septal bounce<br>• Effusion: over 50 mL; tamponade is a clinical diagnosis with echocardiographic signs",
+  "r": "Pericardial imaging reviews"
+ },
+ {
+  "id": "CAR-026",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "The commonest primary cardiac tumour in adults and its typical location are:",
+  "o": [
+   "Myxoma, in the left atrium attached to the fossa ovalis",
+   "Fibroelastoma, on the tricuspid valve",
+   "Angiosarcoma, in the right atrium",
+   "Rhabdomyoma, in the left ventricle"
+  ],
+  "a": 0,
+  "e": "Myxomas are pedunculated, mobile masses arising from the interatrial septum near the fossa ovalis.",
+  "p": "<b>Must-know</b><br>• Rhabdomyoma: commonest in children, associated with tuberous sclerosis<br>• Angiosarcoma: commonest primary malignant tumour, right atrium<br>• Papillary fibroelastoma: valvular surface, small<br>• Carney complex: multiple myxomas, pigmentation and endocrine tumours<br>• Metastases are more common than primary tumours",
+  "r": "Cardiac tumour imaging reviews"
+ },
+ {
+  "id": "CAR-027",
+  "t": "Cardiac",
+  "d": 3,
+  "q": "The best cardiac MRI sequence to identify a left ventricular thrombus is:",
+  "o": [
+   "T1 mapping only",
+   "Late gadolinium enhancement (with long inversion time), where thrombus is dark and non-enhancing",
+   "Native T2",
+   "Cine SSFP only"
+  ],
+  "a": 1,
+  "e": "Thrombus is avascular and does not enhance, so it appears as a dark mass against the bright blood pool or myocardium on LGE.",
+  "p": "<b>Must-know</b><br>• Thrombus is more likely in akinetic apical segments after infarct<br>• Echocardiography with contrast also increases sensitivity<br>• CT shows a filling defect on delayed phase imaging<br>• Differentiate from tumour by absent enhancement on first-pass perfusion",
+  "r": "CMR thrombus detection reviews"
+ },
+ {
+  "id": "IR-153",
+  "t": "IR basics",
+  "d": 2,
+  "q": "A 6 Fr vascular sheath is labelled 6 Fr because that number describes its:",
+  "o": [
+   "Internal diameter",
+   "External diameter",
+   "Wall thickness",
+   "Outer circumference"
+  ],
+  "a": 0,
+  "e": "Sheaths are sized by the largest catheter they accept (internal diameter), whereas catheters are sized by outer diameter. Circumference and wall thickness are not used for labelling.",
+  "p": "<b>Practical points</b><br>• 1 Fr = 0.33 mm; a 6 Fr sheath has an inner diameter of 2 mm and an outer diameter of about 2.6 mm<br>• A 6 Fr catheter fits through a 6 Fr sheath<br>• Choose the sheath one size above the largest device to allow contrast injection around it<br>• Long sheaths stabilise access across the aortic bifurcation",
+  "r": "SIR Interventional Radiology Fundamentals"
+ },
+ {
+  "id": "IR-154",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which needle and wire combination is used for a standard micropuncture arterial access set?",
+  "o": [
+   "18 G needle with 0.014-inch wire",
+   "21 G needle with 0.018-inch wire",
+   "25 G needle with 0.018-inch wire",
+   "21 G needle with 0.035-inch wire"
+  ],
+  "a": 1,
+  "e": "A 21 G needle accepts a 0.018-inch wire, which is then exchanged via a 4-5 Fr transitional dilator for a 0.035-inch wire.",
+  "p": "<b>Practical points</b><br>• 18 G thin-wall needles accept 0.035-inch wires directly<br>• Micropuncture reduces puncture-site complications in anticoagulated or difficult patients<br>• Use ultrasound to puncture the common femoral artery over the femoral head<br>• 25 G needles are for skin or intradermal anaesthetic",
+  "r": "SIR; vascular access reviews"
+ },
+ {
+  "id": "IR-155",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Pulling a guidewire back through the access needle is avoided mainly because it can:",
+  "o": [
+   "Draw air into the vessel lumen",
+   "Dislodge the needle from the vessel",
+   "Shear off wire fragments at the bevel",
+   "Permanently straighten the wire tip"
+  ],
+  "a": 2,
+  "e": "A steel needle bevel can cut the wire coating and fragments may embolise.",
+  "p": "<b>Practical points</b><br>• Withdraw the needle first, keep the wire in place and then advance a dilator or sheath<br>• If the wire must be repositioned, remove the wire and needle together as one unit<br>• Hydrophilic wires must be kept wet and can perforate vessels or create a subintimal channel<br>• Never push a wire against resistance",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-156",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Puncture of the superficial femoral or profunda femoris artery (below the common femoral bifurcation) mainly raises the risk of:",
+  "o": [
+   "Retroperitoneal haemorrhage",
+   "Iliac artery dissection",
+   "Femoral nerve neuropraxia",
+   "Pseudoaneurysm or AV fistula"
+  ],
+  "a": 3,
+  "e": "Low punctures cannot be compressed against the femoral head and lie close to the vein, so pseudoaneurysm or AV fistula result. A high puncture (above the inguinal ligament) causes retroperitoneal haemorrhage.",
+  "p": "<b>Practical points</b><br>• Best puncture site: the common femoral artery over the medial third of the femoral head<br>• Check the bifurcation on fluoroscopy and ultrasound<br>• The ipsilateral oblique view opens the femoral bifurcation<br>• The inferior epigastric artery marks the upper limit",
+  "r": "SIR; vascular access reviews"
+ },
+ {
+  "id": "IR-157",
+  "t": "IR basics",
+  "d": 2,
+  "q": "How much protamine sulphate is generally given to neutralise 100 units of unfractionated heparin?",
+  "o": [
+   "1 mg",
+   "0.1 mg",
+   "10 mg",
+   "5 mg"
+  ],
+  "a": 0,
+  "e": "Protamine 1 mg neutralises about 100 units of heparin, with a maximum of 50 mg per dose given slowly.",
+  "p": "<b>Practical points</b><br>• Rapid injection can cause hypotension, bradycardia and anaphylactoid reactions<br>• Reduce the dose according to the time since the heparin dose, since heparin half-life is 60-90 min<br>• Risk is higher in patients on NPH insulin, fish allergy and prior vasectomy<br>• Re-check ACT after reversal",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-158",
+  "t": "IR basics",
+  "d": 3,
+  "q": "During radial access, spasm is best treated by intra-arterial injection of:",
+  "o": [
+   "Adenosine with atropine",
+   "Verapamil with nitroglycerin",
+   "Lidocaine with epinephrine",
+   "Heparin with aspirin"
+  ],
+  "a": 1,
+  "e": "A vasodilator cocktail (for example verapamil 2.5 mg and nitroglycerin 100-200 micrograms) relaxes the radial artery.",
+  "p": "<b>Practical points</b><br>• Give via the sheath diluted with blood to reduce pain<br>• Adequate sedation and analgesia reduce spasm<br>• Use hydrophilic-coated sheaths and avoid oversized sheaths<br>• Patent haemostasis after the procedure lowers radial occlusion",
+  "r": "SIR; radial access reviews"
+ },
+ {
+  "id": "IR-159",
+  "t": "IR basics",
+  "d": 3,
+  "q": "For large-bore (12 Fr or more) femoral access, the 'pre-close' technique refers to:",
+  "o": [
+   "Closing the arteriotomy with skin sutures at the start",
+   "Placing a collagen plug once the sheath is removed",
+   "Deploying suture-mediated devices before sheath insertion",
+   "Holding manual compression for 20 minutes afterwards"
+  ],
+  "a": 2,
+  "e": "Suture-mediated devices (for example ProGlide) are deployed over a wire at the start of the case and the sutures are parked until the sheath is removed.",
+  "p": "<b>Practical points</b><br>• Collagen plug devices (Angio-Seal and Mynx) are for small-bore access<br>• Always confirm the common femoral puncture site first<br>• Cross-over balloon occlusion helps if closure fails<br>• Complications: vessel stenosis, pseudoaneurysm and device failure",
+  "r": "SIR; TAVR/EVAR access reviews"
+ },
+ {
+  "id": "IR-160",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A typical thrombin dose for ultrasound-guided injection of a femoral pseudoaneurysm is about:",
+  "o": [
+   "50,000 units",
+   "10-50 units",
+   "5,000-10,000 units",
+   "500-1000 units"
+  ],
+  "a": 3,
+  "e": "Thrombin is injected slowly into the sac (often 0.5-1 mL of a 1000 unit/mL solution) under ultrasound, with a repeat scan to confirm thrombosis.",
+  "p": "<b>Practical points</b><br>• Check for a narrow neck; wide-neck or large pseudoaneurysms are more likely to need surgery or a covered stent<br>• Observe the distal pulse, because non-target thrombosis can occur<br>• Ultrasound-guided compression for 10-20 minutes is an alternative<br>• Infected pseudoaneurysms need surgery",
+  "r": "SIR; vascular access complications reviews"
+ },
+ {
+  "id": "IR-161",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A patient develops hypotension and flank pain 3 hours after a 7 Fr common femoral artery procedure. The haemoglobin has fallen by 2 g/dL. The best next step is:",
+  "o": [
+   "Resuscitate and obtain urgent CT angiography",
+   "Apply a pressure dressing and observe",
+   "Start a heparin infusion for the thrombus",
+   "Arrange an urgent surgical exploration"
+  ],
+  "a": 0,
+  "e": "These features suggest retroperitoneal haemorrhage from a high puncture, so stabilise the patient, reverse anticoagulation and image urgently.",
+  "p": "<b>Practical points</b><br>• Treatment options: balloon tamponade, covered stent or embolisation<br>• Surgery if endovascular repair fails<br>• Transfuse and correct coagulopathy<br>• Prevention: puncture below the inguinal ligament over the femoral head",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-162",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Before injecting n-BCA (glue) through a microcatheter, the catheter should be flushed with:",
+  "o": [
+   "Iodinated contrast",
+   "5% dextrose",
+   "Heparinised saline",
+   "0.9% saline"
+  ],
+  "a": 1,
+  "e": "Glue polymerises on contact with ionic solutions such as blood, saline and contrast. A non-ionic dextrose flush prevents premature polymerisation in the catheter.",
+  "p": "<b>Practical points</b><br>• Mix with Lipiodol for radio-opacity and to slow polymerisation (higher Lipiodol gives a slower set)<br>• Remove the microcatheter quickly after injection to prevent adherence<br>• Use a sealed, dry syringe and avoid contamination<br>• Glue is permanent, so non-target embolisation is irreversible",
+  "r": "SIR; neurovascular embolisation reviews"
+ },
+ {
+  "id": "IR-163",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The usual angiographic endpoint during particle uterine artery embolisation is:",
+  "o": [
+   "Reversal of flow in the ovarian artery branches",
+   "Complete occlusion of the proximal artery with coils",
+   "Slow flow with a pruned-tree uterine artery",
+   "Reflux of contrast into the internal iliac artery"
+  ],
+  "a": 2,
+  "e": "Particles are injected until flow slows to near-stasis. Reflux and complete proximal occlusion risk non-target embolisation and poor fibroid infarction.",
+  "p": "<b>Practical points</b><br>• Check for ovarian artery collaterals<br>• Typical particles: 500-700 micron spheres<br>• Reflux to the internal iliac artery causes buttock pain or necrosis<br>• Post-embolisation syndrome occurs in many patients",
+  "r": "SIR; UAE reviews"
+ },
+ {
+  "id": "IR-164",
+  "t": "IR basics",
+  "d": 2,
+  "q": "A pulmonary arteriovenous malformation is generally treated by embolisation when the feeding artery measures at least about:",
+  "o": [
+   "10-12 mm",
+   "6-8 mm",
+   "0.5 mm",
+   "2-3 mm"
+  ],
+  "a": 3,
+  "e": "Feeding arteries of 2-3 mm or more carry enough risk of paradoxical embolism and stroke to justify treatment.",
+  "p": "<b>Practical points</b><br>• Associated with hereditary haemorrhagic telangiectasia (screen family members)<br>• Use vascular plugs or coils placed close to the sac<br>• Filter air in all IV lines to prevent paradoxical air embolism<br>• Antibiotic prophylaxis is advised for dental procedures",
+  "r": "BTS PAVM guideline"
+ },
+ {
+  "id": "IR-165",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The 'sandwich' technique for treating a saccular splenic artery aneurysm means:",
+  "o": [
+   "Occluding inflow and outflow arteries and packing the sac",
+   "Placing a covered stent across the aneurysm neck",
+   "Injecting thrombin into the sac under ultrasound",
+   "Ligating and removing the spleen with the aneurysm"
+  ],
+  "a": 0,
+  "e": "Embolising both inflow and outflow, with the sac itself, prevents back-filling of the aneurysm.",
+  "p": "<b>Practical points</b><br>• Splenic infarction is a risk but short gastric collaterals usually maintain viability<br>• Rupture risk is high in pregnancy and in women of childbearing age<br>• Treat aneurysms over 2 cm, symptomatic aneurysms and pseudoaneurysms<br>• Embolisation avoids splenectomy",
+  "r": "SIR; visceral aneurysm reviews"
+ },
+ {
+  "id": "IR-166",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The bronchial arteries typically arise from the descending thoracic aorta at about the level of:",
+  "o": [
+   "T9-T10",
+   "T5-T6",
+   "L1-L2",
+   "T1-T2"
+  ],
+  "a": 1,
+  "e": "Most bronchial arteries arise at the level of the left main bronchus (T5-T6). A common right intercostobronchial trunk is the most frequent right-sided pattern.",
+  "p": "<b>Practical points</b><br>• A thoracic aortogram identifies the origin<br>• Look for anterior spinal artery origin before embolisation<br>• Non-bronchial systemic collaterals (inferior phrenic, internal mammary) may supply haemoptysis<br>• Use particles of 300-500 microns; avoid coils for the main trunk",
+  "r": "SIR bronchial artery embolisation guidance"
+ },
+ {
+  "id": "IR-167",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The most common extrahepatic arterial supply to a dome HCC after TACE is the:",
+  "o": [
+   "Superior mesenteric artery",
+   "Right renal artery",
+   "Right inferior phrenic artery",
+   "Left gastric artery"
+  ],
+  "a": 2,
+  "e": "The right inferior phrenic artery supplies the bare area of the liver and subcapsular dome tumours.",
+  "p": "<b>Practical points</b><br>• Other extrahepatic feeders: internal mammary, intercostal, omental and adrenal arteries<br>• Suspect when the tumour shows incomplete lipiodol uptake or residual enhancement<br>• Test with a selective angiogram before embolising<br>• Embolising the inferior phrenic risks spinal or diaphragmatic ischaemia",
+  "r": "HCC TACE technical reviews"
+ },
+ {
+  "id": "IR-168",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Ischaemic cholecystitis after TACE results from non-target embolisation of the:",
+  "o": [
+   "Gastroduodenal artery",
+   "Right inferior phrenic artery",
+   "Right gastric artery",
+   "Cystic artery"
+  ],
+  "a": 3,
+  "e": "The cystic artery usually arises from the right hepatic artery, so embolic reflux or an injection beyond its origin affects the gallbladder.",
+  "p": "<b>Practical points</b><br>• Use a superselective microcatheter beyond the cystic origin<br>• Gastroduodenal artery reflux causes gastric or duodenal ulceration<br>• Right gastric artery reflux causes gastric mucosal injury<br>• Prevention: slow injection and avoid reflux",
+  "r": "SIR TACE technical guidance"
+ },
+ {
+  "id": "IR-169",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A typical alteplase infusion rate for catheter-directed thrombolysis of lower limb DVT is about:",
+  "o": [
+   "0.5-1 mg per hour",
+   "5-10 mg per hour",
+   "50-100 mg per hour",
+   "0.01 mg per hour"
+  ],
+  "a": 0,
+  "e": "Low-dose infusion (about 0.01-0.02 mg/kg/h, maximum 1 mg/h) is used, often with heparin 300-500 units/h through the sheath.",
+  "p": "<b>Practical points</b><br>• Monitor fibrinogen and aPTT every 6 hours<br>• Image after 12-24 hours to decide on continuing<br>• Use IVC filter protection only when indicated<br>• Post-lysis: treat underlying stenosis (for example May-Thurner)<br>• Check for bleeding at all puncture sites",
+  "r": "SIR thrombolysis guidance"
+ },
+ {
+  "id": "IR-170",
+  "t": "IR basics",
+  "d": 3,
+  "q": "During catheter-directed thrombolysis, the infusion is usually reduced or stopped when fibrinogen falls below about:",
+  "o": [
+   "350 mg/dL",
+   "100 mg/dL",
+   "250 mg/dL",
+   "450 mg/dL"
+  ],
+  "a": 1,
+  "e": "A fibrinogen level under 100 mg/dL (some protocols 100-150) increases bleeding risk.",
+  "p": "<b>Practical points</b><br>• Typical monitoring: fibrinogen, haemoglobin, platelets and aPTT every 4-6 hours<br>• Neurological deterioration requires immediate CT<br>• Keep the patient in a monitored setting<br>• Do not give additional anticoagulants beyond the protocol",
+  "r": "SIR thrombolysis guidance"
+ },
+ {
+  "id": "IR-171",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A recognised adverse effect of rheolytic thrombectomy with the AngioJet device is:",
+  "o": [
+   "Hypocalcaemic tetany",
+   "Hypoglycaemia",
+   "Bradyarrhythmia with haemoglobinuria",
+   "Hypertensive crisis with tachycardia"
+  ],
+  "a": 2,
+  "e": "Haemolysis releases adenosine and potassium, so bradyarrhythmia, asystole and haemoglobinuria can occur.",
+  "p": "<b>Practical points</b><br>• Limit run time to under 480 seconds<br>• Hydrate the patient and monitor renal function<br>• Pacing wire should be available for pulmonary use<br>• Avoid in patients with significant renal impairment",
+  "r": "Device instructions; SIR"
+ },
+ {
+  "id": "IR-172",
+  "t": "IR basics",
+  "d": 2,
+  "q": "The main purpose of a cavogram before deploying an IVC filter is to:",
+  "o": [
+   "Confirm absence of pulmonary embolism",
+   "Check hepatic vein patency and flow",
+   "Measure the pressure gradient across the IVC",
+   "Show renal veins, IVC size and variants"
+  ],
+  "a": 3,
+  "e": "A cavogram shows the lowest renal vein, IVC diameter, thrombus and variants such as a duplicated or left-sided IVC.",
+  "p": "<b>Practical points</b><br>• Standard filters are suitable for a caval diameter of up to about 28-30 mm<br>• Larger cava: a bird's-nest type (up to 40 mm) or bilateral iliac filters<br>• Megacava, circumaortic renal vein and duplicate IVC change filter positioning<br>• Place the filter apex at or just below the lowest renal vein",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-173",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Most standard IVC filters are designed for a maximum caval diameter of about:",
+  "o": [
+   "30 mm",
+   "45 mm",
+   "55 mm",
+   "20 mm"
+  ],
+  "a": 0,
+  "e": "A caval diameter over 28-30 mm needs a filter designed for larger veins (for example bird's-nest up to 40 mm) or bilateral iliac placement.",
+  "p": "<b>Practical points</b><br>• Measure at the level of the renal veins using a calibrated catheter<br>• Account for magnification on the cavogram<br>• Ensure the filter is not tilted<br>• Retrieve when the risk of PE has resolved",
+  "r": "SIR filter guidelines"
+ },
+ {
+  "id": "IR-174",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Pinch-off syndrome of a central venous catheter arises from:",
+  "o": [
+   "A fibrin sheath forming around the tip",
+   "Compression by the clavicle and first rib",
+   "Kinking of the catheter at the exit site",
+   "Thrombosis at the cavoatrial junction"
+  ],
+  "a": 1,
+  "e": "Medial subclavian puncture places the catheter between the clavicle and the first rib, where it is pinched and may fracture.",
+  "p": "<b>Practical points</b><br>• The chest radiograph shows a narrowing sign at the costoclavicular space<br>• The catheter withdraws or infusion fails with arm raising<br>• Prevent by using the internal jugular vein or a lateral subclavian approach under ultrasound<br>• Remove the catheter when fracture is seen",
+  "r": "SIR; central venous access reviews"
+ },
+ {
+  "id": "IR-175",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A typical alteplase dose for a sluggish tunnelled dialysis catheter lumen is:",
+  "o": [
+   "25 mg intravenous infusion",
+   "100 mg intravenous infusion",
+   "2 mg per lumen left to dwell",
+   "10 mg intravenous bolus"
+  ],
+  "a": 2,
+  "e": "Instil 2 mg of alteplase per lumen (2 mL) and let it dwell 30-120 minutes to dissolve fibrin or thrombus.",
+  "p": "<b>Practical points</b><br>• Repeat if needed<br>• Check position and kinking before lytic therapy<br>• A fibrin sheath may need stripping, exchange or sheath disruption<br>• Persistent poor function: consider catheter exchange over a wire",
+  "r": "KDOQI; SIR"
+ },
+ {
+  "id": "IR-176",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A dialysis fistula stenosis that fails to respond to a conventional balloon is best treated next with:",
+  "o": [
+   "Immediate bare-metal stent",
+   "Surgical ligation of the fistula",
+   "A larger conventional balloon inflated at low pressure",
+   "High-pressure or cutting balloon angioplasty"
+  ],
+  "a": 3,
+  "e": "Resistant lesions often need high-pressure (up to 30 atm) or cutting balloons before stent consideration.",
+  "p": "<b>Practical points</b><br>• Treat if stenosis is 50% or more with haemodynamic or clinical abnormality (KDOQI)<br>• Use a balloon 1-2 mm larger than the adjacent vein<br>• Stents for recurrent stenosis within 3 months or rupture<br>• Central stenoses are best handled with stent-grafts",
+  "r": "KDOQI vascular access"
+ },
+ {
+  "id": "IR-177",
+  "t": "IR basics",
+  "d": 3,
+  "q": "In percutaneous thrombectomy of a thrombosed dialysis fistula, the 'arterial plug' is usually dislodged using:",
+  "o": [
+   "A Fogarty balloon catheter",
+   "A pigtail flush catheter",
+   "An embolisation coil",
+   "A vascular snare"
+  ],
+  "a": 0,
+  "e": "The arterial plug at the arterial anastomosis is pulled back with a Fogarty balloon to restore inflow.",
+  "p": "<b>Practical points</b><br>• Treat the underlying stenosis, usually at the venous outflow<br>• Pharmacomechanical thrombectomy or aspiration devices can be used<br>• Check for pulmonary embolism risk is generally low<br>• Mature fistulas thrombose due to outflow stenosis in most cases",
+  "r": "KDOQI; SIR"
+ },
+ {
+  "id": "IR-178",
+  "t": "IR basics",
+  "d": 3,
+  "q": "During endovenous thermal ablation of the great saphenous vein, the laser fibre tip is positioned how far below the saphenofemoral junction to reduce the risk of DVT extension?",
+  "o": [
+   "About 10 cm",
+   "About 2 cm",
+   "About 0.5 cm",
+   "About 5 cm"
+  ],
+  "a": 1,
+  "e": "A tip about 2 cm below the saphenofemoral junction, just distal to the superficial epigastric vein, lowers the risk of endovenous heat-induced thrombosis.",
+  "p": "<b>Practical points</b><br>• Use tumescent anaesthesia to protect skin and nerves<br>• Compress the junction with ultrasound during ablation<br>• Follow up with duplex at 1 week<br>• Avoid ablation in patients with a very short junction<br>• Compression stockings after ablation",
+  "r": "Venous ablation guidelines"
+ },
+ {
+  "id": "IR-179",
+  "t": "IR basics",
+  "d": 3,
+  "q": "After TIPS for variceal bleeding, the target portosystemic pressure gradient is generally below about:",
+  "o": [
+   "25 mmHg",
+   "5 mmHg",
+   "12 mmHg",
+   "20 mmHg"
+  ],
+  "a": 2,
+  "e": "A gradient under 12 mmHg is the usual target to prevent variceal rebleeding while limiting hepatic encephalopathy.",
+  "p": "<b>Practical points</b><br>• Covered stents (for example Viatorr) improve patency<br>• 8 mm stents have less encephalopathy than 10 mm stents<br>• Refractory ascites target is lower, about 8 mmHg<br>• Reduce or occlude the shunt for refractory encephalopathy",
+  "r": "AASLD portal hypertension guidance"
+ },
+ {
+  "id": "IR-180",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which fluoroscopy projection typically gives the highest scatter dose to an operator standing on the patient's right side?",
+  "o": [
+   "RAO cranial",
+   "AP",
+   "RAO caudal",
+   "LAO cranial"
+  ],
+  "a": 3,
+  "e": "In LAO views the X-ray tube is close to the operator, so scatter exposure is highest.",
+  "p": "<b>Practical points</b><br>• Stay on the image-intensifier (detector) side where possible<br>• Use ceiling-suspended shields and lead aprons of 0.5 mm Pb equivalence<br>• Collimate and reduce frame rates<br>• Standing farther away reduces dose by the inverse-square law<br>• Wear two dosimeters (collar outside and waist under the apron)",
+  "r": "NCRP; ICRP 139"
+ },
+ {
+  "id": "IR-181",
+  "t": "IR basics",
+  "d": 2,
+  "q": "The usual maximum safe dose of plain lidocaine for local infiltration is about:",
+  "o": [
+   "4.5 mg/kg",
+   "15 mg/kg",
+   "1 mg/kg",
+   "10 mg/kg"
+  ],
+  "a": 0,
+  "e": "The dose is 4.5 mg/kg plain and 7 mg/kg with epinephrine. 1% lidocaine contains 10 mg/mL.",
+  "p": "<b>Practical points</b><br>• For a 70 kg adult: about 300 mg or 30 mL of 1% lidocaine<br>• Early toxicity: perioral numbness, tinnitus, metallic taste<br>• Severe toxicity: seizures and arrhythmias; treat with lipid emulsion<br>• Buffer with sodium bicarbonate to reduce injection pain",
+  "r": "SIR; anaesthetic references"
+ },
+ {
+  "id": "IR-182",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Midazolam-induced respiratory depression is reversed by:",
+  "o": [
+   "Neostigmine 2.5 mg IV",
+   "Flumazenil 0.2 mg IV titrated",
+   "Naloxone 0.4 mg IV",
+   "Atropine 0.6 mg IV"
+  ],
+  "a": 1,
+  "e": "Flumazenil is a benzodiazepine antagonist. Naloxone reverses opioids such as fentanyl.",
+  "p": "<b>Practical points</b><br>• Flumazenil can precipitate seizures in chronic benzodiazepine users<br>• Its half-life is shorter than midazolam, so resedation may occur<br>• Monitor for at least 2 hours<br>• Titrate sedatives slowly: midazolam 0.5-1 mg, fentanyl 25-50 micrograms",
+  "r": "SIR sedation guidance"
+ },
+ {
+  "id": "IR-183",
+  "t": "IR basics",
+  "d": 3,
+  "q": "According to SIR 2019 guidelines, clopidogrel should be withheld before a high bleeding-risk procedure for:",
+  "o": [
+   "2 days",
+   "10 days",
+   "5 days",
+   "1 day"
+  ],
+  "a": 2,
+  "e": "Clopidogrel is withheld for 5 days (ticagrelor 5 days, prasugrel 7 days) before high-risk procedures.",
+  "p": "<b>Practical points</b><br>• Low-risk procedures: continue aspirin and do not withhold clopidogrel<br>• High-risk: INR 1.5-1.8 or lower and platelets above 50,000<br>• Low-molecular-weight heparin: skip the dose on the morning of the procedure<br>• Resume antiplatelets promptly if the bleeding risk allows<br>• Individualise in patients with recent coronary stents",
+  "r": "SIR 2019 consensus guidelines"
+ },
+ {
+  "id": "IR-184",
+  "t": "IR basics",
+  "d": 3,
+  "q": "For TACE in a patient with a prior bilioenteric anastomosis, the appropriate antibiotic approach is:",
+  "o": [
+   "Oral fluconazole prophylaxis for 5 days",
+   "No antibiotics needed before the procedure",
+   "A single pre-procedure dose of cefazolin",
+   "Prolonged cover with anaerobic agents"
+  ],
+  "a": 3,
+  "e": "A bilioenteric anastomosis or sphincterotomy gives high risk of hepatic abscess after embolisation.",
+  "p": "<b>Practical points</b><br>• Regimens include ceftriaxone plus metronidazole, or piperacillin-tazobactam<br>• Some centres use bowel preparation with oral neomycin and metronidazole<br>• Hepatic abscess presents days to weeks after TACE<br>• Prophylactic antibiotics are not routine in patients with a normal biliary system",
+  "r": "SIR TACE guidance"
+ },
+ {
+  "id": "IR-185",
+  "t": "IR basics",
+  "d": 1,
+  "q": "To avoid the intercostal neurovascular bundle during thoracentesis, the needle is inserted:",
+  "o": [
+   "Over the upper border of the lower rib",
+   "Over the lower border of the upper rib",
+   "Midway in the intercostal space",
+   "Through the costal cartilage"
+  ],
+  "a": 0,
+  "e": "The neurovascular bundle runs along the inferior border of each rib.",
+  "p": "<b>Practical points</b><br>• Use ultrasound to mark the entry site and to locate the diaphragm<br>• Insert at least one rib space below the upper level of dullness, usually 5-9 cm from the spine<br>• Needle angle perpendicular to the rib<br>• Avoid the area below the 9th intercostal space",
+  "r": "BTS pleural disease guideline"
+ },
+ {
+  "id": "IR-186",
+  "t": "IR basics",
+  "d": 2,
+  "q": "To reduce the risk of re-expansion pulmonary oedema, pleural fluid is generally drained in a single sitting up to about:",
+  "o": [
+   "5 L",
+   "1-1.5 L",
+   "0.25 L",
+   "3 L"
+  ],
+  "a": 1,
+  "e": "Draining over 1-1.5 L at one time, or continuing despite cough or chest pain, increases the risk of re-expansion pulmonary oedema.",
+  "p": "<b>Practical points</b><br>• Stop drainage if the patient develops cough, chest tightness or pain<br>• Chronic collapsed lungs have higher risk<br>• Pleural manometry can guide drainage<br>• Place drains with a small-bore (8-14 Fr) Seldinger kit",
+  "r": "BTS pleural disease guideline"
+ },
+ {
+  "id": "IR-187",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A standard intrapleural fibrinolytic regimen for complex pleural infection through a small-bore drain is:",
+  "o": [
+   "Streptokinase 250,000 U daily for 3 days",
+   "Dornase alfa 5 mg twice daily for 3 days",
+   "Alteplase 10 mg plus dornase 5 mg twice daily",
+   "Alteplase 50 mg as a single instillation"
+  ],
+  "a": 2,
+  "e": "The combination of tPA and DNase improves drainage (MIST-2). Either agent alone is not effective.",
+  "p": "<b>Practical points</b><br>• Clamp the drain for about 1 hour after instillation, then open<br>• Use 12-14 Fr drains for viscous pus<br>• Surgical referral if there is persistent sepsis<br>• Avoid in bronchopleural fistula and recent surgery<br>• Monitor for pleural bleeding",
+  "r": "MIST-2 (Rahman 2011); BTS"
+ },
+ {
+  "id": "IR-188",
+  "t": "IR basics",
+  "d": 2,
+  "q": "A typical dose of sterile talc for slurry pleurodesis through a chest drain is:",
+  "o": [
+   "20 g",
+   "10 g",
+   "0.5 g",
+   "4-5 g"
+  ],
+  "a": 3,
+  "e": "A dose of 4-5 g is mixed in 50 mL saline and instilled after the lung has re-expanded.",
+  "p": "<b>Practical points</b><br>• Success needs complete lung re-expansion<br>• Remove the drain when output is under 150 mL/day<br>• Consider indwelling pleural catheters for trapped lung<br>• Fever and pleuritic pain are common after talc",
+  "r": "BTS pleural disease guideline"
+ },
+ {
+  "id": "IR-189",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which patient position immediately after CT-guided lung biopsy reduces the risk of pneumothorax needing a chest tube?",
+  "o": [
+   "Lying with the biopsy side down",
+   "Sitting upright",
+   "Lying with the biopsy side up",
+   "Head-down (Trendelenburg)"
+  ],
+  "a": 0,
+  "e": "Placing the puncture site dependent reduces air leak and the incidence of pneumothorax requiring drainage.",
+  "p": "<b>Practical points</b><br>• Obtain an expiratory chest radiograph or CT at 1-4 hours<br>• Small asymptomatic pneumothoraces need observation<br>• Symptomatic or enlarging: aspiration or 8-12 Fr catheter<br>• Avoid coughing and talking<br>• Biopsy-side-down also protects the contralateral lung from bleeding",
+  "r": "SIR; Chest 2003"
+ },
+ {
+  "id": "IR-190",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Which factor most increases the risk of pneumothorax during CT-guided lung biopsy?",
+  "o": [
+   "Use of a 20 G needle",
+   "Emphysema along the needle path",
+   "Lesion abutting the pleura",
+   "Lesion larger than 4 cm"
+  ],
+  "a": 1,
+  "e": "Emphysematous lung is a strong risk factor. Others: small, deep lesions, crossing fissures, multiple pleural passes and large needles.",
+  "p": "<b>Practical points</b><br>• Use coaxial technique to avoid multiple pleural punctures<br>• Choose the shortest path and avoid fissures and bullae<br>• Lesions abutting the pleura have a shorter path through aerated lung<br>• Patient lying biopsy-side down after biopsy",
+  "r": "SIR; lung biopsy reviews"
+ },
+ {
+  "id": "IR-191",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A patient develops sudden hemiparesis and a depressed level of consciousness during a CT-guided lung biopsy. The best immediate action is:",
+  "o": [
+   "Intravenous alteplase",
+   "Left lateral decubitus Trendelenburg position",
+   "High-flow 100% oxygen with supine positioning",
+   "Heparin bolus"
+  ],
+  "a": 2,
+  "e": "Systemic (cerebral) air embolism needs 100% oxygen and flat positioning, followed by hyperbaric oxygen. Trendelenburg and left lateral positions are for venous air embolism.",
+  "p": "<b>Practical points</b><br>• Withdraw the needle and avoid positive pressure ventilation if possible<br>• Hyperbaric oxygen is the definitive therapy<br>• Thrombolysis and heparin are not useful for air embolism<br>• Prevent by avoiding deep breaths and by keeping the needle hub occluded",
+  "r": "SIR; air embolism reviews"
+ },
+ {
+  "id": "IR-192",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which of the following is an accepted indication for drainage of an amoebic liver abscess?",
+  "o": [
+   "Fever for 2 days with a single abscess",
+   "Multiple small abscesses",
+   "Right lobe abscess of 3 cm responding to metronidazole",
+   "Left-lobe abscess threatening pericardial rupture"
+  ],
+  "a": 3,
+  "e": "Drain left-lobe abscesses, large abscesses (over 5-6 cm), abscesses failing medical therapy at 5-7 days or those at risk of rupture.",
+  "p": "<b>Practical points</b><br>• Uncomplicated amoebic abscess responds to metronidazole<br>• Aspiration may be sufficient; catheter drainage for large or thick abscesses<br>• Pyogenic abscess: drainage plus antibiotics<br>• Rupture into the pericardium or peritoneum is an emergency",
+  "r": "Liver abscess guidelines; Indian practice"
+ },
+ {
+  "id": "IR-193",
+  "t": "IR basics",
+  "d": 3,
+  "q": "In PAIR for a hepatic hydatid cyst, the step after aspiration of cyst fluid is:",
+  "o": [
+   "Scolicidal instillation then re-aspiration",
+   "Indwelling catheter drainage for two weeks",
+   "Cyst wall resection at the same sitting",
+   "Contrast injection to define the cyst"
+  ],
+  "a": 0,
+  "e": "PAIR means puncture, aspiration, injection of a scolicidal agent (for example hypertonic saline or alcohol) and re-aspiration.",
+  "p": "<b>Practical points</b><br>• Albendazole cover before and after (about 1-4 weeks before and 1-3 months after)<br>• Avoid if there is communication with the biliary tree<br>• Use a thin needle and a single puncture with the patient prepared for anaphylaxis<br>• Best suited to unilocular active cysts (WHO CE1) and CE3a<br>• CE2 and CE3b with daughter cysts need catheter techniques",
+  "r": "WHO-IWGE hydatid guidelines"
+ },
+ {
+  "id": "IR-194",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Which hydatid cyst stage is best suited to PAIR?",
+  "o": [
+   "CE4 (degenerating)",
+   "CE1 (unilocular, active)",
+   "CE5 (calcified)",
+   "CE2 (multiple daughter cysts)"
+  ],
+  "a": 1,
+  "e": "WHO-IWGE: CE1 and CE3a are best suited to PAIR. Inactive CE4 and CE5 cysts are observed.",
+  "p": "<b>Practical points</b><br>• CE2 and CE3b: catheter or surgical techniques<br>• Active stages: CE1, CE2, CE3a, CE3b<br>• Transitional: CE3a/CE3b<br>• Inactive: CE4 and CE5",
+  "r": "WHO-IWGE classification"
+ },
+ {
+  "id": "IR-195",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Before removing a percutaneous cholecystostomy tube, one must confirm:",
+  "o": [
+   "Output under 100 mL per day",
+   "Complete passage of all gallstones",
+   "A patent cystic duct and a mature tract",
+   "Normal white cell count and CRP"
+  ],
+  "a": 2,
+  "e": "The tube stays for at least 3-6 weeks so the tract matures and a cholangiogram shows free flow into the common bile duct.",
+  "p": "<b>Practical points</b><br>• Transhepatic route is preferred when anticoagulated or when the gallbladder is not in direct contact with the anterior wall<br>• Use 8-10 Fr pigtail catheters<br>• Flush regularly to prevent obstruction<br>• Interval cholecystectomy is advised for fit patients",
+  "r": "SIR; Tokyo guidelines"
+ },
+ {
+  "id": "IR-196",
+  "t": "IR basics",
+  "d": 2,
+  "q": "During PTBD for cholangitis, contrast injection is kept to a minimum to avoid:",
+  "o": [
+   "Contrast-induced nephropathy",
+   "Acute pancreatitis from contrast",
+   "Allergic reaction to contrast",
+   "Cholangiovenous reflux and sepsis"
+  ],
+  "a": 3,
+  "e": "Over-distension of an infected biliary tree pushes bacteria into the blood stream.",
+  "p": "<b>Practical points</b><br>• Aspirate bile before injecting contrast<br>• Drain the infected system first and delay complete cholangiography<br>• Give antibiotics before the procedure<br>• Use 21-22 G Chiba needles for initial puncture, then a 0.018 wire exchanged for 0.035<br>• Sepsis is the most feared complication",
+  "r": "SIR biliary intervention guidance"
+ },
+ {
+  "id": "IR-197",
+  "t": "IR basics",
+  "d": 2,
+  "q": "The initial peripheral bile duct puncture for PTBD is typically made with a:",
+  "o": [
+   "21-22 G Chiba needle",
+   "16 G angiographic cannula",
+   "18 G access needle",
+   "14 G biopsy needle"
+  ],
+  "a": 0,
+  "e": "A thin Chiba needle reduces injury to the liver and vessels. The tract is then converted to a 0.035 wire system.",
+  "p": "<b>Practical points</b><br>• Right-sided access is through the 8th-10th intercostal space in the mid-axillary line<br>• Left-sided access is through the epigastrium under ultrasound guidance<br>• Withdraw slowly while injecting contrast to find the duct<br>• Bile aspiration confirms duct entry",
+  "r": "SIR biliary intervention guidance"
+ },
+ {
+  "id": "IR-198",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Routine exchange of a long-term external biliary or nephrostomy drain is generally done at intervals of about:",
+  "o": [
+   "6 months",
+   "8-12 weeks",
+   "12 months",
+   "1 week"
+  ],
+  "a": 1,
+  "e": "Exchange every 8-12 weeks prevents encrustation and blockage.",
+  "p": "<b>Practical points</b><br>• Exchange sooner for blockage, leak or infection<br>• Exchange over a wire under fluoroscopy<br>• Record catheter type, size and date<br>• Educate the patient to flush as instructed",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-199",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The safest approach to an obstructed infected kidney (pyonephrosis) is:",
+  "o": [
+   "Perform a full antegrade pyelogram first",
+   "Extract the stone at the same sitting",
+   "Drain with minimal contrast under antibiotics",
+   "Defer drainage until the culture result"
+  ],
+  "a": 2,
+  "e": "Decompression is urgent, and over-distension with contrast pushes infected urine into the bloodstream.",
+  "p": "<b>Practical points</b><br>• Aspirate urine for culture<br>• Place an 8-10 Fr pigtail nephrostomy through a posterior calyx<br>• Definitive stone removal is done after sepsis has settled<br>• Septic shock after nephrostomy needs ICU care",
+  "r": "SIR; urological guidelines"
+ },
+ {
+  "id": "IR-200",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which drug is commonly given intravenously to reduce gastric peristalsis during radiological gastrostomy?",
+  "o": [
+   "Erythromycin",
+   "Neostigmine",
+   "Metoclopramide",
+   "Glucagon"
+  ],
+  "a": 3,
+  "e": "Glucagon (0.5-1 mg) relaxes the stomach and helps with insufflation and puncture.",
+  "p": "<b>Practical points</b><br>• Insufflate the stomach through a nasogastric tube<br>• Use T-fasteners to fix the stomach to the abdominal wall<br>• Place the entry site under the left costal margin, avoiding the liver and colon<br>• Check for interposed colon on CT",
+  "r": "SIR gastrostomy guidance"
+ },
+ {
+  "id": "IR-201",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A radiologically placed gastrostomy tube falls out 5 days after insertion. The best approach is:",
+  "o": [
+   "Blind replacement of the tube at the bedside",
+   "Blind passage of a Foley through the stoma",
+   "Fluoroscopic contrast study before re-insertion",
+   "Waiting two weeks before re-inserting it"
+  ],
+  "a": 2,
+  "e": "An immature tract (under 4-6 weeks) can close or lead to intraperitoneal placement, so confirm position with contrast before re-insertion.",
+  "p": "<b>Practical points</b><br>• A mature tract takes about 4-6 weeks (T-fasteners are removed at 10-14 days)<br>• The tract may close within hours in patients on steroids<br>• A feeding tube can be passed through the stoma under fluoroscopic guidance<br>• Leak, peritonitis or unexpected pain needs imaging",
+  "r": "SIR gastrostomy guidance"
+ },
+ {
+  "id": "IR-202",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which fluid is used for hydrodissection to protect adjacent bowel during radiofrequency ablation?",
+  "o": [
+   "Ringer lactate",
+   "5% dextrose",
+   "Hypertonic saline",
+   "0.9% saline"
+  ],
+  "a": 1,
+  "e": "RFA uses electrical current, so ionic fluids such as saline would conduct current and spread the ablation. Non-ionic 5% dextrose acts as an insulator.",
+  "p": "<b>Practical points</b><br>• Pneumodissection with CO2 is an alternative to push away bowel or diaphragm<br>• Use a thermocouple for monitoring in vulnerable regions<br>• Microwave ablation can use saline for hydrodissection<br>• Monitor for skin burns at the grounding pads",
+  "r": "SIR ablation guidance"
+ },
+ {
+  "id": "IR-203",
+  "t": "IR basics",
+  "d": 3,
+  "q": "A recommended ablative margin around a liver tumour for curative thermal ablation is:",
+  "o": [
+   "25-30 mm",
+   "1-2 mm",
+   "5-10 mm",
+   "15-20 mm"
+  ],
+  "a": 2,
+  "e": "A margin of at least 5 mm (ideally 10 mm) gives local control for HCC and colorectal metastases.",
+  "p": "<b>Practical points</b><br>• Verify by comparing the ablation zone with the tumour on contrast CT or MRI<br>• Follow-up imaging at 1 month, then every 3 months<br>• Heat-sink near large vessels reduces the ablation zone<br>• A subcapsular tumour near the gallbladder or bowel needs protection<br>• Treat tumours up to 3 cm with high curative rate",
+  "r": "SIR; ablation guidelines"
+ },
+ {
+  "id": "IR-204",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which MRI finding supports a treatable acute vertebral fracture before vertebroplasty?",
+  "o": [
+   "Sclerosis on T2",
+   "Modic type 3 change",
+   "Fatty marrow on T1",
+   "Marrow oedema on STIR"
+  ],
+  "a": 3,
+  "e": "Marrow oedema indicates a recent fracture that may still be painful and amenable to cementoplasty.",
+  "p": "<b>Practical points</b><br>• The pain should correlate with the level of fracture<br>• Contraindications: osteomyelitis, coagulopathy and retropulsed fragment with canal compromise<br>• Use unipedicular or bipedicular approach under biplane fluoroscopy<br>• Inject cement of toothpaste consistency<br>• Stop injection when cement reaches the posterior third of the vertebra",
+  "r": "SIR vertebral augmentation guidelines"
+ },
+ {
+  "id": "IR-205",
+  "t": "IR basics",
+  "d": 2,
+  "q": "The most common complication of vertebroplasty is:",
+  "o": [
+   "Asymptomatic cement leakage",
+   "Pulmonary embolism",
+   "Infection",
+   "Spinal cord compression"
+  ],
+  "a": 0,
+  "e": "Cement leaks into the disc space, paravertebral veins or epidural space in many cases, and most are asymptomatic.",
+  "p": "<b>Practical points</b><br>• Symptomatic leaks into the canal may need decompression<br>• Pulmonary cement embolism is rare but may need anticoagulation<br>• Adjacent level fractures occur in about 15-20%<br>• Higher viscosity cement and slow injection reduce leakage",
+  "r": "SIR vertebral augmentation guidelines"
+ },
+ {
+  "id": "IR-206",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Desmopressin is given before renal biopsy in uraemic patients to:",
+  "o": [
+   "Increase urine output",
+   "Improve platelet function",
+   "Reverse heparin",
+   "Lower blood pressure"
+  ],
+  "a": 1,
+  "e": "Desmopressin (0.3 micrograms/kg IV) improves platelet adhesion in uraemic platelet dysfunction.",
+  "p": "<b>Practical points</b><br>• Control hypertension before biopsy<br>• Biopsy the lower pole of the left kidney in the prone position<br>• Use 16-18 G automated needles under ultrasound<br>• Observe for 4-6 hours for haematuria and haematoma<br>• Haematuria is the commonest complication",
+  "r": "SIR; renal biopsy guidelines"
+ },
+ {
+  "id": "IR-207",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Most clinically significant bleeding after percutaneous liver biopsy presents within about:",
+  "o": [
+   "2 weeks",
+   "1 week",
+   "The first 3-4 hours",
+   "The first 30 minutes"
+  ],
+  "a": 2,
+  "e": "Most bleeds declare within 2-4 hours, and nearly all within 24 hours, so patients are observed for at least 2-4 hours.",
+  "p": "<b>Practical points</b><br>• Observe bed rest with serial vital signs<br>• Consider tract embolisation or transjugular biopsy in coagulopathy<br>• Ultrasound can identify haematoma<br>• Check haemoglobin if hypotensive<br>• Avoid NSAIDs for a week",
+  "r": "SIR; liver biopsy guidelines"
+ },
+ {
+  "id": "IR-208",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which criterion is appropriate for removing an abscess drain?",
+  "o": [
+   "Output under 100 mL/day with defervescence",
+   "Afebrile for 24 hours after starting antibiotics",
+   "CRP back within the normal range",
+   "Output under 10-20 mL/day with resolution"
+  ],
+  "a": 3,
+  "e": "Clinical improvement, low output and resolution of the cavity allow removal. Persistent output needs a contrast study for a fistula.",
+  "p": "<b>Practical points</b><br>• Flush with 5-10 mL saline 2-3 times daily to keep the drain patent<br>• Persistent high output may indicate enteric fistula or pancreatic leak<br>• Image if there is no improvement in 48-72 hours<br>• Upsize or add drains as required",
+  "r": "SIR; image-guided drainage reviews"
+ },
+ {
+  "id": "IR-209",
+  "t": "IR basics",
+  "d": 3,
+  "q": "Which catheter size is most suitable for drainage of infected pancreatic necrosis with solid debris?",
+  "o": [
+   "12-16 Fr or larger",
+   "4 Fr",
+   "8 Fr",
+   "6 Fr"
+  ],
+  "a": 0,
+  "e": "Thick, viscous debris blocks small catheters, so use 12 Fr or larger and upsize if necessary.",
+  "p": "<b>Practical points</b><br>• Use a retroperitoneal route where possible to allow later endoscopic or surgical necrosectomy (step-up approach)<br>• Irrigate with saline regularly<br>• Avoid transperitoneal and transcolonic routes<br>• Step-up: drainage, then VARD or endoscopic necrosectomy",
+  "r": "PANTER trial; pancreatitis guidelines"
+ },
+ {
+  "id": "IR-210",
+  "t": "IR basics",
+  "d": 2,
+  "q": "The trocar technique for abscess drainage is best suited to a collection that is:",
+  "o": [
+   "Behind bowel loops needing wire guidance",
+   "Large, superficial and with a safe direct window",
+   "Small and deep near vessels",
+   "Located in the retroperitoneum with no direct path"
+  ],
+  "a": 1,
+  "e": "The trocar technique is fast but gives less control, so use it only for large collections with a clear path.",
+  "p": "<b>Practical points</b><br>• Seldinger technique: needle, wire, dilation and catheter, preferred for small and deep collections<br>• Common catheter size 8-12 Fr for abscesses<br>• Use ultrasound or CT guidance<br>• Aspirate pus for culture before irrigation",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-211",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which catheter is commonly used to cross the aortic bifurcation to enter the contralateral common iliac artery?",
+  "o": [
+   "Pigtail",
+   "Judkins right",
+   "Cobra (C2) or Sos Omni",
+   "Straight flush"
+  ],
+  "a": 2,
+  "e": "A curved catheter such as a Cobra or reverse-curve Sos catheter, with a hydrophilic wire, allows cross-over.",
+  "p": "<b>Practical points</b><br>• A flush catheter is used for aortography<br>• A Simmons catheter is for steep angles and needs reforming<br>• Use a long sheath over a stiff wire for support<br>• Check the angle with ipsilateral oblique views",
+  "r": "SIR Fundamentals"
+ },
+ {
+  "id": "IR-212",
+  "t": "IR basics",
+  "d": 2,
+  "q": "Which projection best shows the bifurcation of the common femoral artery before puncture?",
+  "o": [
+   "Contralateral oblique 30-45 degrees",
+   "Lateral projection",
+   "AP projection",
+   "Ipsilateral oblique 30-45 degrees"
+  ],
+  "a": 3,
+  "e": "An ipsilateral oblique view splays the superficial and deep femoral arteries apart.",
+  "p": "<b>Practical points</b><br>• The ideal puncture is over the femoral head and above the bifurcation<br>• The inguinal ligament runs from the anterior superior iliac spine to the pubic tubercle<br>• Use ultrasound to avoid the vein and calcified plaque<br>• Avoid puncturing through calcified plaque",
+  "r": "SIR"
+ },
+ {
+  "id": "IR-213",
+  "t": "IR basics",
+  "d": 3,
+  "q": "The main advantage of the coaxial technique for percutaneous biopsy is that it:",
+  "o": [
+   "Several samples through one capsular puncture",
+   "Obtains a larger single tissue core",
+   "Eliminates the risk of needle-tract seeding",
+   "Removes the need for image guidance"
+  ],
+  "a": 0,
+  "e": "A coaxial guide needle stays in place while the biopsy needle is exchanged, reducing the number of punctures.",
+  "p": "<b>Practical points</b><br>• Use the guide needle to lavage or embolise the tract<br>• Choose the guide needle one size larger than the biopsy needle<br>• Reduces pneumothorax and bleeding rates<br>• Seeding is rare but can occur",
+  "r": "SIR biopsy guidance"
+ },
+ {
+  "id": "PHY-140",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "A lumbar spine radiograph at 100 cm SID needs 20 mAs. If the SID is increased to 150 cm, the mAs needed to keep the same detector exposure is about:",
+  "o": [
+   "45 mAs",
+   "90 mAs",
+   "30 mAs",
+   "60 mAs"
+  ],
+  "a": 0,
+  "e": "Exposure falls with the inverse square of distance, so mAs must rise by (150/100)² = 2.25, giving 45 mAs.",
+  "p": "<b>Must-know</b><br>• mAs₂ = mAs₁ × (d₂/d₁)²<br>• Longer SID reduces magnification and geometric unsharpness<br>• Tube loading and exposure time limits may then be reached<br>• Doubling the distance cuts intensity to one quarter",
+  "r": "Bushberg; Christensen"
+ },
+ {
+  "id": "PHY-141",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "With a source-to-object distance of 80 cm and a source-to-image distance of 100 cm, the magnification factor is:",
+  "o": [
+   "2.0",
+   "1.25",
+   "0.8",
+   "1.8"
+  ],
+  "a": 1,
+  "e": "Magnification = SID / SOD = 100/80 = 1.25.",
+  "p": "<b>Must-know</b><br>• Object-to-image distance is 20 cm in this setup<br>• Magnification rises with larger OID or shorter SID<br>• Unsharpness Ug = focal spot size × OID / SOD<br>• Magnified views use a small focal spot",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-142",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "A beam with a half-value layer of 2 mm Al passes through 6 mm of Al. The transmitted fraction of the beam is about:",
+  "o": [
+   "6%",
+   "25%",
+   "12.5%",
+   "3%"
+  ],
+  "a": 2,
+  "e": "6 mm is three HVLs, so the transmission is (1/2)³ = 12.5%.",
+  "p": "<b>Must-know</b><br>• TVL (tenth-value layer) is about 3.3 × HVL<br>• Transmission = e^(-μx)<br>• HVL = 0.693 / μ<br>• Adding a filter increases the HVL",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-143",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "The half-value layer is related to the linear attenuation coefficient (μ) by:",
+  "o": [
+   "HVL = 1 / μ",
+   "HVL = μ / 0.693",
+   "HVL = 0.5 × μ",
+   "HVL = 0.693 / μ"
+  ],
+  "a": 3,
+  "e": "The HVL is the thickness that reduces intensity to one half: x = ln 2 / μ.",
+  "p": "<b>Must-know</b><br>• 1/μ is the mean free path of the photons<br>• Mass attenuation coefficient = μ / density<br>• Linear attenuation falls with photon energy except at K-edges<br>• Compton attenuation depends on electron density",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-144",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Raising the tube potential by 15% has roughly the same effect on image receptor exposure as:",
+  "o": [
+   "Doubling the mAs",
+   "Halving the mAs",
+   "No change in mAs",
+   "Tripling the mAs"
+  ],
+  "a": 0,
+  "e": "The 15% rule: a 15% rise in kVp is equivalent to doubling mAs, and a 15% fall is equivalent to halving mAs.",
+  "p": "<b>Must-know</b><br>• Raising kVp lowers subject contrast and widens latitude<br>• Raising kVp and cutting mAs lowers patient dose<br>• The rule works in the 60-120 kVp range<br>• Output varies approximately as kVp²",
+  "r": "Christensen"
+ },
+ {
+  "id": "PHY-145",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "The mean (effective) energy of a diagnostic X-ray beam is approximately what fraction of the peak tube potential?",
+  "o": [
+   "One-tenth of the value",
+   "One-third to one-half",
+   "Twice the peak value",
+   "The same as the peak"
+  ],
+  "a": 1,
+  "e": "A polyenergetic beam has a mean energy of about a third to a half of its maximum photon energy (kVp).",
+  "p": "<b>Must-know</b><br>• Maximum photon energy in keV equals tube voltage in kVp<br>• Added filtration raises the mean energy<br>• The tungsten K-edge is at 69.5 keV<br>• HVL describes beam quality",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-146",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Moiré patterns on computed radiographs occur when:",
+  "o": [
+   "The grid is placed outside its focal distance",
+   "The kVp is set too high for the body part",
+   "Grid line frequency nears the reader sampling rate",
+   "The grid ratio is greater than the SID allows"
+  ],
+  "a": 2,
+  "e": "Aliasing between stationary grid lines and the laser scanning frequency creates Moiré patterns.",
+  "p": "<b>Must-know</b><br>• Use a moving grid or a high-frequency grid, or rotate the grid 90 degrees<br>• Higher-frequency grids (about 60-80 lines/cm) reduce visible lines<br>• Off-focus errors cause edge cut-off<br>• Direct digital detectors do not have this problem as such",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-147",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Using a focused grid outside its recommended focal range causes:",
+  "o": [
+   "Increased density across the whole image",
+   "Loss of density at the centre of the image",
+   "A uniform grid-line pattern",
+   "Loss of density at the edges of the image"
+  ],
+  "a": 3,
+  "e": "Grid lines are angled toward the focal distance. Outside this range, the primary beam is absorbed at the periphery (lateral cut-off).",
+  "p": "<b>Must-know</b><br>• Off-level or tilted grid causes uniform loss of density<br>• Off-centring causes uniform loss<br>• Upside-down focused grid causes severe peripheral cut-off<br>• Parallel grids have more cut-off at the edges with a short SID",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-148",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 1,
+  "q": "The ionisation chambers of an automatic exposure control system are located:",
+  "o": [
+   "Between the patient and the detector",
+   "Behind the image receptor and its cassette",
+   "Inside the collimator housing near the lamp",
+   "Within the tube housing next to the window"
+  ],
+  "a": 0,
+  "e": "AEC sensors lie in front of the cassette or detector and end the exposure when the pre-set dose is reached.",
+  "p": "<b>Must-know</b><br>• Always select the correct chamber and field<br>• A backup timer limits exposure if AEC fails<br>• Metal and collimation errors cause wrong exposures<br>• AEC compensates for patient thickness",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-149",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Compared with a 200-speed screen-film system, a 400-speed system needs:",
+  "o": [
+   "Twice the exposure",
+   "Half the exposure",
+   "Four times the exposure",
+   "The same exposure"
+  ],
+  "a": 1,
+  "e": "Speed is inversely proportional to the exposure needed for a given optical density.",
+  "p": "<b>Must-know</b><br>• Higher speed means more quantum mottle<br>• Speed class 400 is common for general radiography<br>• Detector sensitivity in digital systems is shown by exposure indices<br>• Faster systems have lower spatial resolution",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-150",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Electrons in an image intensifier tube are accelerated by a potential of about:",
+  "o": [
+   "250-350 kV",
+   "2.5-3.5 kV",
+   "25-35 kV",
+   "250-350 V"
+  ],
+  "a": 2,
+  "e": "Electrons from the photocathode are accelerated by about 25-35 kV and focused onto the small output phosphor.",
+  "p": "<b>Must-know</b><br>• Flux gain results from this acceleration<br>• Minification gain is the ratio of input to output area<br>• Brightness gain = flux gain × minification gain<br>• Magnification mode changes the focusing voltage",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-151",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Entrance skin dose differs from incident air kerma mainly because it includes:",
+  "o": [
+   "Grid attenuation of the primary beam",
+   "Table and cassette attenuation",
+   "Differences in beam filtration",
+   "Backscatter from the patient"
+  ],
+  "a": 3,
+  "e": "Entrance skin dose = incident air kerma × backscatter factor (about 1.3-1.4 for diagnostic beams).",
+  "p": "<b>Must-know</b><br>• Entrance surface air kerma includes backscatter, incident air kerma does not<br>• Backscatter factor depends on kVp, field size and filtration<br>• Peak skin dose is the highest dose delivered to any skin area<br>• KAP does not depend on the distance from the source",
+  "r": "IAEA; ICRP 85"
+ },
+ {
+  "id": "PHY-152",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "A lung equivalent dose of 10 mSv, with a tissue weighting factor of 0.12, contributes how much to the effective dose?",
+  "o": [
+   "1.2 mSv",
+   "0.12 mSv",
+   "0.012 mSv",
+   "12 mSv"
+  ],
+  "a": 0,
+  "e": "Effective dose = Σ wT × HT = 0.12 × 10 mSv = 1.2 mSv.",
+  "p": "<b>Must-know</b><br>• Equivalent dose = absorbed dose × radiation weighting factor<br>• Tissue weights sum to 1<br>• Effective dose is for protection, not for individual risk<br>• Units: sievert (Sv)",
+  "r": "ICRP 103"
+ },
+ {
+  "id": "PHY-153",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "The nominal detriment-adjusted risk coefficient for stochastic effects (ICRP 103) is about:",
+  "o": [
+   "50% per Sv",
+   "5% per Sv",
+   "0.05% per Sv",
+   "0.5% per Sv"
+  ],
+  "a": 1,
+  "e": "ICRP uses about 5-6% per Sv for the whole population, mainly cancer, with hereditary effects at a lower level.",
+  "p": "<b>Must-know</b><br>• Linear no-threshold model is used at low doses<br>• Risk is higher for children and women<br>• Fatal cancer risk about 4-5% per Sv<br>• Individual risk estimates from effective dose are uncertain",
+  "r": "ICRP 103"
+ },
+ {
+  "id": "PHY-154",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 1,
+  "q": "Which type of radiation has the highest linear energy transfer (LET)?",
+  "o": [
+   "Beta particles",
+   "Gamma photons",
+   "Alpha particles",
+   "Diagnostic X-rays"
+  ],
+  "a": 2,
+  "e": "Alpha particles deposit large energy over a very short path.",
+  "p": "<b>Must-know</b><br>• High LET produces more clustered, irreparable DNA damage<br>• RBE increases with LET up to about 100 keV/micrometre<br>• OER decreases with high LET<br>• Low-LET radiation: X-rays, gamma rays, electrons",
+  "r": "Hall, Radiobiology for the Radiologist"
+ },
+ {
+  "id": "PHY-155",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "The approximate single-dose threshold for temporary sterility in the male testis is:",
+  "o": [
+   "1.5 Gy",
+   "15 Gy",
+   "0.015 Gy",
+   "0.15 Gy"
+  ],
+  "a": 3,
+  "e": "About 0.15 Gy causes temporary oligospermia, and permanent sterility needs several Gy.",
+  "p": "<b>Must-know</b><br>• Ovary: permanent sterility at about 2.5-6 Gy<br>• Lens opacity threshold about 0.5 Gy (ICRP 118)<br>• Skin erythema about 2 Gy<br>• Haematopoietic depression about 0.5 Gy",
+  "r": "ICRP 118"
+ },
+ {
+  "id": "PHY-156",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "The ICRP annual effective dose limit for trainees aged 16 to 18 years is:",
+  "o": [
+   "6 mSv",
+   "20 mSv",
+   "50 mSv",
+   "1 mSv"
+  ],
+  "a": 0,
+  "e": "Trainees aged 16-18 are limited to 6 mSv a year for effective dose.",
+  "p": "<b>Must-know</b><br>• Occupational limit: 20 mSv averaged over 5 years<br>• Public limit: 1 mSv per year<br>• Lens limit for workers: 20 mSv per year<br>• Pregnant worker: fetal dose limit about 1 mSv for the remainder of pregnancy",
+  "r": "ICRP 103"
+ },
+ {
+  "id": "PHY-157",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "The half-value layer of lead for a 100 kVp diagnostic beam is about:",
+  "o": [
+   "25 mm",
+   "0.25 mm",
+   "2.5 mm",
+   "0.025 mm"
+  ],
+  "a": 1,
+  "e": "Lead is very effective at diagnostic energies, with an HVL of a fraction of a millimetre.",
+  "p": "<b>Must-know</b><br>• 0.5 mm Pb equivalence gives over 90% attenuation of scatter<br>• Lead K-edge: 88 keV<br>• Concrete barriers are thicker<br>• Use leaded glass in control rooms",
+  "r": "NCRP 147"
+ },
+ {
+  "id": "PHY-158",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Unenhanced acute intracranial haemorrhage typically measures:",
+  "o": [
+   "20-30 HU",
+   "-10 to 10 HU",
+   "50-80 HU",
+   "150-200 HU"
+  ],
+  "a": 2,
+  "e": "Fresh clotted blood is hyperdense because of protein concentration (haemoglobin).",
+  "p": "<b>Must-know</b><br>• Water 0 HU; CSF about 0-10 HU<br>• Grey matter 35-45 HU; white matter 25-35 HU<br>• Fresh blood 50-80 HU, falling as the clot ages<br>• Calcification and contrast give very high HU<br>• Unenhanced blood in anaemia may appear isodense",
+  "r": "Brant and Helms"
+ },
+ {
+  "id": "PHY-159",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "A windmill artefact in helical multidetector CT is caused by:",
+  "o": [
+   "Photon starvation behind dense metallic implants",
+   "Beam hardening between adjacent dense bones",
+   "Calibration failure of a single detector element",
+   "Z-axis interpolation errors at sharp edges"
+  ],
+  "a": 3,
+  "e": "Windmill artefacts appear near high-contrast objects that change quickly along the z-axis, especially at high pitch.",
+  "p": "<b>Must-know</b><br>• Reduce pitch or use thinner reconstructions<br>• Z-flying focal spot reduces windmill artefacts<br>• Cone-beam artefact also arises with wide detectors<br>• Beam hardening causes cupping and streaks",
+  "r": "Barrett and Keat"
+ },
+ {
+  "id": "PHY-160",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Reducing CT tube potential from 120 to 100 kVp at constant mAs lowers the dose by about:",
+  "o": [
+   "30-35%",
+   "5%",
+   "15%",
+   "70%"
+  ],
+  "a": 0,
+  "e": "Dose varies roughly with kVp raised to a power of 2-3, so a drop from 120 to 100 kVp reduces dose by about a third. Noise increases.",
+  "p": "<b>Must-know</b><br>• Use mAs compensation to maintain noise<br>• Low kVp increases iodine contrast<br>• Automatic kV selection tools choose kVp by patient size<br>• Children and thin adults benefit most",
+  "r": "AAPM CT dose guidance"
+ },
+ {
+  "id": "PHY-161",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Which approach reduces metal streak artefact in CT?",
+  "o": [
+   "Reconstructing with a sharper bone kernel",
+   "Monoenergetic images with MAR software",
+   "Lowering the tube voltage to 80 kVp",
+   "Cutting the tube current to reduce dose"
+  ],
+  "a": 1,
+  "e": "High-keV monoenergetic images and iterative MAR reduce beam hardening and photon starvation.",
+  "p": "<b>Must-know</b><br>• Increase kVp and mAs when possible<br>• Thin slices with iterative reconstruction help<br>• Angle the gantry to avoid the metal<br>• Do not use IV contrast to improve visibility near metal",
+  "r": "CT metal artefact reviews"
+ },
+ {
+  "id": "PHY-162",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Which factor does NOT influence in-plane spatial resolution in CT?",
+  "o": [
+   "Focal spot size",
+   "Reconstruction kernel",
+   "Tube current (mA)",
+   "Detector element size"
+  ],
+  "a": 2,
+  "e": "Tube current affects noise, not spatial resolution. Resolution depends on kernel, focal spot, detector size, matrix and pixel size.",
+  "p": "<b>Must-know</b><br>• Z-axis resolution depends on slice thickness and pitch<br>• Sharp kernels improve resolution but increase noise<br>• Smaller FOV gives a smaller pixel size<br>• Focal spot blur is worse at high mA",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-163",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "If CT slice thickness is doubled at the same mAs, image noise falls by about:",
+  "o": [
+   "70%",
+   "10%",
+   "50%",
+   "30%"
+  ],
+  "a": 3,
+  "e": "Noise is inversely proportional to the square root of the number of photons. Doubling thickness doubles photons, so noise falls to 71% of its value.",
+  "p": "<b>Must-know</b><br>• Thicker slices increase partial volume averaging<br>• Noise rises when dose falls<br>• Iterative reconstruction lowers noise at constant dose<br>• Reconstruct thin and thick slices from one acquisition",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-164",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "CT pitch is defined as table movement per rotation divided by:",
+  "o": [
+   "Total nominal beam collimation",
+   "Reconstructed field of view size",
+   "Total scan acquisition time",
+   "Reconstructed slice thickness"
+  ],
+  "a": 0,
+  "e": "Pitch = table feed per rotation / total beam width.",
+  "p": "<b>Must-know</b><br>• Pitch above 1 means gaps in the beam; below 1 means overlap<br>• Dose rises when pitch falls at constant mA<br>• Scan time is shorter with high pitch<br>• Modern scanners adjust mA to keep dose constant",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-165",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "Raising kVp from 60 to 100 in a plain radiograph mainly:",
+  "o": [
+   "Increases subject contrast and narrows latitude",
+   "Decreases subject contrast and widens latitude",
+   "Reduces penetration and increases skin dose",
+   "Has no effect on contrast or latitude"
+  ],
+  "a": 1,
+  "e": "Higher-energy photons are attenuated less differentially, so contrast falls and the exposure latitude widens.",
+  "p": "<b>Must-know</b><br>• Lower kVp improves contrast for bone and contrast media<br>• High-kVp chest radiographs (120-125 kVp) reduce bone contrast<br>• Patient dose falls when penetration improves<br>• Scatter increases with kVp",
+  "r": "Christensen"
+ },
+ {
+  "id": "PHY-166",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 2,
+  "q": "Which change reduces scattered radiation reaching the detector?",
+  "o": [
+   "A larger field size",
+   "Increasing kVp",
+   "Tighter collimation",
+   "A thicker body part"
+  ],
+  "a": 2,
+  "e": "Scatter arises in the irradiated volume, so a smaller field and a smaller volume reduce scatter.",
+  "p": "<b>Must-know</b><br>• Grids and air gaps reduce scatter reaching the detector<br>• Compression reduces scatter<br>• Scatter fraction rises with kVp and thickness<br>• Collimation also reduces dose",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-167",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "During fluoroscopy, patient skin dose is best kept low by:",
+  "o": [
+   "Placing the tube close to the patient",
+   "Using a high-ratio anti-scatter grid",
+   "Using maximum magnification mode",
+   "Keeping the detector close to the patient"
+  ],
+  "a": 3,
+  "e": "The detector close to the patient allows lower input dose and less scatter. The tube should be as far as practical.",
+  "p": "<b>Must-know</b><br>• Keep the tube-to-skin distance at least 30-38 cm<br>• Collimate and reduce pulse rate<br>• Remove the grid for small children<br>• Vary the beam angle to spread skin dose",
+  "r": "ICRP 85"
+ },
+ {
+  "id": "PHY-168",
+  "t": "Physics 1 · Radiation, X-ray & CT",
+  "d": 3,
+  "q": "The skin dose threshold for early transient erythema is about:",
+  "o": [
+   "2 Gy",
+   "8 Gy",
+   "0.2 Gy",
+   "15 Gy"
+  ],
+  "a": 0,
+  "e": "Early transient erythema occurs at about 2 Gy, with main erythema at about 6 Gy.",
+  "p": "<b>Must-know</b><br>• Temporary epilation about 3 Gy; permanent epilation about 7 Gy<br>• Dry desquamation about 14 Gy, moist desquamation about 18 Gy<br>• Dermal necrosis at about 18 Gy or more<br>• Record peak skin dose over 3 Gy as per local policy",
+  "r": "ICRP 85; NCRP 168"
+ },
+ {
+  "id": "PHY-169",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "The wavelength of 5 MHz ultrasound in soft tissue (speed 1540 m/s) is about:",
+  "o": [
+   "0.031 mm",
+   "0.31 mm",
+   "31 mm",
+   "3.1 mm"
+  ],
+  "a": 1,
+  "e": "λ = c / f = 1540 / 5,000,000 m = 0.308 mm.",
+  "p": "<b>Must-know</b><br>• Wavelength falls as frequency rises<br>• Axial resolution is about half the spatial pulse length (2-3 wavelengths)<br>• Higher frequencies give better resolution but lower penetration<br>• Crystal thickness is half a wavelength",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-170",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "A 5 MHz echo returns from a depth of 4 cm in soft tissue (attenuation 0.5 dB/cm/MHz). The total attenuation is about:",
+  "o": [
+   "40 dB",
+   "5 dB",
+   "20 dB",
+   "10 dB"
+  ],
+  "a": 2,
+  "e": "The beam travels 8 cm in total: 0.5 × 5 × 8 = 20 dB.",
+  "p": "<b>Must-know</b><br>• Each 10 dB is a tenfold change in intensity<br>• Attenuation increases with frequency<br>• Time gain compensation corrects for depth attenuation<br>• Lower frequency probes are used for deep structures",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-171",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "A Doppler waveform has a peak systolic velocity of 100 cm/s and an end-diastolic velocity of 40 cm/s. The resistive index is:",
+  "o": [
+   "0.4",
+   "2.5",
+   "1.5",
+   "0.6"
+  ],
+  "a": 3,
+  "e": "RI = (PSV - EDV) / PSV = 60/100 = 0.6.",
+  "p": "<b>Must-know</b><br>• Pulsatility index = (PSV - EDV) / mean velocity<br>• High RI means high peripheral resistance<br>• Normal renal RI is under about 0.7<br>• Absent or reversed diastolic flow gives RI of 1 or more",
+  "r": "Hedrick"
+ },
+ {
+  "id": "PHY-172",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Continuous-wave Doppler differs from pulsed-wave Doppler in that it:",
+  "o": [
+   "Lacks range resolution and does not alias",
+   "Needs a lower-frequency transducer",
+   "Gives range resolution and aliases easily",
+   "Requires a colour flow overlay"
+  ],
+  "a": 0,
+  "e": "CW Doppler transmits and receives continuously with two crystals, so it measures very high velocities but cannot localise depth.",
+  "p": "<b>Must-know</b><br>• Pulsed-wave Doppler allows range gating but aliases above PRF/2<br>• Use CW for valvular stenosis and jets<br>• Sample gate size and position are set in PW<br>• High PRF Doppler is a compromise",
+  "r": "Hedrick"
+ },
+ {
+  "id": "PHY-173",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "The Doppler wall filter removes:",
+  "o": [
+   "High-frequency signals from fast blood flow",
+   "Low-frequency signals from slow-moving walls",
+   "Harmonic frequencies from the transducer",
+   "Electronic noise from the amplifier"
+  ],
+  "a": 1,
+  "e": "Wall filters remove high-amplitude, low-frequency clutter, but too high a setting removes slow flow.",
+  "p": "<b>Must-know</b><br>• Colour and spectral Doppler both use wall filters<br>• Low-flow states need a low filter setting<br>• Power Doppler is less affected by angle<br>• Gain too high produces mirror image spectral artefact",
+  "r": "Hedrick"
+ },
+ {
+  "id": "PHY-174",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Grating lobes in an ultrasound array transducer arise from:",
+  "o": [
+   "Attenuation of the beam in tissue",
+   "Impedance mismatch at the skin",
+   "The regular spacing of array elements",
+   "The matching layer thickness"
+  ],
+  "a": 2,
+  "e": "The periodic spacing of elements produces off-axis lobes (grating lobes) that cause artefacts.",
+  "p": "<b>Must-know</b><br>• Side lobes arise from the individual element vibration<br>• Subdicing of elements reduces grating lobes<br>• Both can produce false echoes in cystic structures<br>• Harmonic imaging reduces these artefacts",
+  "r": "Kremkau"
+ },
+ {
+  "id": "PHY-175",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Ultrasound speckle is caused by:",
+  "o": [
+   "Reflection from large smooth surfaces",
+   "Refraction at oblique tissue boundaries",
+   "Thermal noise in the receiver circuit",
+   "Interference of echoes from tiny scatterers"
+  ],
+  "a": 3,
+  "e": "Speckle is a granular pattern from constructive and destructive interference of scattered waves.",
+  "p": "<b>Must-know</b><br>• It does not represent true tissue structure<br>• Spatial compounding reduces speckle<br>• Speckle tracking is used in echocardiography<br>• Speckle reduces contrast resolution",
+  "r": "Hedrick"
+ },
+ {
+  "id": "PHY-176",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "A benefit of tissue harmonic imaging is:",
+  "o": [
+   "Less reverberation and side-lobe clutter",
+   "Complete removal of acoustic shadowing",
+   "A faster frame rate at depth",
+   "Greater depth of penetration"
+  ],
+  "a": 0,
+  "e": "Harmonics are generated within tissue, so near-field and side-lobe artefacts are reduced. Penetration is lower than with fundamental imaging.",
+  "p": "<b>Must-know</b><br>• Image formed from 2f0 echoes<br>• Improves lateral resolution and contrast<br>• Used in obese patients and in contrast-enhanced studies<br>• Needs wide-band transducers",
+  "r": "Hedrick"
+ },
+ {
+  "id": "PHY-177",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 1,
+  "q": "A typical transducer frequency for adult abdominal ultrasound is:",
+  "o": [
+   "0.5-1 MHz",
+   "2-5 MHz",
+   "20-40 MHz",
+   "10-15 MHz"
+  ],
+  "a": 1,
+  "e": "Lower frequencies penetrate deeper, which is needed for abdominal imaging.",
+  "p": "<b>Must-know</b><br>• Superficial structures (thyroid, vascular, MSK): 7-15 MHz<br>• Endoluminal and intravascular imaging: 10-40 MHz<br>• Transcranial Doppler: 2 MHz<br>• Neonatal brain: 5-8 MHz",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-178",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "A spatial pulse length of 1.0 mm gives an axial resolution of:",
+  "o": [
+   "0.25 mm",
+   "1.0 mm",
+   "0.5 mm",
+   "2.0 mm"
+  ],
+  "a": 2,
+  "e": "Axial resolution is half the spatial pulse length.",
+  "p": "<b>Must-know</b><br>• Higher frequency and damping shorten the pulse<br>• Axial resolution does not change with depth<br>• Lateral resolution varies with depth and focus<br>• Shorter pulses also reduce sensitivity",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-179",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Which method gives a thinner slice in MRI?",
+  "o": [
+   "A broader RF excitation bandwidth",
+   "A higher receiver bandwidth setting",
+   "A smaller acquisition matrix size",
+   "A steeper slice-select gradient"
+  ],
+  "a": 3,
+  "e": "Slice thickness is determined by RF bandwidth divided by gradient strength, so a stronger gradient or narrower RF bandwidth gives a thinner slice.",
+  "p": "<b>Must-know</b><br>• Thin slices reduce SNR<br>• Slice gap reduces cross-talk<br>• Interleaved acquisition reduces cross-talk<br>• 3D acquisitions allow thin partitions",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-180",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Doubling the slice thickness in an MRI sequence (other parameters unchanged) changes SNR by a factor of:",
+  "o": [
+   "2",
+   "4",
+   "1.4",
+   "0.5"
+  ],
+  "a": 0,
+  "e": "SNR is proportional to voxel volume, so doubling slice thickness doubles the signal and SNR.",
+  "p": "<b>Must-know</b><br>• SNR is proportional to the square root of the number of excitations<br>• SNR falls with a larger matrix and smaller FOV<br>• SNR rises with field strength<br>• Thicker slices increase partial volume effects",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-181",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Geometric distortion in single-shot echo-planar imaging is greatest along the:",
+  "o": [
+   "Radial direction",
+   "Phase-encoding direction",
+   "Frequency-encoding direction",
+   "Slice-select direction"
+  ],
+  "a": 1,
+  "e": "The low bandwidth per pixel in the phase direction makes EPI sensitive to field inhomogeneity.",
+  "p": "<b>Must-know</b><br>• Susceptibility (air-bone interfaces) causes distortion<br>• Parallel imaging reduces distortion<br>• EPI is the basis of DWI and fMRI<br>• Ghosting results from phase errors between odd and even echoes",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-182",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Wrap-around (aliasing) in MRI is reduced by:",
+  "o": [
+   "A higher receiver bandwidth",
+   "Thicker slices",
+   "Phase oversampling",
+   "A lower flip angle"
+  ],
+  "a": 2,
+  "e": "Oversampling in the phase direction extends the FOV without changing resolution but increases scan time.",
+  "p": "<b>Must-know</b><br>• Wrap-around occurs when anatomy lies outside the FOV<br>• Use a larger FOV, saturation bands or surface coils<br>• Frequency-direction aliasing is removed by anti-aliasing filters<br>• Phase ghosts are different from wrap-around",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-183",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "On spin-echo images, rapidly flowing blood appears dark because:",
+  "o": [
+   "Flowing blood has a very short T2",
+   "Blood has a much lower proton density",
+   "Blood contains paramagnetic deoxyhaemoglobin",
+   "Excited protons leave before rephasing"
+  ],
+  "a": 3,
+  "e": "Protons excited by the 90 degree pulse flow out of the slice before the 180 degree pulse, so no echo forms (flow void).",
+  "p": "<b>Must-know</b><br>• Slow flow can appear bright (entry slice phenomenon)<br>• GRE sequences show bright flow from inflow enhancement<br>• Even-echo rephasing makes flow bright in some sequences<br>• MRA uses these effects",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-184",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "On susceptibility-weighted imaging, calcification and haemorrhage are distinguished because:",
+  "o": [
+   "Their phase shifts have opposite signs",
+   "They differ in T1 relaxation time",
+   "Calcification is brighter on magnitude images",
+   "Haemorrhage has lower susceptibility"
+  ],
+  "a": 0,
+  "e": "Calcium is diamagnetic and blood products are paramagnetic, so the phase shifts are opposite.",
+  "p": "<b>Must-know</b><br>• SWI combines magnitude and filtered phase images<br>• Veins and microbleeds appear dark<br>• Left-handed or right-handed phase convention affects interpretation<br>• Useful for cavernomas, DAI and cerebral venous disease",
+  "r": "Haacke 2009"
+ },
+ {
+  "id": "PHY-185",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "In the IEC normal operating mode, the whole-body SAR limit is:",
+  "o": [
+   "0.5 W/kg",
+   "2 W/kg",
+   "4 W/kg",
+   "8 W/kg"
+  ],
+  "a": 1,
+  "e": "Normal mode limits whole-body SAR to 2 W/kg, first-level controlled mode to 4 W/kg.",
+  "p": "<b>Must-know</b><br>• Head SAR limit in normal mode: 3.2 W/kg<br>• SAR scales with B0² and flip angle²<br>• Reduce SAR with lower flip angles and fewer refocusing pulses<br>• Normal mode limit for static field: 2 T",
+  "r": "IEC 60601-2-33"
+ },
+ {
+  "id": "PHY-186",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Compared with a body coil, a surface coil gives:",
+  "o": [
+   "Lower SNR with a uniform signal",
+   "Uniform signal across a large field of view",
+   "Higher SNR near the coil, smaller volume",
+   "No change in SNR but faster scanning"
+  ],
+  "a": 2,
+  "e": "Signal falls with distance from the coil, but SNR is higher close to it.",
+  "p": "<b>Must-know</b><br>• Phased-array coils combine many elements for coverage and high SNR<br>• Use parallel imaging with array coils<br>• Receive-only coils reduce SAR<br>• Intensity correction compensates for signal fall-off",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-187",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Superconducting MRI magnets are kept cold using:",
+  "o": [
+   "Liquid oxygen at 90 K",
+   "Chilled water at 4 °C",
+   "Liquid nitrogen at 77 K",
+   "Liquid helium at about 4 K"
+  ],
+  "a": 3,
+  "e": "Niobium-titanium windings are superconducting at about 4 K (-269 °C), maintained by liquid helium.",
+  "p": "<b>Must-know</b><br>• Quench: sudden loss of superconductivity with helium boil-off<br>• Vent pipe must carry gas outside the building<br>• Permanent and resistive magnets are used in low-field systems<br>• Shim coils improve field homogeneity",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-188",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "The flip angle of an RF pulse depends on:",
+  "o": [
+   "B1 amplitude and pulse duration",
+   "Gradient strength and TE",
+   "Static field strength and TR",
+   "Receiver bandwidth and matrix size"
+  ],
+  "a": 0,
+  "e": "Flip angle is proportional to the B1 field strength times the pulse duration.",
+  "p": "<b>Must-know</b><br>• 90 degree pulse tips magnetisation into the transverse plane<br>• 180 degree pulse refocuses dephasing<br>• Flip angle affects SAR<br>• B1 inhomogeneity causes shading at 3 T",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-189",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Typical parameters for a conventional T2-weighted spin-echo sequence are:",
+  "o": [
+   "Long TR with a short TE (10-20 ms)",
+   "Long TR (2000-4000 ms) and long TE (80-120 ms)",
+   "Short TR with a long TE (80-120 ms)",
+   "Short TR (400-600 ms) and short TE (10-20 ms)"
+  ],
+  "a": 1,
+  "e": "Long TR removes T1 effects, and a long TE allows T2 differences to show.",
+  "p": "<b>Must-know</b><br>• PD: long TR and short TE<br>• T1: short TR and short TE<br>• Short TR with long TE gives poor signal and mixed weighting<br>• TR controls T1 saturation; TE controls T2 decay",
+  "r": "Westbrook"
+ },
+ {
+  "id": "PHY-190",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "In late gadolinium enhancement imaging, the inversion time is chosen to:",
+  "o": [
+   "Null cerebrospinal fluid",
+   "Null the blood pool",
+   "Null normal myocardium",
+   "Null fat"
+  ],
+  "a": 2,
+  "e": "With normal myocardium nulled, scar and fibrosis with retained gadolinium appear bright.",
+  "p": "<b>Must-know</b><br>• TI is usually about 250-350 ms and is found with a Look-Locker scout<br>• Phase-sensitive inversion recovery reduces TI dependence<br>• Late acquisition at 10-15 minutes after contrast<br>• Native T1 and ECV mapping complement LGE",
+  "r": "Kim 2000"
+ },
+ {
+  "id": "PHY-191",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Positron decay can occur only if the mass difference between the parent and daughter atoms is at least:",
+  "o": [
+   "1.5 MeV",
+   "0.511 MeV",
+   "2.044 MeV",
+   "1.022 MeV"
+  ],
+  "a": 3,
+  "e": "Positron emission requires twice the electron rest mass energy (2 × 511 keV). Below this threshold the nucleus decays by electron capture.",
+  "p": "<b>Must-know</b><br>• Proton-rich nuclei decay by positron emission or electron capture<br>• Beta-minus decay occurs in neutron-rich nuclei<br>• Annihilation produces two 511 keV photons<br>• F-18 decays 97% by positron emission and 3% by electron capture",
+  "r": "Cherry; Bushberg"
+ },
+ {
+  "id": "PHY-192",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "The activity of F-18 (half-life 110 min) remaining after 220 minutes is:",
+  "o": [
+   "25%",
+   "50%",
+   "12.5%",
+   "75%"
+  ],
+  "a": 0,
+  "e": "220 minutes is two half-lives, so (1/2)² = 25% remains.",
+  "p": "<b>Must-know</b><br>• Plan scans within 2 hours of calibration<br>• Ga-68 (68 min) decays to 25% in about 2.3 hours<br>• Tc-99m (6 h) falls to 6% after 24 hours<br>• Decay correction is needed for quantitative PET",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-193",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 1,
+  "q": "One millicurie (mCi) is equal to:",
+  "o": [
+   "3.7 MBq",
+   "37 MBq",
+   "3.7 GBq",
+   "370 MBq"
+  ],
+  "a": 1,
+  "e": "1 Ci = 3.7 × 10¹⁰ Bq, so 1 mCi = 37 MBq.",
+  "p": "<b>Must-know</b><br>• 1 MBq = 27 microcurie<br>• Becquerel is one disintegration per second<br>• Specific activity is activity per unit mass<br>• Typical FDG dose is 185-370 MBq (5-10 mCi)",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-194",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "F-18 is produced in a cyclotron by bombarding enriched water with:",
+  "o": [
+   "Gamma rays",
+   "Alpha particles",
+   "Protons",
+   "Neutrons"
+  ],
+  "a": 2,
+  "e": "The reaction is O-18(p,n)F-18 in a cyclotron target of enriched water.",
+  "p": "<b>Must-know</b><br>• Mo-99 is produced by fission in a reactor<br>• Ga-68 and Tc-99m are produced in generators<br>• I-131 is made by neutron activation of tellurium<br>• Cyclotron nuclides: F-18, C-11, N-13, O-15",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-195",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "The energy resolution of a NaI(Tl) gamma camera at 140 keV is about:",
+  "o": [
+   "30%",
+   "50%",
+   "1%",
+   "10%"
+  ],
+  "a": 3,
+  "e": "NaI(Tl) detectors have an energy resolution of about 9-10% at 140 keV.",
+  "p": "<b>Must-know</b><br>• Poorer than semiconductor detectors (CZT: 5-6%)<br>• Energy window of 15-20% is centred on the photopeak<br>• Scatter lowers the apparent energy<br>• Higher resolution allows better scatter rejection",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-196",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "The typical spatial resolution of clinical SPECT is about:",
+  "o": [
+   "8-12 mm",
+   "1-2 mm",
+   "4-6 mm",
+   "20-25 mm"
+  ],
+  "a": 0,
+  "e": "SPECT has poorer resolution than PET (about 4-6 mm).",
+  "p": "<b>Must-know</b><br>• Resolution depends on collimator and distance to the patient<br>• Use circular orbits close to the body<br>• Iterative reconstruction with resolution recovery improves images<br>• PET is about 100 times more sensitive",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-197",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "In PET/CT, CT numbers are converted to attenuation coefficients at an energy of:",
+  "o": [
+   "140 keV",
+   "511 keV",
+   "1.02 MeV",
+   "70 keV"
+  ],
+  "a": 1,
+  "e": "CT HU values measured at about 70 keV are scaled (bilinear) to the 511 keV annihilation photon energy.",
+  "p": "<b>Must-know</b><br>• Metal and contrast can overcorrect attenuation<br>• Misregistration causes artefacts at the liver dome<br>• Always review non-corrected images<br>• MRI-based AC uses segmentation",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-198",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "Compared with 2D PET, a 3D PET acquisition has:",
+  "o": [
+   "No change in count rate or noise",
+   "Higher resolution with equal sensitivity",
+   "More sensitivity but more scatter/randoms",
+   "Lower sensitivity with less scatter"
+  ],
+  "a": 2,
+  "e": "Removing the septa increases sensitivity several-fold but increases scatter and randoms, requiring corrections.",
+  "p": "<b>Must-know</b><br>• Time-of-flight improves SNR in large patients<br>• Most modern scanners are 3D<br>• Randoms vary with the square of activity<br>• Dose can be reduced with 3D acquisitions",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-199",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "In a Geiger-Muller counter, all output pulses have the same height because:",
+  "o": [
+   "Gas multiplication scales with ionisation",
+   "Only the primary ions are collected",
+   "The voltage is too low for multiplication",
+   "The discharge saturates whatever the ionisation"
+  ],
+  "a": 3,
+  "e": "In the GM region the avalanche saturates, so pulse size does not depend on radiation energy.",
+  "p": "<b>Must-know</b><br>• Ionisation chamber: output proportional to energy deposited<br>• Proportional counter: gas multiplication proportional to ionisation<br>• GM counters cannot distinguish energy and have long dead time<br>• GM is ideal for contamination surveys",
+  "r": "Bushberg"
+ },
+ {
+  "id": "PHY-200",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 3,
+  "q": "In instant thin-layer chromatography with acetone as the solvent, free pertechnetate:",
+  "o": [
+   "Migrates with the solvent front",
+   "Remains stuck at the origin",
+   "Forms a streak at the midpoint",
+   "Divides into two equal bands"
+  ],
+  "a": 0,
+  "e": "Free pertechnetate is soluble in acetone and moves to the front, whereas reduced hydrolysed Tc-99m and labelled complex stay at the origin.",
+  "p": "<b>Must-know</b><br>• Saline solvent moves free pertechnetate and labelled complex but leaves reduced hydrolysed Tc at the origin<br>• Radiochemical purity should be at least 90-95%<br>• Perform tests before administering the kit<br>• Use radio-TLC scanner or a dose calibrator",
+  "r": "USP; radiopharmacy references"
+ },
+ {
+  "id": "PHY-201",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "Which decay mode is typical of I-125 and produces many Auger electrons?",
+  "o": [
+   "Alpha decay",
+   "Electron capture",
+   "Beta-minus decay",
+   "Isomeric transition"
+  ],
+  "a": 1,
+  "e": "I-125 decays by electron capture, leaving vacancies that give Auger electrons and characteristic X-rays.",
+  "p": "<b>Must-know</b><br>• Auger electrons deposit energy in a very short range<br>• In-111 and Ga-67 also decay by electron capture<br>• Tc-99m decays by isomeric transition<br>• Internal conversion competes with gamma emission",
+  "r": "Cherry"
+ },
+ {
+  "id": "PHY-202",
+  "t": "Physics 2 · US, MRI & Nuclear",
+  "d": 2,
+  "q": "About 12% of Tc-99m isomeric transitions do not produce a 140 keV gamma ray because they proceed by:",
+  "o": [
+   "Neutron capture",
+   "Alpha emission",
+   "Internal conversion",
+   "Positron emission"
+  ],
+  "a": 2,
+  "e": "In internal conversion, the excitation energy is transferred to an orbital electron, which is ejected.",
+  "p": "<b>Must-know</b><br>• About 88% of transitions yield 140 keV photons<br>• Conversion electrons deposit energy locally<br>• Characteristic X-rays and Auger electrons follow<br>• Tc-99m has no particulate emission from the nucleus",
+  "r": "Cherry"
  }
 ]
